@@ -1,7 +1,35 @@
 {
-  "atualizado_em": "2026-11-29T04:54:48.018565+00:00",
+  "atualizado_em": "2026-11-29T14:51:43.661177+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "UEPA abre 150 vagas em especialização em Autismo EAD e Gratuita",
+      "resumo": "<p>A Universidade do Estado do Pará (UEPA) oferece especialização em Transtorno do Espectro Autista (TEA): Intervenções Multidisciplinares em Contextos Intersetoriais, na modalidade a distância, no âmbito do Sistema UAB/CAPES. O curso tem carga horária de 435 horas e é destinado a candidatos com dip",
+      "link": "https://www.pebsp.com/uepa-abre-150-vagas-em-especializacao-em-autismo-ead-e-gratuita/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 29 Nov 2026 13:15:41 +0000"
+    },
+    {
+      "titulo": "3 Universidades abrem quase 3 mil vagas para Cursos de Graduação: Vagas ociosas",
+      "resumo": "<p>Vagas de graduação na UFF, na Ufra e no IMPA Tech somam 2.463; a Seed-PR abre seleção para professores. Inscrições encerram entre 1º e 23 de dezembro</p>\n<p>O post <a href=\"https://www.pebsp.com/3-universidades-abrem-quase-3-mil-vagas-para-cursos-de-graduacao-vagas-ociosas/\">3 Universidades abrem",
+      "link": "https://www.pebsp.com/3-universidades-abrem-quase-3-mil-vagas-para-cursos-de-graduacao-vagas-ociosas/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 29 Nov 2026 09:30:37 +0000"
+    },
+    {
+      "titulo": "Área em Alta: IF abre 200 vagas no Curso Técnico em Alimentos EAD",
+      "resumo": "<p>Técnico em Alimentos: IF Goiano oferta 200 vagas EaD, inscrições gratuitas até 07/12/2026; seleção por sorteio público em 15/12/2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/area-em-alta-if-abre-200-vagas-no-curso-tecnico-em-alimentos-ead/\">Área em Alta: IF abre 200 vagas no Curso Técnico em",
+      "link": "https://www.pebsp.com/area-em-alta-if-abre-200-vagas-no-curso-tecnico-em-alimentos-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 29 Nov 2026 08:18:14 +0000"
+    },
+    {
+      "titulo": "Instituto Federal tem mais de 40 cursos de Extensão EAD Gratuitos",
+      "resumo": "<p>Cursos livres gratuitos do IFMS têm mais de 40 opções a distância, de 20 a 60 horas, com certificado digital e sem processo seletivo.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-federal-tem-mais-de-40-cursos-de-extensao-ead-gratuitos/\">Instituto Federal tem mais de 40 cursos de Extensã",
+      "link": "https://www.pebsp.com/instituto-federal-tem-mais-de-40-cursos-de-extensao-ead-gratuitos/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 29 Nov 2026 05:45:37 +0000"
+    },
     {
       "titulo": "IF Goiano abre vagas de pós-graduação em Inteligência Artificial e Formação de Professores",
       "resumo": "<p>O Instituto Federal Goiano (IF Goiano) abriu o processo seletivo para 75 vagas gratuitas em duas pós-graduações lato sensu com início previsto para o primeiro semestre de 2027: 45 vagas em Inteligência Artificial Aplicada a Dados Corporativos (100% EaD, Campus Urutaí) e 30 vagas em Formação de Pr",
@@ -31,6 +59,104 @@
       "publicado": "Sat, 28 Nov 2026 20:58:34 +0000"
     },
     {
+      "titulo": "Curso gratuito online de Fotografia Institucional recebe inscrições e oferece certificado",
+      "resumo": "<p>A Secretaria Especial da Receita Federal do Brasil está recebendo inscrições de interessados em participar do curso gratuito e totalmente</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-gratuito-online-de-fotografia-institucional-recebe-inscricoes-e-oferece-certificado/\">Curso gratuito",
+      "link": "https://infoeducacao.com.br/curso-gratuito-online-de-fotografia-institucional-recebe-inscricoes-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Sun, 29 Nov 2026 08:42:43 +0000"
+    },
+    {
+      "titulo": "UERJ abre inscrições para curso gratuito online sobre Transtorno do Espectro Autista e oferece certificado",
+      "resumo": "<p>A Universidade do Estado do Rio de Janeiro (UERJ) abriu inscrições para o cursos gratuito e totalmente online denominado: “Curso</p>\n<p>The post <a href=\"https://infoeducacao.com.br/uerj-abre-inscricoes-para-curso-gratuito-online-sobre-transtorno-do-espectro-autista-e-oferece-certificado/\">UERJ a",
+      "link": "https://infoeducacao.com.br/uerj-abre-inscricoes-para-curso-gratuito-online-sobre-transtorno-do-espectro-autista-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Sun, 29 Nov 2026 08:27:26 +0000"
+    },
+    {
+      "titulo": "Instituto Butantan abre inscrições para curso gratuito online de verão",
+      "resumo": "<p>A Escola Superior do Instituto Butantan &#8211; ESIB abriu inscrições para o curso gratuito, totalmente online e com certificado, que</p>\n<p>The post <a href=\"https://infoeducacao.com.br/instituto-butantan-abre-inscricoes-para-curso-gratuito-online-de-verao/\">Instituto Butantan abre inscrições pa",
+      "link": "https://infoeducacao.com.br/instituto-butantan-abre-inscricoes-para-curso-gratuito-online-de-verao/",
+      "fonte": "InfoEducação",
+      "publicado": "Sun, 29 Nov 2026 07:58:18 +0000"
+    },
+    {
+      "titulo": "IFSULDEMINAS prorroga as inscrições para as 728 vagas em curso gratuito a distância",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais (IFSULDEMINAS) prorrogou as inscrições para o processo</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifsuldeminas-prorroga-as-inscricoes-para-as-728-vagas-em-curso-gratuito-a-distancia/\">IFSULDEMINAS prorroga as i",
+      "link": "https://infoeducacao.com.br/ifsuldeminas-prorroga-as-inscricoes-para-as-728-vagas-em-curso-gratuito-a-distancia/",
+      "fonte": "InfoEducação",
+      "publicado": "Sat, 28 Nov 2026 10:58:48 +0000"
+    },
+    {
+      "titulo": "Especialização gratuita em Cultura e Sociobiodiversidade na Gastronomia abre 40 vagas para 2027",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina &#8211; IFSC abriu 40 vagas na especialização gratuita em</p>\n<p>The post <a href=\"https://infoeducacao.com.br/especializacao-gratuita-em-cultura-e-sociobiodiversidade-na-gastronomia-abre-40-vagas-para-2027/\">Especialização g",
+      "link": "https://infoeducacao.com.br/especializacao-gratuita-em-cultura-e-sociobiodiversidade-na-gastronomia-abre-40-vagas-para-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Sat, 28 Nov 2026 07:16:22 +0000"
+    },
+    {
+      "titulo": "MBA USP/Esalq abre minicurso online e gratuito sobre IA na educação",
+      "resumo": "<p>O MBA USP/Esalq realiza no dia 1º de dezembro de 2026 o minicurso online e gratuito intitulado &#8220;IA na Educação:</p>\n<p>The post <a href=\"https://infoeducacao.com.br/mba-usp-esalq-abre-minicurso-online-e-gratuito-sobre-ia-na-educacao/\">MBA USP/Esalq abre minicurso online e gratuito sobre IA ",
+      "link": "https://infoeducacao.com.br/mba-usp-esalq-abre-minicurso-online-e-gratuito-sobre-ia-na-educacao/",
+      "fonte": "InfoEducação",
+      "publicado": "Fri, 27 Nov 2026 20:56:05 +0000"
+    },
+    {
+      "titulo": "UEPA abre 600 vagas em especialização gratuita a distância",
+      "resumo": "<p>A Universidade do Estado do Pará (UEPA) está selecionando alunos para os seguintes cursos de especialização gratuitos a distância, que</p>\n<p>The post <a href=\"https://infoeducacao.com.br/uepa-abre-600-vagas-em-especializacao-gratuita-a-distancia/\">UEPA abre 600 vagas em especialização gratuita a",
+      "link": "https://infoeducacao.com.br/uepa-abre-600-vagas-em-especializacao-gratuita-a-distancia/",
+      "fonte": "InfoEducação",
+      "publicado": "Fri, 27 Nov 2026 16:23:21 +0000"
+    },
+    {
+      "titulo": "CENSO DA EDUCAÇÃO SUPERIOR: Brasil tem recorde de estudantes na graduação",
+      "resumo": "<p>A maior pesquisa estatística da educação superior brasileira, o Censo da Educação Superior, revelou avanço expressivo no número de matrículas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/censo-da-educacao-superior-brasil-tem-recorde-de-estudantes-na-graduacao/\">CENSO DA EDUCAÇÃO SUPERIOR:",
+      "link": "https://infoeducacao.com.br/censo-da-educacao-superior-brasil-tem-recorde-de-estudantes-na-graduacao/",
+      "fonte": "InfoEducação",
+      "publicado": "Fri, 27 Nov 2026 13:29:27 +0000"
+    },
+    {
+      "titulo": "MBA, M.Sc, Ph.D, LL.M, B.Sc… Saiba o que significam todas essas siglas",
+      "resumo": "<p>Todo mundo que pesquisou por cursos acadêmicos de qualquer nível fora do Brasil deve ter se deparado com uma verdadeira barragem de siglas, desde as mais conhecidas como &#8220;PhD&#8221; até outras menos óbvias, como &#8220;MRes&#8221;, MSc ou BA. Isso sem falar nas diversas provas e certificado",
+      "link": "https://www.estudarfora.org.br/siglas-estudar-fora/",
+      "fonte": "Estudar Fora",
+      "publicado": "Thu, 26 Nov 2026 15:00:26 +0000"
+    },
+    {
+      "titulo": "Bolsa para graduação na Universidade do Oregon, nos EUA",
+      "resumo": "<p>Estudantes internacionais que participarem do programa cultural da instituição podem ser isentos do pagamento da anuidade. Inscrições até 31/1!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/\">Bolsa para graduação na Universidade do Oregon, nos EUA</a",
+      "link": "https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/",
+      "fonte": "Estudar Fora",
+      "publicado": "Thu, 12 Nov 2026 15:00:31 +0000"
+    },
+    {
+      "titulo": "IFS oferece 140 vagas em cursos gratuitos EaD e semipresenciais",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Novas vagas para cursos de graduação\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1067\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/03/cursos-tecnicos-e-de-graduacao-ifsudeste.jpg\" width=\"1600\" /></div>\n<p>O I",
+      "link": "https://www.horabrasil.com.br/2026/11/29/ifs-oferece-140-vagas-em-cursos-gratuitos-ead-e-semipresenciais/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 29 Nov 2026 10:00:38 +0000"
+    },
+    {
+      "titulo": "Cursos gratuitos do Avamec: saiba como fazer inscrição e emitir certificado do MEC",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"unicentro-abre-300-vagas-em-cursos-de-especializacao-gratuitos-2026-curso\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/03/pexels-ron-lach-8035295-4.jpg\" width=\"",
+      "link": "https://www.horabrasil.com.br/2026/11/29/cursos-gratuitos-do-avamec-saiba-como-fazer-inscricao-e-emitir-certificado-do-mec/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 29 Nov 2026 09:00:44 +0000"
+    },
+    {
+      "titulo": "IFMG abre 1.454 vagas em cursos gratuitos EaD de 120 horas com certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"cursos-100-online-do-ifmg-selecionam-1000-alunos-ti-curso\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2025/06/pexels-ivan-samkov-7394576.jpg\" width=\"640\" /></div>\n<",
+      "link": "https://www.horabrasil.com.br/2026/11/29/ifmg-abre-1-454-vagas-em-cursos-gratuitos-ead-de-120-horas-com-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 29 Nov 2026 08:00:50 +0000"
+    },
+    {
+      "titulo": "IFPB abre 175 vagas em especialização EaD gratuita para 2027",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Cursos EAD de graduação\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"418\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/06/graduacao-Letras-EAD-IFPB.jpg\" width=\"600\" /></div>\n<p>O Instituto Federal da Paraíba (I",
+      "link": "https://www.horabrasil.com.br/2026/11/28/ifpb-abre-175-vagas-em-especializacao-ead-gratuita-para-2027/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 28 Nov 2026 10:00:24 +0000"
+    },
+    {
       "titulo": "IFSC divulga 4 editais de Especialização EAD com 480 vagas para 2027",
       "resumo": "<p>Especializações do IFSC somam 480 vagas gratuitas em 2027/1, em Florianópolis e Palhoça. Inscrições até 14/12/2026; veja cursos e prazos.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsc-divulga-4-editais-de-especializacao-ead-com-480-vagas-para-2027/\">IFSC divulga 4 editais de Especialização EA",
       "link": "https://www.pebsp.com/ifsc-divulga-4-editais-de-especializacao-ead-com-480-vagas-para-2027/",
@@ -50,20 +176,6 @@
       "link": "https://www.pebsp.com/quer-atuar-na-ead-5-institutos-federais-selecionam-professores-para-curso-tecnico-a-distancia/",
       "fonte": "PEBSP",
       "publicado": "Sat, 28 Nov 2026 19:07:02 +0000"
-    },
-    {
-      "titulo": "MBA, M.Sc, Ph.D, LL.M, B.Sc… Saiba o que significam todas essas siglas",
-      "resumo": "<p>Todo mundo que pesquisou por cursos acadêmicos de qualquer nível fora do Brasil deve ter se deparado com uma verdadeira barragem de siglas, desde as mais conhecidas como &#8220;PhD&#8221; até outras menos óbvias, como &#8220;MRes&#8221;, MSc ou BA. Isso sem falar nas diversas provas e certificado",
-      "link": "https://www.estudarfora.org.br/siglas-estudar-fora/",
-      "fonte": "Estudar Fora",
-      "publicado": "Thu, 26 Nov 2026 15:00:26 +0000"
-    },
-    {
-      "titulo": "Bolsa para graduação na Universidade do Oregon, nos EUA",
-      "resumo": "<p>Estudantes internacionais que participarem do programa cultural da instituição podem ser isentos do pagamento da anuidade. Inscrições até 31/1!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/\">Bolsa para graduação na Universidade do Oregon, nos EUA</a",
-      "link": "https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/",
-      "fonte": "Estudar Fora",
-      "publicado": "Thu, 12 Nov 2026 15:00:31 +0000"
     },
     {
       "titulo": "IFSULDEMINAS abre 150 vagas para Especialização em Informática na Educação",
@@ -190,13 +302,6 @@
       "link": "https://www.pebsp.com/faetec-abre-selecao-para-pos-graduacao-em-administracao-estrategica/",
       "fonte": "PEBSP",
       "publicado": "Thu, 26 Nov 2026 21:08:20 +0000"
-    },
-    {
-      "titulo": "CENSO DA EDUCAÇÃO SUPERIOR: Brasil tem recorde de estudantes na graduação",
-      "resumo": "<p>A maior pesquisa estatística da educação superior brasileira, o Censo da Educação Superior, revelou avanço expressivo no número de matrículas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/censo-da-educacao-superior-brasil-tem-recorde-de-estudantes-na-graduacao/\">CENSO DA EDUCAÇÃO SUPERIOR:",
-      "link": "https://infoeducacao.com.br/censo-da-educacao-superior-brasil-tem-recorde-de-estudantes-na-graduacao/",
-      "fonte": "InfoEducação",
-      "publicado": "Fri, 27 Nov 2026 13:29:27 +0000"
     },
     {
       "titulo": "Programa de Pós-Graduação em Geologia da UFMG abre processo seletivo para 2027",
@@ -1996,111 +2101,6 @@
       "link": "https://infoeducacao.com.br/ministerio-da-cultura-abre-inscricoes-para-curso-gratuito-online-de-inteligencia-artificial-e-narrativas-artisticas/",
       "fonte": "InfoEducação",
       "publicado": "Sat, 14 Nov 2026 08:41:52 +0000"
-    },
-    {
-      "titulo": "UFMG oferece 2.048 vagas remanescentes na graduação",
-      "resumo": "<p>Diversos cursos presenciais de graduação da UFMG oferecem 2.048 vagas remanescentes nas modalidades transferência e obtenção de novo título, para</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufmg-oferece-2-048-vagas-remanescentes-na-graduacao/\">UFMG oferece 2.048 vagas remanescentes na gr",
-      "link": "https://infoeducacao.com.br/ufmg-oferece-2-048-vagas-remanescentes-na-graduacao/",
-      "fonte": "InfoEducação",
-      "publicado": "Fri, 13 Nov 2026 18:50:58 +0000"
-    },
-    {
-      "titulo": "UFAC abre 150 vagas na especialização gratuita a distância 2027",
-      "resumo": "<p>A Universidade Federal do Acre (Ufac), por meio do programa Universidade Aberta do Brasil (UAB), abriu inscrições na especialização gratuita</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufac-abre-150-vagas-na-especializacao-gratuita-a-distancia-2027/\">UFAC abre 150 vagas na especialização",
-      "link": "https://infoeducacao.com.br/ufac-abre-150-vagas-na-especializacao-gratuita-a-distancia-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Fri, 13 Nov 2026 18:09:13 +0000"
-    },
-    {
-      "titulo": "IF abre 150 vagas gratuitas em pós EaD de Gestão Pública e inscrições terminam nesta segunda (16)",
-      "resumo": "<p>Especialização a distância é oferecida em cinco polos na Paraíba, com seleção sem prova pelo CRE da graduação e aulas previstas para começar em dezembro O Instituto Federal da Paraíba (IF PB) está com inscrições abertas para a Especialização em Gestão Pública. É uma pós-graduação lato sensu a dis",
-      "link": "https://clickpetroleoegas.com.br/ifpb-abre-150-vagas-gratuitas-em-pos-ead-de-gestao-publica-e-inscricoes-terminam-nesta-segunda-16-flpc96/?utm_source=rss&utm_medium=rss&utm_campaign=ifpb-abre-150-vagas-gratuitas-em-pos-ead-de-gestao-publica-e-inscricoes-terminam-nesta-segunda-16-flpc96",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Sun, 15 Nov 2026 18:02:03 +0000"
-    },
-    {
-      "titulo": "Seeduc do Rio de Janeiro mantém abertas 1.750 vagas de professor temporário para as escolas estaduais, seleciona só por títulos, paga de R$ 2.190,50 a R$ 3.650,83 e encerra inscrições em 30 de novembro",
-      "resumo": "<p>A Seeduc do Rio de Janeiro recebe até as 23h59 de segunda-feira, 30 de novembro de 2026, inscrições gratuitas no edital de janeiro para até 1.750 professores temporários, com seleção por títulos e experiência e salários de R$ 2.190,50 a R$ 3.650,83 A Seeduc do Rio de Janeiro mantém abertas as ins",
-      "link": "https://clickpetroleoegas.com.br/seeduc-rj-1750-professores-temporarios-mh15e-mhbb01/?utm_source=rss&utm_medium=rss&utm_campaign=seeduc-rj-1750-professores-temporarios-mh15e-mhbb01",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Sun, 15 Nov 2026 17:57:48 +0000"
-    },
-    {
-      "titulo": "UFGD abre 15 vagas imediatas de professor visitante para mestrados e doutorados em Dourados, procura especialistas de entomologia a ensino de física, paga até R$ 13.753,96 mais R$ 1.192 de auxílio-alimentação e fecha inscrições em 16 de novembro",
-      "resumo": "<p>A UFGD recebe até as 17h de segunda-feira, 16 de novembro de 2026, inscrições gratuitas para 15 vagas imediatas de professor visitante em programas de pós-graduação de Dourados (MS), com salário de até R$ 13.753,96, auxílio-alimentação de R$ 1.192 e exigência de doutorado A UFGD tem 15 vagas imed",
-      "link": "https://clickpetroleoegas.com.br/ufgd-15-professores-visitantes-mh15e-mhbb01/?utm_source=rss&utm_medium=rss&utm_campaign=ufgd-15-professores-visitantes-mh15e-mhbb01",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Sun, 15 Nov 2026 17:12:55 +0000"
-    },
-    {
-      "titulo": "Firjan SENAI RJ abre inscrições para quatro cursos gratuitos com vagas abertas",
-      "resumo": "<p>Unidade oferece formações técnicas pelo PROPAG, com possibilidade de bolsa-auxílio, e capacitações com início imediato. As aulas são de segunda a sexta, das 18h às 22h, e a inscrição é presencial Quem mora em Três Rios e região e quer se qualificar ainda pode disputar uma vaga gratuita na Firjan ",
-      "link": "https://clickpetroleoegas.com.br/inscricoes-abertas-para-4-cursos-gratuitos-na-firjan-senai-de-rj-flpc96/?utm_source=rss&utm_medium=rss&utm_campaign=inscricoes-abertas-para-4-cursos-gratuitos-na-firjan-senai-de-rj-flpc96",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Sun, 15 Nov 2026 16:30:50 +0000"
-    },
-    {
-      "titulo": "IFPB encerra amanhã especialização gratuita EaD em Gestão Pública sem prova",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifpb-especialização-Gestão-dos-Recursos-Ambientais-do-Semiárido\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"585\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/08/divulgado-o-resultado-do-psct-2012-do-ifpb-em-ca",
-      "link": "https://www.horabrasil.com.br/2026/11/15/ifpb-encerra-amanha-especializacao-gratuita-ead-em-gestao-publica-sem-prova/",
-      "fonte": "Hora Brasil",
-      "publicado": "Mon, 16 Nov 2026 00:05:29 +0000"
-    },
-    {
-      "titulo": "IFMS abre inscrições para cursos gratuitos de inglês, espanhol e Libras",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifms-abre-vagas-em-curso-ead-gratuito-de-formacao-pedagogica\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/07/pexels-marcus-aurelius-4063619.jpg\" width=\"640\" /><",
-      "link": "https://www.horabrasil.com.br/2026/11/15/ifms-abre-vagas-em-cursos-gratuitos-de-ingles-espanhol-e-libras/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 22:58:55 +0000"
-    },
-    {
-      "titulo": "Enem 2026: veja as questões e respostas do segundo dia",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-gratuito-online-de-redacao-para-o-enem-abre-inscricoes-e-oferece-certificado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/10/2150171388-2-1.jpg\" width=\"10",
-      "link": "https://www.horabrasil.com.br/2026/11/15/enem-2026-veja-as-questoes-e-respostas-do-segundo-dia/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 22:39:02 +0000"
-    },
-    {
-      "titulo": "IFSertãoPE seleciona professor formador com bolsa de até R$ 2.100",
-      "resumo": "<p>Professor formador e conteudista: IFSertãoPE abre seleção para Educação Escolar Indígena, com remuneração de até R$ 2.100 por mês. Inscrições de 9 a 15/11.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsertaope-seleciona-professor-formador-com-bolsa-de-ate-r-2-100/\">IFSertãoPE seleciona professo",
-      "link": "https://www.pebsp.com/ifsertaope-seleciona-professor-formador-com-bolsa-de-ate-r-2-100/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 15 Nov 2026 15:25:33 +0000"
-    },
-    {
-      "titulo": "UFF oferece 2.395 vagas em cursos EAD; Inscrições encerram em 15/11",
-      "resumo": "<p>Cursos semipresenciais: UFF oferece 2.395 vagas em sete cursos, com inscrições até 15/11/2026 e taxa de R$ 95,50 pelo CEDERJ.</p>\n<p>O post <a href=\"https://www.pebsp.com/uff-oferece-2-395-vagas-em-cursos-ead-inscricoes-encerram-em-15-11/\">UFF oferece 2.395 vagas em cursos EAD; Inscrições encerra",
-      "link": "https://www.pebsp.com/uff-oferece-2-395-vagas-em-cursos-ead-inscricoes-encerram-em-15-11/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 15 Nov 2026 15:13:28 +0000"
-    },
-    {
-      "titulo": "IFMS oferece 47 cursos gratuitos EaD com certificado de 20 a 60 horas",
-      "resumo": "<p>O Instituto Federal de Mato Grosso do Sul (IFMS) abriu inscrições para 47 cursos livres gratuitos e a distância, com carga horária de 20 a 60 horas, certificado emitido no próprio sistema e prazo de inscrição até 5 de dezembro de 2026. As opções vão de Libras e Informática Básica a Inteligência A",
-      "link": "https://www.pebsp.com/ifms-oferece-47-cursos-gratuitos-ead-com-certificado-de-20-a-60-horas-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 15 Nov 2026 13:34:52 +0000"
-    },
-    {
-      "titulo": "Pé-de-Meia: quando caem os R$ 200 do Enem 2026? Veja o calendário",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-gratuito-online-de-redacao-para-o-enem-abre-inscricoes-e-oferece-certificado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/10/2150171388-2-1.jpg\" width=\"10",
-      "link": "https://www.horabrasil.com.br/2026/11/15/pe-de-meia-quando-caem-os-r-200-do-enem-2026-veja-o-calendario/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 20:25:29 +0000"
-    },
-    {
-      "titulo": "UFSCar abre inscrições para curso gratuito e 100% online de Educação Especial e oferece certificado",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"pós-graduação-UFSCAR\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"467\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2020/08/640px-Logomarca_UFSCAR.png\" width=\"640\" /></div>\n<p>A Universidade Federal de São Carlos (U",
-      "link": "https://www.horabrasil.com.br/2026/11/15/ufscar-abre-inscricoes-para-curso-gratuito-e-100-online-de-educacao-especial-e-oferece-certificado/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 12:34:23 +0000"
-    },
-    {
-      "titulo": "IFPB oferece pós-graduações EaD gratuitas sem prova; inscrições terminam amanhã",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"especializacao-gratuita-do-ifpb-seleciona-40-alunos\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2025/05/pexels-george-milton-7034396-1.jpg\" width=\"640\" /></div>\n<p>",
-      "link": "https://www.horabrasil.com.br/2026/11/15/ifpb-pos-graduacao-ead-gratuita/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 10:00:13 +0000"
     }
   ]
 }
