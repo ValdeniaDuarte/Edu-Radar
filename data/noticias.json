@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-11-28T23:12:01.192716+00:00",
+  "atualizado_em": "2026-11-29T04:54:48.018565+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IF Goiano abre vagas de pós-graduação em Inteligência Artificial e Formação de Professores",
+      "resumo": "<p>O Instituto Federal Goiano (IF Goiano) abriu o processo seletivo para 75 vagas gratuitas em duas pós-graduações lato sensu com início previsto para o primeiro semestre de 2027: 45 vagas em Inteligência Artificial Aplicada a Dados Corporativos (100% EaD, Campus Urutaí) e 30 vagas em Formação de Pr",
+      "link": "https://www.pebsp.com/if-goiano-abre-vagas-de-pos-graduacao-em-inteligencia-artificial-e-formacao-de-professores-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 29 Nov 2026 01:12:51 +0000"
+    },
+    {
+      "titulo": "IFAC oferece vagas para Especialização em Gestão Pública EAD",
+      "resumo": "<p>Gestão Pública EaD no Ifac: 150 vagas gratuitas em cinco polos do Acre, seleção pela nota do Enem e inscrições até 30 de novembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifac-oferece-vagas-para-especializacao-em-gestao-publica-ead/\">IFAC oferece vagas para Especialização em Gestão P",
+      "link": "https://www.pebsp.com/ifac-oferece-vagas-para-especializacao-em-gestao-publica-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 28 Nov 2026 23:33:15 +0000"
+    },
     {
       "titulo": "Instituto Federal abre 1.182 vagas em cursos de graduação gratuitos",
       "resumo": "<p>O Instituto Federal Goiano (IF Goiano) abriu inscrições para o Processo Seletivo Unificado 2027 com 1.182 vagas em 49 ofertas de curso de graduação, distribuídas em 11 campi. A seleção não tem prova: vale a nota do Enem de qualquer edição entre 2013 e 2026, e as inscrições vão até as 23h59 de 10 ",
@@ -38,20 +52,6 @@
       "publicado": "Sat, 28 Nov 2026 19:07:02 +0000"
     },
     {
-      "titulo": "IFSULDEMINAS abre 150 vagas para Especialização em Informática na Educação",
-      "resumo": "<p>O IFSULDEMINAS oferece a pós-graduação em Informática na Educação, em nível de especialização, pelo campus Poços de Caldas. O curso visa capacitar profissionais da educação a conceber e utilizar projetos educacionais que incorporem as Tecnologias da Informação e Comunicação e os Objetos de Aprend",
-      "link": "https://www.pebsp.com/ifsuldeminas-abre-150-vagas-para-especializacao-em-informatica-na-educacao/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 15:11:42 +0000"
-    },
-    {
-      "titulo": "Curso técnico em Administração EaD: 170 vagas abertas no IFNMG",
-      "resumo": "<p>As inscrições para o curso técnico em Administração EaD estão abertas de 27 de novembro a 8 de dezembro de 2026. O curso é ofertado pelo Instituto Federal do Norte de Minas Gerais (IFNMG), Campus Teófilo Otoni, na modalidade a distância semipresencial. IFNMG recebe inscrições para Técnico em Admi",
-      "link": "https://www.pebsp.com/curso-tecnico-em-administracao-ead-170-vagas-abertas-no-ifnmg/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 13:22:21 +0000"
-    },
-    {
       "titulo": "MBA, M.Sc, Ph.D, LL.M, B.Sc… Saiba o que significam todas essas siglas",
       "resumo": "<p>Todo mundo que pesquisou por cursos acadêmicos de qualquer nível fora do Brasil deve ter se deparado com uma verdadeira barragem de siglas, desde as mais conhecidas como &#8220;PhD&#8221; até outras menos óbvias, como &#8220;MRes&#8221;, MSc ou BA. Isso sem falar nas diversas provas e certificado",
       "link": "https://www.estudarfora.org.br/siglas-estudar-fora/",
@@ -64,6 +64,20 @@
       "link": "https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/",
       "fonte": "Estudar Fora",
       "publicado": "Thu, 12 Nov 2026 15:00:31 +0000"
+    },
+    {
+      "titulo": "IFSULDEMINAS abre 150 vagas para Especialização em Informática na Educação",
+      "resumo": "<p>O IFSULDEMINAS oferece a pós-graduação em Informática na Educação, em nível de especialização, pelo campus Poços de Caldas. O curso visa capacitar profissionais da educação a conceber e utilizar projetos educacionais que incorporem as Tecnologias da Informação e Comunicação e os Objetos de Aprend",
+      "link": "https://www.pebsp.com/ifsuldeminas-abre-150-vagas-para-especializacao-em-informatica-na-educacao/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 28 Nov 2026 15:11:42 +0000"
+    },
+    {
+      "titulo": "Curso técnico em Administração EaD: 170 vagas abertas no IFNMG",
+      "resumo": "<p>As inscrições para o curso técnico em Administração EaD estão abertas de 27 de novembro a 8 de dezembro de 2026. O curso é ofertado pelo Instituto Federal do Norte de Minas Gerais (IFNMG), Campus Teófilo Otoni, na modalidade a distância semipresencial. IFNMG recebe inscrições para Técnico em Admi",
+      "link": "https://www.pebsp.com/curso-tecnico-em-administracao-ead-170-vagas-abertas-no-ifnmg/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 28 Nov 2026 13:22:21 +0000"
     },
     {
       "titulo": "USP abre 8 mil vagas em curso a distância sobre Inteligência Artificial na Educação",
@@ -2087,20 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/11/15/ifpb-pos-graduacao-ead-gratuita/",
       "fonte": "Hora Brasil",
       "publicado": "Sun, 15 Nov 2026 10:00:13 +0000"
-    },
-    {
-      "titulo": "Terminam em 20/11 as inscrições para a especialização gratuita, com aulas 100% online, da UFPel",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-20-11-as-inscricoes-para-a-especializacao-gratuita-com-aulas-100-online-UFPel\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/11/pexels-designecologist",
-      "link": "https://www.horabrasil.com.br/2026/11/15/terminam-em-20-11-as-inscricoes-para-a-especializacao-gratuita-com-aulas-100-online-da-ufpel/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 09:32:28 +0000"
-    },
-    {
-      "titulo": "IFCE oferece 540 vagas em cursos técnicos gratuitos para 2027",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"especializacao-gratuita-do-ifce\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"426\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/10/pexels-andrea-piacquadio-762080.jpg\" width=\"640\" /></div>\n<p>O Instituto Federal",
-      "link": "https://www.horabrasil.com.br/2026/11/15/ifce-oferece-540-vagas-em-cursos-tecnicos-gratuitos-para-2027/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 15 Nov 2026 08:00:16 +0000"
     }
   ]
 }
