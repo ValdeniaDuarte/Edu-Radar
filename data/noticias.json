@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-04T20:10:37.183362+00:00",
+  "atualizado_em": "2026-12-05T05:30:50.652057+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "UEPA abre inscrições para Segunda Graduação em Letras-Libras EAD",
+      "resumo": "<p>Segunda graduação em Letras-Libras na UEPA: 150 vagas gratuitas pelo Sistema UAB para quem tem diploma. Inscrições até 9 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/\">UEPA abre inscrições para Segunda Graduação",
+      "link": "https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 23:56:46 +0000"
+    },
+    {
+      "titulo": "Cursos de idiomas, livres e graduação: Confira 3 Universidades com editais abertos",
+      "resumo": "<p>Cursos de idiomas na UFC (1.136 vagas, até 9/12), cursos livres do IFMS sem seleção e 80 vagas de graduação semipresencial na Udesc até 25/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/\">Cursos de idiomas, li",
+      "link": "https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 23:01:28 +0000"
+    },
     {
       "titulo": "IFBA abre vagas gratuitas para especialização em Práticas Educacionais e Juventudes",
       "resumo": "<p>O Instituto Federal da Bahia (IFBA) &#8211; Campus Camaçari, está com inscrições abertas para 50 vagas gratuitas na especialização em Práticas Educacionais e Juventudes na Contemporaneidade. A formação é oferecida pelo Campus Camaçari e contempla profissionais da Educação e graduados em áreas rel",
@@ -29,20 +43,6 @@
       "link": "https://www.pebsp.com/mec-ifrn-e-ifs-abrem-inscricoes-para-cursos-gratuitos-para-professores/",
       "fonte": "PEBSP",
       "publicado": "Fri, 04 Dec 2026 11:40:06 +0000"
-    },
-    {
-      "titulo": "UFRA, UFRJ e IFSC somam 455 vagas em Especialização em Gestão Pública",
-      "resumo": "<p>Três especializações em Gestão Pública estão com inscrições abertas ao mesmo tempo, somando 455 vagas: a da UFRA, gratuita e a distância, com 150 vagas em cinco polos do Pará e prazo até 04/12/2026; a do IPPUR/UFRJ, presencial, com 25 vagas na Turma 2027/2028 e inscrições até 08/12/2026; e a do I",
-      "link": "https://www.pebsp.com/ufra-ufrj-e-ifsc-somam-455-vagas-em-especializacao-em-gestao-publica-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 08:12:00 +0000"
-    },
-    {
-      "titulo": "IF encerra inscrições para Especialização em Gestão Escolar nesta sexta",
-      "resumo": "<p>Especialização gratuita em Gestão Escolar EaD no IFSULDEMINAS: inscrições até 4 de dezembro de 2026 e seleção por sorteio eletrônico, sem prova.</p>\n<p>O post <a href=\"https://www.pebsp.com/if-encerra-inscricoes-para-especializacao-em-gestao-escolar-nesta-sexta/\">IF encerra inscrições para Especi",
-      "link": "https://www.pebsp.com/if-encerra-inscricoes-para-especializacao-em-gestao-escolar-nesta-sexta/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 05:02:38 +0000"
     },
     {
       "titulo": "MEC abre 85 mil vagas em cursos gratuitos, 100% online, de até 180 horas e oferece certificado",
@@ -176,6 +176,20 @@
       "link": "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027/",
       "fonte": "Hora Brasil",
       "publicado": "Fri, 04 Dec 2026 08:00:17 +0000"
+    },
+    {
+      "titulo": "UFRA, UFRJ e IFSC somam 455 vagas em Especialização em Gestão Pública",
+      "resumo": "<p>Três especializações em Gestão Pública estão com inscrições abertas ao mesmo tempo, somando 455 vagas: a da UFRA, gratuita e a distância, com 150 vagas em cinco polos do Pará e prazo até 04/12/2026; a do IPPUR/UFRJ, presencial, com 25 vagas na Turma 2027/2028 e inscrições até 08/12/2026; e a do I",
+      "link": "https://www.pebsp.com/ufra-ufrj-e-ifsc-somam-455-vagas-em-especializacao-em-gestao-publica-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 08:12:00 +0000"
+    },
+    {
+      "titulo": "IF encerra inscrições para Especialização em Gestão Escolar nesta sexta",
+      "resumo": "<p>Especialização gratuita em Gestão Escolar EaD no IFSULDEMINAS: inscrições até 4 de dezembro de 2026 e seleção por sorteio eletrônico, sem prova.</p>\n<p>O post <a href=\"https://www.pebsp.com/if-encerra-inscricoes-para-especializacao-em-gestao-escolar-nesta-sexta/\">IF encerra inscrições para Especi",
+      "link": "https://www.pebsp.com/if-encerra-inscricoes-para-especializacao-em-gestao-escolar-nesta-sexta/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 05:02:38 +0000"
     },
     {
       "titulo": "4 Especializações EAD com 600 vagas e inscrições abertas na UEPA",
@@ -2087,20 +2101,6 @@
       "link": "https://www.pebsp.com/if-goiano-oferece-153-vagas-remanescentes-em-curso-tecnico-ead-de-administracao-inscricoes-ate-19-11/",
       "fonte": "PEBSP",
       "publicado": "Thu, 19 Nov 2026 05:45:53 +0000"
-    },
-    {
-      "titulo": "2 instituições oferecem mais de 4 mil vagas em cursos técnicos EAD; uma encerra inscrições hoje",
-      "resumo": "<p>Cursos técnicos EaD gratuitos somam 4.491 vagas: 153 no IF Goiano Iporá e 4.338 no Senar e-Tec, com inscrições até 24 de novembro</p>\n<p>O post <a href=\"https://www.pebsp.com/2-instituicoes-oferecem-mais-de-4-mil-vagas-em-cursos-tecnicos-ead-uma-encerra-inscricoes-hoje/\">2 instituições oferecem m",
-      "link": "https://www.pebsp.com/2-instituicoes-oferecem-mais-de-4-mil-vagas-em-cursos-tecnicos-ead-uma-encerra-inscricoes-hoje/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 19 Nov 2026 04:27:51 +0000"
-    },
-    {
-      "titulo": "5 Cursos de Formação de 180 horas cada da UFSCar encerram inscrições nesta quinta",
-      "resumo": "<p>As inscrições para formação em educação inclusiva na UFSCar encerram em 19/11/2026, quinta-feira. São cinco formações continuadas a distância, com 4.200 vagas gratuitas para professores da rede pública e profissionais de apoio escolar do Estado de São Paulo. UFSCAR encerra inscrições para Cursos ",
-      "link": "https://www.pebsp.com/5-cursos-de-formacao-de-180-horas-cada-da-ufscar-encerram-inscricoes-nesta-quinta/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 18 Nov 2026 21:54:25 +0000"
     }
   ]
 }
