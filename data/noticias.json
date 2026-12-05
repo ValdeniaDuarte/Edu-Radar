@@ -1,7 +1,28 @@
 {
-  "atualizado_em": "2026-12-05T14:59:18.613603+00:00",
+  "atualizado_em": "2026-12-05T23:40:57.549056+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFRJ abre curso gratuito de educação especial, com 60 horas",
+      "resumo": "<p>Curso de educação especial gratuito do IFRJ tem 60 horas, é a distância e sem mediador. As inscrições vão até 11 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifrj-abre-curso-gratuito-de-educacao-especial-com-60-horas/\">IFRJ abre curso gratuito de educação especial, com 60 hor",
+      "link": "https://www.pebsp.com/ifrj-abre-curso-gratuito-de-educacao-especial-com-60-horas/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 05 Dec 2026 22:58:19 +0000"
+    },
+    {
+      "titulo": "IFTM abre 963 vagas em cursos gratuitos de espanhol, francês e inglês para 2027",
+      "resumo": "<p>O Instituto Federal do Triângulo Mineiro (IFTM) abriu 963 vagas em cursos gratuitos de Espanhol, Francês e Inglês para ingresso no 1º semestre de 2027, divididas entre 503 vagas remanescentes e 460 vagas no nível iniciante. As oportunidades contemplam campi e unidades remotas em Minas Gerais, com",
+      "link": "https://www.pebsp.com/iftm-abre-963-vagas-em-cursos-gratuitos-de-espanhol-frances-e-ingles-para-2027-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 05 Dec 2026 18:10:43 +0000"
+    },
+    {
+      "titulo": "UEPA e UAB abrem 150 vagas gratuitas para segunda graduação em Letras-Libras",
+      "resumo": "<p>Quem já tem diploma de graduação em qualquer área pode conquistar uma segunda formação, gratuita e voltada à acessibilidade: a Universidade do Estado do Pará (UEPA) abriu, pelo Edital nº 169/2026, 150 vagas para o Bacharelado em Letras-Libras, na modalidade semipresencial, pelo Sistema Universida",
+      "link": "https://www.pebsp.com/uepa-e-uab-abrem-150-vagas-gratuitas-para-segunda-graduacao-em-letras-libras-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 05 Dec 2026 15:49:55 +0000"
+    },
     {
       "titulo": "IF abre 400 vagas para Curso Técnico em Manutenção e Suporte de Informática EAD",
       "resumo": "<p>O Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS) abriu inscrições para o Processo Seletivo do Edital 246/2026, destinado a cursos técnicos subsequentes na modalidade a distância (EaD) para o primeiro semestre de 2027. O curso Técnico Subsequente em Manutenção e Suporte de Informática ofe",
@@ -38,25 +59,11 @@
       "publicado": "Sat, 05 Dec 2026 05:45:48 +0000"
     },
     {
-      "titulo": "UEPA abre inscrições para Segunda Graduação em Letras-Libras EAD",
-      "resumo": "<p>Segunda graduação em Letras-Libras na UEPA: 150 vagas gratuitas pelo Sistema UAB para quem tem diploma. Inscrições até 9 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/\">UEPA abre inscrições para Segunda Graduação",
-      "link": "https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 23:56:46 +0000"
-    },
-    {
-      "titulo": "Cursos de idiomas, livres e graduação: Confira 3 Universidades com editais abertos",
-      "resumo": "<p>Cursos de idiomas na UFC (1.136 vagas, até 9/12), cursos livres do IFMS sem seleção e 80 vagas de graduação semipresencial na Udesc até 25/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/\">Cursos de idiomas, li",
-      "link": "https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 23:01:28 +0000"
-    },
-    {
-      "titulo": "IFBA abre vagas gratuitas para especialização em Práticas Educacionais e Juventudes",
-      "resumo": "<p>O Instituto Federal da Bahia (IFBA) &#8211; Campus Camaçari, está com inscrições abertas para 50 vagas gratuitas na especialização em Práticas Educacionais e Juventudes na Contemporaneidade. A formação é oferecida pelo Campus Camaçari e contempla profissionais da Educação e graduados em áreas rel",
-      "link": "https://www.pebsp.com/ifba-abre-vagas-gratuitas-para-especializacao-em-praticas-educacionais-e-juventudes-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 20:05:00 +0000"
+      "titulo": "Especialização gratuita do IFG 2027 abre inscrições e faz seleção por sorteio",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia de Goiás (IFG) está recebendo inscrições para o processo seletivo da especialização</p>\n<p>The post <a href=\"https://infoeducacao.com.br/especializacao-gratuita-do-ifg-2027-abre-inscricoes-e-faz-selecao-por-sorteio/\">Especialização gratuita do",
+      "link": "https://infoeducacao.com.br/especializacao-gratuita-do-ifg-2027-abre-inscricoes-e-faz-selecao-por-sorteio/",
+      "fonte": "InfoEducação",
+      "publicado": "Sat, 05 Dec 2026 15:21:12 +0000"
     },
     {
       "titulo": "Instituto Bauducco abre inscrições para curso gratuito e paga bolsa de R$845",
@@ -115,13 +122,6 @@
       "publicado": "Thu, 03 Dec 2026 15:37:00 +0000"
     },
     {
-      "titulo": "SUS e Fiocruz abrem inscrições para a nova turma do curso gratuito online, de 180 horas, com certificado",
-      "resumo": "<p>Estão abertas as inscrições para a nova turma do curso gratuito e 100% online, que tem carga horária de 180</p>\n<p>The post <a href=\"https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado/\">SUS e Fiocruz abrem inscrições",
-      "link": "https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Thu, 03 Dec 2026 11:32:38 +0000"
-    },
-    {
       "titulo": "Bolsas integrais de pós-graduação na Bélgica, na KU Leuven",
       "resumo": "<p>A Universidade Católica de Leuven (KU Leuven) está com inscrições abertas para seu programa de bolsas integrais de pós-graduação na Bélgica até 15/02! Saiba como se inscrever:</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/bolsas-integrais-de-pos-graduacao-na-belgica-ku-leuven/\">Bolsas i",
       "link": "https://www.estudarfora.org.br/bolsas-integrais-de-pos-graduacao-na-belgica-ku-leuven/",
@@ -157,6 +157,13 @@
       "publicado": "Thu, 26 Nov 2026 15:00:26 +0000"
     },
     {
+      "titulo": "IFMT abre 140 vagas para especialização gratuita 100% online 2027",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifmt-abre-140-vagas-para-especializacao-gratuita-100-online-2027\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/2149153822-1.jpg\" width=\"1000\" /></div>\n<p>As p",
+      "link": "https://www.horabrasil.com.br/2026/12/05/ifmt-abre-140-vagas-para-especializacao-gratuita-100-online-2027/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 05 Dec 2026 15:25:12 +0000"
+    },
+    {
       "titulo": "IFPA prorroga as inscrições para a seleção da especialização gratuita 2027",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"cursos-de-especializacao-gratuitos-vagas-IFPA-especialização-gratuita\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"400\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/05/ifpa.png\" width=\"600\" /></div>\n<p>As pesso",
       "link": "https://www.horabrasil.com.br/2026/12/05/ifpa-prorroga-as-inscricoes-para-a-selecao-da-especializacao-gratuita-2027/",
@@ -169,6 +176,34 @@
       "link": "https://www.horabrasil.com.br/2026/12/04/ssa-2027-da-upe-confira-os-horarios-das-provas-do-ssa-1-e-2-e-o-que-levar/",
       "fonte": "Hora Brasil",
       "publicado": "Fri, 04 Dec 2026 15:00:48 +0000"
+    },
+    {
+      "titulo": "UEPA abre inscrições para Segunda Graduação em Letras-Libras EAD",
+      "resumo": "<p>Segunda graduação em Letras-Libras na UEPA: 150 vagas gratuitas pelo Sistema UAB para quem tem diploma. Inscrições até 9 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/\">UEPA abre inscrições para Segunda Graduação",
+      "link": "https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 23:56:46 +0000"
+    },
+    {
+      "titulo": "Cursos de idiomas, livres e graduação: Confira 3 Universidades com editais abertos",
+      "resumo": "<p>Cursos de idiomas na UFC (1.136 vagas, até 9/12), cursos livres do IFMS sem seleção e 80 vagas de graduação semipresencial na Udesc até 25/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/\">Cursos de idiomas, li",
+      "link": "https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 23:01:28 +0000"
+    },
+    {
+      "titulo": "IFBA abre vagas gratuitas para especialização em Práticas Educacionais e Juventudes",
+      "resumo": "<p>O Instituto Federal da Bahia (IFBA) &#8211; Campus Camaçari, está com inscrições abertas para 50 vagas gratuitas na especialização em Práticas Educacionais e Juventudes na Contemporaneidade. A formação é oferecida pelo Campus Camaçari e contempla profissionais da Educação e graduados em áreas rel",
+      "link": "https://www.pebsp.com/ifba-abre-vagas-gratuitas-para-especializacao-em-praticas-educacionais-e-juventudes-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 04 Dec 2026 20:05:00 +0000"
+    },
+    {
+      "titulo": "SUS e Fiocruz abrem inscrições para a nova turma do curso gratuito online, de 180 horas, com certificado",
+      "resumo": "<p>Estão abertas as inscrições para a nova turma do curso gratuito e 100% online, que tem carga horária de 180</p>\n<p>The post <a href=\"https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado/\">SUS e Fiocruz abrem inscrições",
+      "link": "https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 03 Dec 2026 11:32:38 +0000"
     },
     {
       "titulo": "Terminam em 09/12 as inscrições para o Bacharelado gratuito EAD em Administração Pública 2027",
@@ -2066,41 +2101,6 @@
       "link": "https://www.pebsp.com/ifce-abre-vagas-para-curso-de-jogos-digitais-que-paga-bolsa-de-ate-r-1-950/",
       "fonte": "PEBSP",
       "publicado": "Fri, 20 Nov 2026 08:05:03 +0000"
-    },
-    {
-      "titulo": "IFSP abre vagas para especialização gratuita em PROEJA",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP) abriu seleção para o curso gratuito de Pós-Graduação Lato Sensu em Educação Profissional Integrada à Educação Básica na Modalidade de Educação de Jovens e Adultos (PROEJA), com 20 vagas destinadas ao ingresso no 1º semestre",
-      "link": "https://www.pebsp.com/ifsp-abre-vagas-para-especializacao-gratuita-em-proeja-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 06:50:33 +0000"
-    },
-    {
-      "titulo": "IFSULDEMINAS tem inscrições abertas para Especialização em Educação Matemática EAD",
-      "resumo": "<p>Especialização em Educação Matemática gratuita e EaD no IFSULDEMINAS: 50 vagas por sorteio, com inscrições até 4 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsuldeminas-tem-inscricoes-abertas-para-especializacao-em-educacao-matematica-ead/\">IFSULDEMINAS tem inscrições abert",
-      "link": "https://www.pebsp.com/ifsuldeminas-tem-inscricoes-abertas-para-especializacao-em-educacao-matematica-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 19 Nov 2026 23:49:50 +0000"
-    },
-    {
-      "titulo": "IFRS abre seleção para especialização gratuita em Tecnologias Aplicadas à Educação",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS), por meio do Campus Rio Grande, abriu as inscrições para o processo seletivo do curso gratuito de Pós-Graduação Lato Sensu em Tecnologias Aplicadas à Educação. Com 20 vagas disponíveis para ingresso no ano letivo de",
-      "link": "https://www.pebsp.com/ifrs-abre-selecao-para-especializacao-gratuita-em-tecnologias-aplicadas-a-educacao-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 19 Nov 2026 21:34:22 +0000"
-    },
-    {
-      "titulo": "IFSP abre vagas para pós-graduação gratuita em Educação, Ciência e Tecnologia",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP), por meio do Campus São Carlos, abriu processo seletivo para o curso gratuito de Pós-Graduação Lato Sensu em Educação: Ciência, Tecnologia e Sociedade, com 30 vagas para ingresso no primeiro semestre de 2027. As inscrições ",
-      "link": "https://www.pebsp.com/ifsp-abre-vagas-para-pos-graduacao-gratuita-em-educacao-ciencia-e-tecnologia-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 19 Nov 2026 17:15:00 +0000"
-    },
-    {
-      "titulo": "MEC oferece 5 mil vagas em curso gratuito online com certificado",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"gestão-ead-mec-abre-vagas-em-14-cursos-gratuitos-online-com-certificado-que-tem-carga-horaria-entre-90h-e-360h\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"380\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/04/m",
-      "link": "https://www.horabrasil.com.br/2026/11/19/mec-oferece-5-mil-vagas-em-curso-gratuito-online-com-certificado/",
-      "fonte": "Hora Brasil",
-      "publicado": "Thu, 19 Nov 2026 09:00:40 +0000"
     }
   ]
 }
