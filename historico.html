@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Consulte oportunidades educacionais anteriores no arquivo do Edu Radar."
+    >
+
+    <title>Histórico | Edu Radar</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <script src="assets/historico.js" defer></script>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <div class="topo">
+                <a href="index.html" class="logo">
+                    Edu Radar
+                </a>
+
+                <nav>
+                    <a href="index.html">Oportunidades atuais</a>
+                    <a href="historico.html" aria-current="page">Histórico</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container pagina-historico">
+
+        <section class="introducao">
+            <h1>Arquivo de oportunidades</h1>
+
+            <p>
+                Consulte oportunidades educacionais publicadas anteriormente.
+                Utilize os filtros para encontrar editais, cursos, bolsas e
+                outras oportunidades dos últimos três meses.
+            </p>
+        </section>
+
+        <section class="painel-filtros">
+
+            <h2>Pesquisar no histórico</h2>
+
+            <div class="grupo-filtros">
+
+                <div class="campo-filtro">
+                    <label for="buscaHistorico">
+                        Buscar oportunidade
+                    </label>
+
+                    <input
+                        type="search"
+                        id="buscaHistorico"
+                        placeholder="Digite um título ou palavra-chave..."
+                    >
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtroDataInicio">
+                        Data inicial
+                    </label>
+
+                    <input
+                        type="date"
+                        id="filtroDataInicio"
+                    >
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtroDataFim">
+                        Data final
+                    </label>
+
+                    <input
+                        type="date"
+                        id="filtroDataFim"
+                    >
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtroCategoriaHistorico">
+                        Categoria
+                    </label>
+
+                    <select id="filtroCategoriaHistorico">
+                        <option value="">Todas as categorias</option>
+                        <option value="Graduação">Graduação</option>
+                        <option value="Pós-graduação">Pós-graduação</option>
+                        <option value="Técnico">Técnico</option>
+                        <option value="Tecnólogo">Tecnólogo</option>
+                        <option value="Mestrado">Mestrado</option>
+                        <option value="Doutorado">Doutorado</option>
+                        <option value="Cursos livres e profissionalizantes">
+                            Cursos livres e profissionalizantes
+                        </option>
+                        <option value="Bolsas de estudo">
+                            Bolsas de estudo
+                        </option>
+                        <option value="Auxílios estudantis">
+                            Auxílios estudantis
+                        </option>
+                        <option value="Incentivos educacionais">
+                            Incentivos educacionais
+                        </option>
+                        <option value="Outras oportunidades educacionais">
+                            Outras oportunidades educacionais
+                        </option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtroFonteHistorico">
+                        Fonte
+                    </label>
+
+                    <select id="filtroFonteHistorico">
+                        <option value="">Todas as fontes</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button
+                type="button"
+                id="limparFiltrosHistorico"
+            >
+                Limpar filtros
+            </button>
+
+        </section>
+
+        <section class="resultados-historico">
+
+            <div class="cabecalho-resultados">
+                <h2>Oportunidades encontradas</h2>
+
+                <p id="contadorHistorico">
+                    Carregando oportunidades...
+                </p>
+            </div>
+
+            <p
+                id="statusHistorico"
+                role="status"
+                aria-live="polite"
+            >
+                Carregando o arquivo histórico...
+            </p>
+
+            <div
+                id="gradeHistorico"
+                class="grade"
+            >
+            </div>
+
+        </section>
+
+        <div class="voltar-inicio">
+            <a href="index.html">
+                ← Voltar para oportunidades atuais
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Projeto desenvolvido por Valdênia Duarte.</p>
+    </footer>
+
+</body>
+</html>
