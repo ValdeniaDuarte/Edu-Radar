@@ -39,7 +39,6 @@ from config import (
     DIAS_RETENCAO,
     INTERVALO_ENTRE_FONTES,
     TIMEOUT_SEGUNDOS,
-    LIMITE_NOTICIAS_ATUAIS,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -261,12 +260,12 @@ def data_da_entrada(entry):
 
         if valor:
             try:
-                data = datetime.fromtimestamp(
-                    time.mktime(valor),
-                    tz=timezone.utc,
+                data = datetime(
+                    *valor[:6],
+                    tzinfo=timezone.utc,
                 )
                 return data
-            except (TypeError, ValueError, OverflowError, OSError):
+            except (TypeError, ValueError, OverflowError):
                 pass
 
     for campo in ("published", "updated", "created", "date"):
@@ -602,9 +601,6 @@ def main():
 
     atuais, historico = separar_atual_e_historico(acervo_completo)
 
-    # Limite de segurança somente para a página principal.
-    # O histórico completo continua preservado.
-    atuais = atuais[:LIMITE_NOTICIAS_ATUAIS]
 
     salvar_json(ARQUIVO_ATUAIS, atuais)
     salvar_json(ARQUIVO_HISTORICO, historico)
