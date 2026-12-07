@@ -1,14 +1,177 @@
 
-<footer class="rodape">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <a href="index.html" class="rodape-marca">Edu Radar</a>
+  <meta name="description" content="Encontre oportunidades educacionais gratuitas, bolsas de estudo, cursos técnicos, graduação e pós-graduação no Brasil e no exterior.">
 
-  <p>
-    Conectando pessoas a oportunidades de educação.
-  </p>
+  <meta name="theme-color" content="#142d4e">
 
-  <p class="rodape-creditos">
-    Projeto desenvolvido por <strong>Valdênia Duarte</strong>.
-  </p>
+  <title>Edu Radar | Oportunidades para aprender e crescer</title>
 
-</footer>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+  <header class="topo">
+    <div class="topo-conteudo">
+
+      <a href="index.html" class="marca" aria-label="Edu Radar - Página inicial">
+        <span class="marca-icone">ER</span>
+        <span class="marca-nome">Edu Radar</span>
+      </a>
+
+      <nav class="navegacao" aria-label="Navegação principal">
+        <a href="index.html" class="link-ativo">Início</a>
+        <a href="historico.html">Histórico</a>
+      </nav>
+
+    </div>
+
+    <section class="apresentacao">
+      <span class="etiqueta-apresentacao">
+        EDUCAÇÃO E OPORTUNIDADES
+      </span>
+
+      <h1>Seu próximo passo começa com uma oportunidade.</h1>
+
+      <p>
+        Descubra cursos, bolsas, formação técnica e oportunidades
+        acadêmicas no Brasil e no exterior.
+      </p>
+
+      <div class="resumo-projeto">
+        <span>Informação educacional</span>
+        <span>Oportunidades gratuitas</span>
+        <span>Fontes consultáveis</span>
+      </div>
+
+    </section>
+  </header>
+
+  <main class="conteudo-principal">
+
+    <section class="secao-busca">
+
+      <div class="titulo-secao">
+        <div>
+          <span class="subtitulo">EXPLORE AS POSSIBILIDADES</span>
+          <h2>Encontre sua oportunidade</h2>
+          <p>
+            Pesquise por curso, instituição, área de interesse ou palavra-chave.
+          </p>
+        </div>
+      </div>
+
+      <div class="controles">
+
+        <div class="campo-busca">
+          <label for="busca">O que você está procurando?</label>
+          <input
+            id="busca"
+            type="search"
+            placeholder="Ex.: enfermagem, tecnologia, mestrado..."
+          >
+        </div>
+
+        <div class="campo-filtro">
+          <label for="filtroCategoria">Categoria</label>
+          <select id="filtroCategoria">
+            <option value="">Todas as categorias</option>
+          </select>
+        </div>
+
+        <div class="campo-filtro">
+          <label for="filtroModalidade">Modalidade</label>
+          <select id="filtroModalidade">
+            <option value="">Todas as modalidades</option>
+            <option value="EAD">EAD</option>
+            <option value="Presencial">Presencial</option>
+            <option value="Híbrido">Híbrido</option>
+          </select>
+        </div>
+
+        <div class="campo-filtro">
+          <label for="filtroGratuito">Investimento</label>
+          <select id="filtroGratuito">
+            <option value="">Todas as oportunidades</option>
+            <option value="sim">Gratuitas</option>
+            <option value="nao">Outras oportunidades</option>
+          </select>
+        </div>
+
+        <div class="campo-filtro">
+          <label for="filtroFonte">Instituição ou fonte</label>
+          <select id="filtroFonte">
+            <option value="">Todas as fontes</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="acoes-filtros">
+        <button type="button" id="limparFiltros">
+          Limpar filtros
+        </button>
+        <span id="contadorResultados"></span>
+      </div>
+
+    </section>
+
+    <section class="secao-oportunidades">
+
+      <div class="cabecalho-oportunidades">
+        <div>
+          <span class="subtitulo">OPORTUNIDADES RECENTES</span>
+          <h2>Oportunidades em destaque</h2>
+        </div>
+
+        <span id="statusAtualizacao" class="status-atualizacao">
+          Preparando informações...
+        </span>
+      </div>
+
+      <div id="grade" class="grade">
+        <p class="carregando">
+          Carregando oportunidades...
+        </p>
+      </div>
+
+    </section>
+
+    <section class="aviso-projeto">
+      <div class="aviso-icone">i</div>
+
+      <div>
+        <h3>Informação para abrir caminhos</h3>
+        <p>
+          O Edu Radar reúne oportunidades divulgadas por instituições
+          e fontes externas. Consulte sempre o edital ou a página oficial
+          antes de realizar sua inscrição.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+
+    <a href="index.html" class="rodape-marca">Edu Radar</a>
+
+    <p>
+      Conectando pessoas a oportunidades de educação.
+    </p>
+
+    <p class="rodape-creditos">
+      Projeto desenvolvido por <strong>Valdênia Duarte</strong>.
+    </p>
+
+  </footer>
+
+  <script src="assets/script.js"></script>
+
+</body>
+</html>
