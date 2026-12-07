@@ -1,20 +1,31 @@
-name: Atualizar noticias do Edu Radar
+
+name: Atualizar oportunidades do Edu Radar
 
 on:
   schedule:
-    # Roda a cada 6 horas (horario UTC). Ajuste a vontade.
-    - cron: "0 */6 * * *"
-  workflow_dispatch: {}  # permite rodar manualmente pelo botao "Run workflow"
+    # Horários de Brasília: 08h17, 13h17 e 18h17
+    # O GitHub utiliza UTC: 11h17, 16h17 e 21h17
+    - cron: "17 11,16,21 * * *"
+
+  # Permite executar manualmente pelo GitHub
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: edu-radar-atualizacao
+  cancel-in-progress: false
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout do repositorio
+      - name: Baixar o repositorio
         uses: actions/checkout@v4
+        with:
+          ref: desenvolvimento-2.0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -24,13 +35,21 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
-      - name: Buscar e filtrar noticias
+      - name: Coletar oportunidades educacionais
         run: python scripts/fetch_news.py
 
-      - name: Commitar mudancas (se houver)
+      - name: Salvar dados atualizados
         run: |
           git config user.name "edu-radar-bot"
           git config user.email "actions@github.com"
-          git add data/noticias.json data/ultimo_log.txt
-          git diff --cached --quiet || git commit -m "Atualizacao automatica de noticias"
-          git push
+
+          git add data/noticias.json
+          git add data/historico.json
+          git add data/ultimo_log.txt
+
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nos dados."
+          else
+            git commit -m "Atualizacao automatica do Edu Radar"
+            git push origin HEAD:desenvolvimento-2.0
+          fi
