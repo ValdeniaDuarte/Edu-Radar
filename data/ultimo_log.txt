@@ -1,55 +1,68 @@
-Edu Radar - execução iniciada em 2026-12-07T05:34:08.695884+00:00
+=======================================================
+EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
+Data: 2026-12-07T17:48:45.743491+00:00
+=======================================================
 
-=== Fonte: Na Prática (confiança: confirmada) ===
-  [aviso] https://www.napratica.org.br/feed/ respondeu status 404.
-  [FALHOU] Nenhuma URL candidata funcionou para Na Prática.
+=== Fonte: Na Prática ===
+  [AVISO] Na Prática: HTTP 404
+  [FALHOU] Não foi possível acessar Na Prática.
 
-=== Fonte: PEBSP (confiança: alta (WordPress confirmado)) ===
-  [OK] Usando: https://www.pebsp.com/feed/ (10 itens no feed)
-  -> 7 itens passaram no filtro de palavras-chave.
+=== Fonte: PEBSP ===
+  [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
+  -> 9 oportunidades aprovadas no filtro.
 
-=== Fonte: Intercarreira (confiança: não confirmada - palpite padrão) ===
-  [erro] falha ao buscar https://www.intercarreira.com.br/feed/: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
-  [erro] falha ao buscar https://intercarreira.com.br/feed/: HTTPSConnectionPool(host='intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='intercarreira.com.br', port=443): Failed to resolve 'intercarreira.com.br' ([Errno -2] Name or service not known)"))
-  [FALHOU] Nenhuma URL candidata funcionou para Intercarreira.
+=== Fonte: Intercarreira ===
+  [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
+  [ERRO] Intercarreira: HTTPSConnectionPool(host='intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='intercarreira.com.br', port=443): Failed to resolve 'intercarreira.com.br' ([Errno -2] Name or service not known)"))
+  [FALHOU] Não foi possível acessar Intercarreira.
 
-=== Fonte: InfoEducação (confiança: não confirmada - domínio precisa ser checado) ===
-  [OK] Usando: https://www.infoeducacao.com.br/feed/ (10 itens no feed)
-  -> 9 itens passaram no filtro de palavras-chave.
+=== Fonte: InfoEducação ===
+  [OK] https://www.infoeducacao.com.br/feed/ — 10 itens encontrados.
+  -> 10 oportunidades aprovadas no filtro.
 
-=== Fonte: CIEE (confiança: não confirmada - site institucional, pode não ter /feed/) ===
-  [aviso] https://www.ciee.org.br/feed/ respondeu 200 mas sem itens no feed.
-  [aviso] https://www.ciee.org.br/portal/feed/ respondeu 200 mas sem itens no feed.
-  [FALHOU] Nenhuma URL candidata funcionou para CIEE.
+=== Fonte: CIEE ===
+  [AVISO] CIEE: feed sem itens.
+  [AVISO] CIEE: feed sem itens.
+  [FALHOU] Não foi possível acessar CIEE.
 
-=== Fonte: IFRS (confiança: não confirmada - portais de institutos federais variam muito) ===
-  [OK] Usando: https://ifrs.edu.br/feed/ (10 itens no feed)
-  -> 0 itens passaram no filtro de palavras-chave.
+=== Fonte: IFRS ===
+  [OK] https://ifrs.edu.br/feed/ — 10 itens encontrados.
+  -> 1 oportunidades aprovadas no filtro.
 
-=== Fonte: IFMG (confiança: não confirmada - portais de institutos federais variam muito) ===
-  [aviso] https://www.ifmg.edu.br/feed/ respondeu status 404.
-  [aviso] https://ifmg.edu.br/feed/ respondeu 200 mas sem itens no feed.
-  [FALHOU] Nenhuma URL candidata funcionou para IFMG.
+=== Fonte: IFMG ===
+  [AVISO] IFMG: HTTP 404
+  [AVISO] IFMG: feed sem itens.
+  [FALHOU] Não foi possível acessar IFMG.
 
-=== Fonte: CPG Click Petróleo e Gás (confiança: alta (WordPress confirmado)) ===
-  [OK] Usando: https://clickpetroleoegas.com.br/feed/ (40 itens no feed)
-  -> 0 itens passaram no filtro de palavras-chave.
+=== Fonte: CPG Click Petróleo e Gás ===
+  [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
+  -> 4 oportunidades aprovadas no filtro.
 
-=== Fonte: CNN Brasil (confiança: não confirmada - feed geral, vai exigir filtro rígido) ===
-  [OK] Usando: https://www.cnnbrasil.com.br/feed/ (60 itens no feed)
-  -> 0 itens passaram no filtro de palavras-chave.
+=== Fonte: CNN Brasil ===
+  [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
+  -> 1 oportunidades aprovadas no filtro.
 
-=== Fonte: Estudar Fora (confiança: alta (WordPress confirmado) - foco em bolsas no exterior) ===
-  [OK] Usando: https://www.estudarfora.org.br/feed/ (10 itens no feed)
-  -> 5 itens passaram no filtro de palavras-chave.
+=== Fonte: Estudar Fora ===
+  [OK] https://www.estudarfora.org.br/feed/ — 10 itens encontrados.
+  -> 7 oportunidades aprovadas no filtro.
 
-=== Fonte: Hora Brasil (confiança: confirmada - conteúdo muito alinhado (cursos gratuitos, EAD, editais)) ===
-  [OK] Usando: https://www.horabrasil.com.br/feed/ (10 itens no feed)
-  -> 5 itens passaram no filtro de palavras-chave.
+=== Fonte: Hora Brasil ===
+  [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
+  -> 6 oportunidades aprovadas no filtro.
 
-=== Fonte: MEC (Ministério da Educação) (confiança: não confirmada - portais gov.br variam o padrão de RSS por ministério) ===
-  [aviso] https://www.gov.br/mec/pt-br/assuntos/noticias/RSS respondeu status 404.
-  [aviso] https://www.gov.br/mec/pt-br/assuntos/noticias/site-feed respondeu status 404.
-  [FALHOU] Nenhuma URL candidata funcionou para MEC (Ministério da Educação).
+=== Fonte: MEC ===
+  [AVISO] MEC: HTTP 404
+  [AVISO] MEC: HTTP 404
+  [FALHOU] Não foi possível acessar MEC.
 
-Total final salvo em noticias.json: 300
+Carregando acervo existente...
+Atuais existentes: 300
+Histórico existente: 0
+Novas oportunidades encontradas: 38
+
+=======================================================
+RESULTADO DA ATUALIZAÇÃO
+Oportunidades na página principal: 320
+Oportunidades no histórico: 0
+Total preservado no acervo: 320
+=======================================================
