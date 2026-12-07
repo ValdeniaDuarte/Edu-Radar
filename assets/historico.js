@@ -234,24 +234,8 @@ async function carregarHistorico() {
                 ? dados.noticias
                 : [];
 
-        // Considera somente os registros com data nos últimos 90 dias
-        // anteriores à data atual, conforme a proposta do arquivo.
-        const hoje = new Date();
-        const limite = new Date(hoje);
-        limite.setDate(limite.getDate() - 90);
-
-        const inicioISO = limite.toISOString().slice(0, 10);
-        const hojeISO = hoje.toISOString().slice(0, 10);
-
-        oportunidades = oportunidades.filter(item => {
-            const data = item.publicado_iso || item.publicado || "";
-
-            if (!data) return false;
-
-            const dia = data.slice(0, 10);
-
-            return dia >= inicioISO && dia <= hojeISO;
-        });
+        // Preserva todas as oportunidades arquivadas.
+        // A consulta por datas será feita pelos filtros da página.
 
         preencherFontes();
         filtrarOportunidades();
