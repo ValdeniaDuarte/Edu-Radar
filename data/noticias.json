@@ -1,7 +1,49 @@
 {
-  "atualizado_em": "2026-12-07T05:34:38.592254+00:00",
+  "atualizado_em": "2026-12-07T18:02:30.208470+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "UERN oferece 200 vagas no Bacharelado em Administração Pública EAD",
+      "resumo": "<p>A UERN abriu inscrições para o Processo Seletivo Especial em Educação a Distância (PSEEaD) 2026, destinado ao ingresso no Curso de Bacharelado em Administração Pública. A seleção é conduzida pela Diretoria de Educação a Distância (DEaD) da universidade e o curso é financiado pela Universidade Abe",
+      "link": "https://www.pebsp.com/uern-oferece-200-vagas-no-bacharelado-em-administracao-publica-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 07 Dec 2026 17:49:00 +0000"
+    },
+    {
+      "titulo": "UEPA abre 150 vagas em especialização em Ensino de Ciências",
+      "resumo": "<p>A Universidade do Estado do Pará (UEPA) oferece especialização em Ensino de Ciências (Ciência é 10!), na modalidade a distância, no âmbito do Sistema UAB/CAPES. O curso tem carga horária de 480 horas e é destinado a candidatos com diploma de graduação que estejam em exercício docente na educação ",
+      "link": "https://www.pebsp.com/uepa-abre-150-vagas-em-especializacao-em-ensino-de-ciencias/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 07 Dec 2026 13:08:20 +0000"
+    },
+    {
+      "titulo": "IF Goiano abre 45 vagas gratuitas de Especialização em Inteligência Artificial 100% EAD",
+      "resumo": "<p>O Instituto Federal Goiano (IF Goiano) abriu 45 vagas gratuitas na pós-graduação lato sensu em Inteligência Artificial Aplicada a Dados Corporativos, com ingresso no primeiro semestre de 2027. O curso é 100% EaD, com aulas síncronas à noite, é ofertado pelo Campus Urutaí e aceita graduados de qua",
+      "link": "https://www.pebsp.com/if-goiano-abre-45-vagas-gratuitas-de-especializacao-em-inteligencia-artificial-100-ead-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 07 Dec 2026 11:12:01 +0000"
+    },
+    {
+      "titulo": "Gestão Escolar EAD: Universidade tem 150 vagas abertas para Especialização da UAB",
+      "resumo": "<p>A Universidade Estadual Vale do Acaraú (UVA) abre inscrições para a Especialização em Gestão Escolar (CAPES), pós-graduação lato sensu na modalidade a distância, realizada no âmbito do Programa Universidade Aberta do Brasil (UAB). Podem se candidatar portadores de diploma de licenciatura. O proce",
+      "link": "https://www.pebsp.com/gestao-escolar-ead-universidade-tem-150-vagas-abertas-para-especializacao-da-uab/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 07 Dec 2026 09:27:18 +0000"
+    },
+    {
+      "titulo": "Universidade Federal abre vagas de Especialiação em Estudos Africanos",
+      "resumo": "<p>A Universidade do Estado da Bahia (UNEB) abriu 32 vagas para o curso presencial de Pós-Graduação Lato Sensu – Especialização em Estudos Africanos e Representações da África, ofertado no Departamento de Educação (DEDC), Campus XV, em Valença (BA), com ingresso no semestre letivo 2027.1. Regido pel",
+      "link": "https://www.pebsp.com/universidade-federal-abre-vagas-de-especialiacao-em-estudos-africanos-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 07 Dec 2026 07:55:44 +0000"
+    },
+    {
+      "titulo": "Educação Matemática: UVA abre 150 vagas em cinco polos do Ceará",
+      "resumo": "<p>A Universidade Estadual Vale do Acaraú (UVA) abre inscrições para a Especialização em Tendências da Educação Matemática, pós-graduação lato sensu a distância vinculada ao Programa Universidade Aberta do Brasil (UAB). O curso destina-se a portadores de diploma de licenciatura em Matemática, Física",
+      "link": "https://www.pebsp.com/educacao-matematica-uva-abre-150-vagas-em-cinco-polos-do-ceara/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 07 Dec 2026 05:45:16 +0000"
+    },
     {
       "titulo": "Fiocruz abre 1 mil vagas para Especialização 100% EAD",
       "resumo": "<p>Especialização gratuita Fiocruz sobre violência contra mulheres tem 1.000 vagas EaD e inscrições até 15 de janeiro de 2027, pela plataforma Acesso.</p>\n<p>O post <a href=\"https://www.pebsp.com/fiocruz-abre-1-mil-vagas-para-especializacao-100-ead/\">Fiocruz abre 1 mil vagas para Especialização 100%",
@@ -17,39 +59,18 @@
       "publicado": "Sun, 06 Dec 2026 21:02:24 +0000"
     },
     {
-      "titulo": "Universidade abre vagas para Especialização em Língua Inglesa EAD",
-      "resumo": "<p>A Universidade Estadual Vale do Acaraú (UVA) recebe inscrições para a Especialização em Ensino de Língua Inglesa, pós-graduação lato sensu na modalidade a distância, vinculada ao Programa Universidade Aberta do Brasil (UAB). O curso se dirige a portadores de diploma de graduação em Letras ou Peda",
-      "link": "https://www.pebsp.com/universidade-abre-vagas-para-especializacao-em-lingua-inglesa-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 19:45:22 +0000"
+      "titulo": "SENAR abre inscrições para curso online gratuito de Produção de Flores e oferece certificado",
+      "resumo": "<p>O Serviço Nacional de Aprendizagem Rural (Senar) está recebendo inscrições para o curso gratuito e totalmente online sobre Produção de</p>\n<p>The post <a href=\"https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-online-gratuito-de-producao-de-flores-e-oferece-certificado/\">SENAR abre ins",
+      "link": "https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-online-gratuito-de-producao-de-flores-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 07 Dec 2026 10:21:40 +0000"
     },
     {
-      "titulo": "Institutos Federais têm mais de 2.500 vagas em Cursos Técnicos EAD Gratuitos",
-      "resumo": "<p>Cursos técnicos EaD gratuitos para 2027: IF Goiano e IFMS somam 2.565 vagas, com inscrições até 6 e 7 de dezembro e seleção por sorteio.</p>\n<p>O post <a href=\"https://www.pebsp.com/institutos-federais-tem-mais-de-2-500-vagas-em-cursos-tecnicos-ead-gratuitos/\">Institutos Federais têm mais de 2.50",
-      "link": "https://www.pebsp.com/institutos-federais-tem-mais-de-2-500-vagas-em-cursos-tecnicos-ead-gratuitos/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 18:48:08 +0000"
-    },
-    {
-      "titulo": "IFMG e UNEB somam 112 vagas em cursos de pós-graduação gratuitos",
-      "resumo": "<p>Duas instituições públicas de ensino superior abriram 112 vagas em cursos de pós-graduação lato sensu com ingresso previsto para o 1º semestre de 2027. O Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus São João Evangelista oferta 80 vagas gratuitas na modalidad",
-      "link": "https://www.pebsp.com/ifmg-e-uneb-somam-112-vagas-em-cursos-de-pos-graduacao-gratuitos-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 17:38:00 +0000"
-    },
-    {
-      "titulo": "Instituto Federal abre vagas para Especialização em Design Educacional EAD",
-      "resumo": "<p>Especialização em Design Educacional do Ifes tem 80 vagas gratuitas a distância, sem prova, com sorteio em 22/12. Inscrições até 17/12.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-federal-abre-vagas-para-especializacao-em-design-educacional-ead/\">Instituto Federal abre vagas para Espec",
-      "link": "https://www.pebsp.com/instituto-federal-abre-vagas-para-especializacao-em-design-educacional-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 15:45:23 +0000"
-    },
-    {
-      "titulo": "UnB abre 1.939 vagas em cursos de extensão EaD em Educação Inclusiva",
-      "resumo": "<p>A Universidade de Brasília (UnB) abriu 1.939 vagas gratuitas em três cursos de extensão na modalidade a distância voltados à Educação Especial Inclusiva, com inscrições abertas até o dia 10 de dezembro de 2026. A iniciativa é realizada pelo Centro de Referência em Formação Continuada e em Serviço",
-      "link": "https://www.pebsp.com/unb-abre-1-939-vagas-em-cursos-de-extensao-ead-em-educacao-inclusiva-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 09:12:57 +0000"
+      "titulo": "SENAR abre inscrições para curso gratuito online sobre Reforma Tributária e oferece certificado",
+      "resumo": "<p>O Serviço Nacional de Aprendizagem Rural (Senar) está recebendo inscrições para o curso gratuito e totalmente online sobre Reforma Tributária:</p>\n<p>The post <a href=\"https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-gratuito-online-sobre-reforma-tributaria-e-oferece-certificado/\">SEN",
+      "link": "https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-gratuito-online-sobre-reforma-tributaria-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 07 Dec 2026 09:57:01 +0000"
     },
     {
       "titulo": "Inscrições abertas para os cursos gratuitos online sobre Games do SENAC que oferecem certificado",
@@ -101,18 +122,11 @@
       "publicado": "Sat, 05 Dec 2026 09:57:25 +0000"
     },
     {
-      "titulo": "MEC abre 85 mil vagas em cursos gratuitos, 100% online, de até 180 horas e oferece certificado",
-      "resumo": "<p>O Ministério da Educação está recebendo inscrições para nove cursos gratuitos, 100% online e com certificado, que poderão ser feitos</p>\n<p>The post <a href=\"https://infoeducacao.com.br/mec-abre-85-mil-vagas-em-cursos-gratuitos-100-online-de-ate-180-horas-e-oferece-certificado/\">MEC abre 85 mil v",
-      "link": "https://infoeducacao.com.br/mec-abre-85-mil-vagas-em-cursos-gratuitos-100-online-de-ate-180-horas-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Fri, 04 Dec 2026 17:22:29 +0000"
-    },
-    {
-      "titulo": "UEPA abre 150 vagas na segunda graduação gratuita em Bacharelado em Letras-Libras",
-      "resumo": "<p>A Universidade do Estado do Pará (UEPA) abriu 150 vagas no curso de segunda graduação em Bacharelado em Letras-Libras, que</p>\n<p>The post <a href=\"https://infoeducacao.com.br/uepa-abre-150-vagas-na-segunda-graduacao-gratuita-em-bacharelado-em-letras-libras/\">UEPA abre 150 vagas na segunda gradua",
-      "link": "https://infoeducacao.com.br/uepa-abre-150-vagas-na-segunda-graduacao-gratuita-em-bacharelado-em-letras-libras/",
-      "fonte": "InfoEducação",
-      "publicado": "Fri, 04 Dec 2026 16:14:20 +0000"
+      "titulo": "Curso gratuito da Alstom com o Senai tem inscrições até 18 de dezembro e seleção para cerca de 40 vagas de eletricista nas linhas 8 e 9 de SP",
+      "resumo": "<p>Curso de 108 horas da Alstom com o Senai-SP tem 40 vagas, inscrições até 18 de dezembro e aulas de fevereiro a abril de 2027. Os alunos poderão concorrer a vagas na implantação do novo sistema de controle de trens, que a ViaMobilidade prevê concluir em 2030. Quem quer trabalhar como eletricista e",
+      "link": "https://clickpetroleoegas.com.br/curso-gratuito-da-alstom-com-o-senai-tem-inscricoes-ate-18-de-dezembro-e-selecao-para-cerca-de-40-vagas-de-eletricista-nas-linhas-8-e-9-de-sp-btl96/",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado": "Mon, 07 Dec 2026 14:50:26 +0000"
     },
     {
       "titulo": "Bolsas integrais de pós-graduação na Bélgica, na KU Leuven",
@@ -150,6 +164,27 @@
       "publicado": "Thu, 26 Nov 2026 15:00:26 +0000"
     },
     {
+      "titulo": "Fatecs abrem vagas para auxiliares de docentes 2027",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"fatec-FATECS-cursos-curso-de-tecnólogo-EAD-gratuito\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"345\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/07/FATEC-logo1.jpg\" width=\"600\" /></div>\n<p>As Fatecs (Faculdad",
+      "link": "https://www.horabrasil.com.br/2026/12/07/fatecs-abrem-vagas-para-auxiliares-de-docentes-2027/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 07 Dec 2026 11:47:53 +0000"
+    },
+    {
+      "titulo": "Senar abre inscrições para curso gratuito online de Informática e Internet e oferece certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"senar-abre-inscricoes-para-curso-gratuito-online-de-informatica-e-internet-e-oferece-certificado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/102380.jpg\" wid",
+      "link": "https://www.horabrasil.com.br/2026/12/07/senar-abre-inscricoes-para-curso-gratuito-online-de-informatica-e-internet-e-oferece-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 07 Dec 2026 10:42:34 +0000"
+    },
+    {
+      "titulo": "Terminam em 14/12 as inscrições para a especialização gratuita e totalmente online em Tecnologias para Educação",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-14-12-as-inscricoes-para-a-especializacao-gratuita-e-totalmente-online-em-tecnologias-para-educacao\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/",
+      "link": "https://www.horabrasil.com.br/2026/12/07/terminam-em-14-12-as-inscricoes-para-a-especializacao-gratuita-e-totalmente-online-em-tecnologias-para-educacao/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 07 Dec 2026 08:20:54 +0000"
+    },
+    {
       "titulo": "Inscrições abertas para os cursos gratuitos online do SENAC de Inteligência Artificial",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-gratuito-de-capacitacao-em-inteligencia-artificial-abre-220-vagas-SENAC\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"376\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/11/ai-generated-7770055_640.jpg\" widt",
       "link": "https://www.horabrasil.com.br/2026/12/06/inscricoes-abertas-para-os-cursos-gratuitos-online-do-senac-de-inteligencia-artificial/",
@@ -169,6 +204,55 @@
       "link": "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado/",
       "fonte": "Hora Brasil",
       "publicado": "Sun, 06 Dec 2026 11:43:41 +0000"
+    },
+    {
+      "titulo": "Universidade abre vagas para Especialização em Língua Inglesa EAD",
+      "resumo": "<p>A Universidade Estadual Vale do Acaraú (UVA) recebe inscrições para a Especialização em Ensino de Língua Inglesa, pós-graduação lato sensu na modalidade a distância, vinculada ao Programa Universidade Aberta do Brasil (UAB). O curso se dirige a portadores de diploma de graduação em Letras ou Peda",
+      "link": "https://www.pebsp.com/universidade-abre-vagas-para-especializacao-em-lingua-inglesa-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 06 Dec 2026 19:45:22 +0000"
+    },
+    {
+      "titulo": "Institutos Federais têm mais de 2.500 vagas em Cursos Técnicos EAD Gratuitos",
+      "resumo": "<p>Cursos técnicos EaD gratuitos para 2027: IF Goiano e IFMS somam 2.565 vagas, com inscrições até 6 e 7 de dezembro e seleção por sorteio.</p>\n<p>O post <a href=\"https://www.pebsp.com/institutos-federais-tem-mais-de-2-500-vagas-em-cursos-tecnicos-ead-gratuitos/\">Institutos Federais têm mais de 2.50",
+      "link": "https://www.pebsp.com/institutos-federais-tem-mais-de-2-500-vagas-em-cursos-tecnicos-ead-gratuitos/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 06 Dec 2026 18:48:08 +0000"
+    },
+    {
+      "titulo": "IFMG e UNEB somam 112 vagas em cursos de pós-graduação gratuitos",
+      "resumo": "<p>Duas instituições públicas de ensino superior abriram 112 vagas em cursos de pós-graduação lato sensu com ingresso previsto para o 1º semestre de 2027. O Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus São João Evangelista oferta 80 vagas gratuitas na modalidad",
+      "link": "https://www.pebsp.com/ifmg-e-uneb-somam-112-vagas-em-cursos-de-pos-graduacao-gratuitos-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 06 Dec 2026 17:38:00 +0000"
+    },
+    {
+      "titulo": "Instituto Federal abre vagas para Especialização em Design Educacional EAD",
+      "resumo": "<p>Especialização em Design Educacional do Ifes tem 80 vagas gratuitas a distância, sem prova, com sorteio em 22/12. Inscrições até 17/12.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-federal-abre-vagas-para-especializacao-em-design-educacional-ead/\">Instituto Federal abre vagas para Espec",
+      "link": "https://www.pebsp.com/instituto-federal-abre-vagas-para-especializacao-em-design-educacional-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 06 Dec 2026 15:45:23 +0000"
+    },
+    {
+      "titulo": "UnB abre 1.939 vagas em cursos de extensão EaD em Educação Inclusiva",
+      "resumo": "<p>A Universidade de Brasília (UnB) abriu 1.939 vagas gratuitas em três cursos de extensão na modalidade a distância voltados à Educação Especial Inclusiva, com inscrições abertas até o dia 10 de dezembro de 2026. A iniciativa é realizada pelo Centro de Referência em Formação Continuada e em Serviço",
+      "link": "https://www.pebsp.com/unb-abre-1-939-vagas-em-cursos-de-extensao-ead-em-educacao-inclusiva-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 06 Dec 2026 09:12:57 +0000"
+    },
+    {
+      "titulo": "MEC abre 85 mil vagas em cursos gratuitos, 100% online, de até 180 horas e oferece certificado",
+      "resumo": "<p>O Ministério da Educação está recebendo inscrições para nove cursos gratuitos, 100% online e com certificado, que poderão ser feitos</p>\n<p>The post <a href=\"https://infoeducacao.com.br/mec-abre-85-mil-vagas-em-cursos-gratuitos-100-online-de-ate-180-horas-e-oferece-certificado/\">MEC abre 85 mil v",
+      "link": "https://infoeducacao.com.br/mec-abre-85-mil-vagas-em-cursos-gratuitos-100-online-de-ate-180-horas-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Fri, 04 Dec 2026 17:22:29 +0000"
+    },
+    {
+      "titulo": "UEPA abre 150 vagas na segunda graduação gratuita em Bacharelado em Letras-Libras",
+      "resumo": "<p>A Universidade do Estado do Pará (UEPA) abriu 150 vagas no curso de segunda graduação em Bacharelado em Letras-Libras, que</p>\n<p>The post <a href=\"https://infoeducacao.com.br/uepa-abre-150-vagas-na-segunda-graduacao-gratuita-em-bacharelado-em-letras-libras/\">UEPA abre 150 vagas na segunda gradua",
+      "link": "https://infoeducacao.com.br/uepa-abre-150-vagas-na-segunda-graduacao-gratuita-em-bacharelado-em-letras-libras/",
+      "fonte": "InfoEducação",
+      "publicado": "Fri, 04 Dec 2026 16:14:20 +0000"
     },
     {
       "titulo": "IFMT abre 140 vagas para especialização gratuita 100% online 2027",
@@ -2017,90 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/11/21/cursos-gratuitos-de-inteligencia-artificial-e-robotica-abrem-324-vagas/",
       "fonte": "Hora Brasil",
       "publicado": "Sat, 21 Nov 2026 08:00:55 +0000"
-    },
-    {
-      "titulo": "Prefeitura de Alumínio – SP abre seleção para Professores e Auxiliares; Remuneração chega a R$ 36 por hora-aula",
-      "resumo": "<p>Processo seletivo Alumínio SP: edital 001/2026 forma cadastro de reserva para professores e ADI, com inscrições até 23 de novembro de 2026</p>\n<p>O post <a href=\"https://www.pebsp.com/prefeitura-de-aluminio-sp-abre-selecao-para-professores-e-auxiliares-remuneracao-chega-a-r-36-por-hora-aula/\">Pre",
-      "link": "https://www.pebsp.com/prefeitura-de-aluminio-sp-abre-selecao-para-professores-e-auxiliares-remuneracao-chega-a-r-36-por-hora-aula/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 21 Nov 2026 09:45:12 +0000"
-    },
-    {
-      "titulo": "IFRS seleciona até 16 tutores para curso EaD com bolsa de R$ 765; inscrições vão até 20 de novembro,",
-      "resumo": "<p>O Campus Caxias do Sul do IFRS publicou edital para tutores do Curso de Atendimento Educacional Especializado, 100% on-line e com 400 vagas para cursistas. A jornada é de 20 horas semanais por 4 meses, a seleção é por análise de documentos e o resultado final sai em 27 de novembro. O Instituto Fe",
-      "link": "https://clickpetroleoegas.com.br/ifrs-seleciona-ate-16-tutores-para-curso-ead-com-bolsa-de-r-765-inscricoes-vao-ate-20-de-novembro-flpc96/?utm_source=rss&utm_medium=rss&utm_campaign=ifrs-seleciona-ate-16-tutores-para-curso-ead-com-bolsa-de-r-765-inscricoes-vao-ate-20-de-novembro-flpc96",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Sat, 21 Nov 2026 02:30:40 +0000"
-    },
-    {
-      "titulo": "IFB: inscrições para mais de 2 mil vagas em cursos técnicos gratuitos terminam domingo",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"inscricoes-abertas-para-os-cursos-gratuitos-100-online-e-com-certificado-do-ifba curso ifb\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/08/pexels-gustavo-fring-",
-      "link": "https://www.horabrasil.com.br/2026/11/21/ifb-inscricoes-para-mais-de-2-mil-vagas-em-cursos-tecnicos-gratuitos-terminam-domingo/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sat, 21 Nov 2026 04:40:24 +0000"
-    },
-    {
-      "titulo": "Especialização em docência do IFMS: 140 vagas até 22/11",
-      "resumo": "<p>Especialização em docência do IFMS tem 140 vagas gratuitas em quatro campi de MS; inscrições vão até 22 de novembro de 2026, por sorteio eletrônico.</p>\n<p>O post <a href=\"https://www.pebsp.com/especializacao-em-docencia-do-ifms-140-vagas-ate-22-11/\">Especialização em docência do IFMS: 140 vagas ",
-      "link": "https://www.pebsp.com/especializacao-em-docencia-do-ifms-140-vagas-ate-22-11/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 21 Nov 2026 08:05:00 +0000"
-    },
-    {
-      "titulo": "Com bolsas de até R$ 858, IFSP abre vagas em 2 Cursos de Qualificação",
-      "resumo": "<p>O IFSP, por meio do Campus São José dos Campos, abriu inscrições para 50 vagas em dois cursos de qualificação profissional do Programa Autonomia e Renda Petrobras. As inscrições são gratuitas e seguem até 24/11/2026, às 23h59, pelo autonomiaerenda.com.br. IFSP abre 50 vagas em cursos do Programa ",
-      "link": "https://www.pebsp.com/com-bolsas-de-ate-r-858-ifsp-abre-vagas-em-2-cursos-de-qualificacao/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 21 Nov 2026 01:19:41 +0000"
-    },
-    {
-      "titulo": "IFSULDEMINAS abre 200 vagas em Especialização em Gestão Escolar EAD",
-      "resumo": "<p>Especialização em Gestão Escolar gratuita e a distância no IFSULDEMINAS: 200 vagas por sorteio, com inscrições até 4 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsuldeminas-abre-200-vagas-em-especializacao-em-gestao-escolar-ead/\">IFSULDEMINAS abre 200 vagas em Especializaçã",
-      "link": "https://www.pebsp.com/ifsuldeminas-abre-200-vagas-em-especializacao-em-gestao-escolar-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 23:48:47 +0000"
-    },
-    {
-      "titulo": "IFRS abre inscrições para 16 vagas de Tutores EAD; Inscrições encerram em breve",
-      "resumo": "<p>IFRS Caxias do Sul seleciona até 16 tutores EaD para curso de AEE, com bolsa de R$ 765. Inscrições on-line até 20/11/2026; etapa única por documentos.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifrs-abre-inscricoes-para-16-vagas-de-tutores-ead-inscricoes-em-breve/\">IFRS abre inscrições para 16 ",
-      "link": "https://www.pebsp.com/ifrs-abre-inscricoes-para-16-vagas-de-tutores-ead-inscricoes-em-breve/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 23:00:40 +0000"
-    },
-    {
-      "titulo": "IFMT abre 140 vagas em especialização gratuita e 100% EaD em Gestão do Agronegócio",
-      "resumo": "<p>O Instituto Federal de Mato Grosso (IFMT) abriu, em 18 de novembro de 2026, as inscrições para a Pós-Graduação Lato Sensu em Gestão do Agronegócio, curso de especialização 100% a distância com 140 vagas para a turma de 2027, ofertado pelo Campus Alta Floresta. As inscrições seguem até 8 de janeir",
-      "link": "https://www.pebsp.com/ifmt-abre-140-vagas-em-especializacao-gratuita-e-100-ead-em-gestao-do-agronegocio-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 21:53:00 +0000"
-    },
-    {
-      "titulo": "IFMT oferece pós-graduação em Gestão Educacional e em Metodologias Ativas e IA",
-      "resumo": "<p>O Instituto Federal de Mato Grosso (IFMT) abriu 150 vagas em dois cursos de pós-graduação lato sensu (especialização) na modalidade EaD, e basta ter diploma de graduação em qualquer área para concorrer. O Edital nº 163/2026 recebe inscrições de 18 de novembro de 2026 a 8 de janeiro de 2027 e a se",
-      "link": "https://www.pebsp.com/ifmt-oferece-pos-graduacao-em-gestao-educacional-e-em-metodologias-ativas-e-ia-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 18:13:36 +0000"
-    },
-    {
-      "titulo": "UFRGS e UFPel abrem 500 vagas em Curso de Formação 100% de graça e EAD",
-      "resumo": "<p>O Curso de Extensão em Práticas Pedagógicas Inclusivas na Educação Infantil faz parte da Chamada Pública de Seleção Simplificada do CERFOCS-RS 2026, vinculada à SECADI do Ministério da Educação, com carga horária de 120 horas. UFPEL e UFRGS anuncia 500 vagas em Formação em Práticas Pedagógicas In",
-      "link": "https://www.pebsp.com/ufrgs-e-ufpel-abrem-500-vagas-em-curso-de-formacao-100-de-graca-e-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 15:45:14 +0000"
-    },
-    {
-      "titulo": "USP oferece curso que aborda tutores de IA, robótica e neurodivergência; 100% Gratuito",
-      "resumo": "<p>Curso gratuito de IA: USP abre 40 vagas presenciais para professores da Educação Básica; inscrições até 3 de dezembro de 2026, às 23h59, no Apolo.</p>\n<p>O post <a href=\"https://www.pebsp.com/usp-oferece-curso-que-aborda-tutores-de-ia-robotica-e-neurodivergencia-100-gratuito/\">USP oferece curso q",
-      "link": "https://www.pebsp.com/usp-oferece-curso-que-aborda-tutores-de-ia-robotica-e-neurodivergencia-100-gratuito/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 15:33:40 +0000"
-    },
-    {
-      "titulo": "Instituto Federal encerra inscrições para Cursos Técnicos EAD nesta sexta; 690 vagas",
-      "resumo": "<p>Curso técnico EaD no IF Baiano: 690 vagas em Serrinha e Catu, com Secretaria Escolar e Multimeios Didáticos. Inscrições vão até 20 de novembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-federal-encerra-inscricoes-para-cursos-tecnicos-ead-nesta-sexta-690-vagas/\">Instituto Fede",
-      "link": "https://www.pebsp.com/instituto-federal-encerra-inscricoes-para-cursos-tecnicos-ead-nesta-sexta-690-vagas/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 20 Nov 2026 15:27:21 +0000"
     }
   ]
 }
