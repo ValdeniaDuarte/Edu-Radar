@@ -1,5 +1,8 @@
 
-const ARQUIVO_HISTORICO = "data/historico.json";
+const ARQUIVOS_DADOS = [
+    "data/noticias.json",
+    "data/historico.json"
+];
 
 const buscaHistorico = document.getElementById("buscaHistorico");
 const dataInicio = document.getElementById("filtroDataInicio");
@@ -22,10 +25,6 @@ function normalizar(texto) {
         .trim();
 }
 
-function escaparTexto(elemento, texto) {
-    elemento.textContent = texto || "";
-}
-
 function formatarData(valor) {
     if (!valor) return "Data não informada";
 
@@ -43,13 +42,8 @@ function formatarData(valor) {
 function criarElemento(tag, classe, texto) {
     const elemento = document.createElement(tag);
 
-    if (classe) {
-        elemento.className = classe;
-    }
-
-    if (texto !== undefined) {
-        escaparTexto(elemento, texto);
-    }
+    if (classe) elemento.className = classe;
+    if (texto !== undefined) elemento.textContent = texto;
 
     return elemento;
 }
@@ -57,8 +51,7 @@ function criarElemento(tag, classe, texto) {
 function criarCard(item) {
     const card = criarElemento("article", "card-oportunidade");
 
-    const titulo = criarElemento("h3", "", item.titulo);
-    card.appendChild(titulo);
+    card.appendChild(criarElemento("h3", "", item.titulo));
 
     if (item.categoria) {
         card.appendChild(
@@ -78,7 +71,8 @@ function criarCard(item) {
         criarElemento(
             "span",
             "",
-            "Publicação: " + formatarData(item.publicado_iso || item.publicado)
+            "Publicação: " +
+            formatarData(item.publicado_iso || item.publicado)
         )
     );
 
@@ -114,16 +108,34 @@ function criarCard(item) {
         );
     }
 
-    const link = document.createElement("a");
-    link.className = "card-botao";
-    link.textContent = "Consultar oportunidade";
-    link.href = item.link;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
+    const linkNormalizado = validarLink(item.link);
 
-    card.appendChild(link);
+    if (linkNormalizado) {
+        const link = document.createElement("a");
+        link.className = "card-botao";
+        link.textContent = "Consultar oportunidade";
+        link.href = linkNormalizado;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        card.appendChild(link);
+    }
 
     return card;
+}
+
+function validarLink(valor) {
+    try {
+        const url = new URL(valor);
+
+        if (!["http:", "https:"].includes(url.protocol)) {
+            return "";
+        }
+
+        return url.href;
+    } catch {
+        return "";
+    }
 }
 
 function preencherFontes() {
@@ -134,6 +146,13 @@ function preencherFontes() {
                 .filter(Boolean)
         )
     ].sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+    filtroFonte.replaceChildren();
+
+    const primeiraOpcao = document.createElement("option");
+    primeiraOpcao.value = "";
+    primeiraOpcao.textContent = "Todas as fontes";
+    filtroFonte.appendChild(primeiraOpcao);
 
     fontes.forEach(fonte => {
         const opcao = document.createElement("option");
@@ -151,7 +170,9 @@ function filtrarOportunidades() {
     const fim = dataFim.value;
 
     if (inicio && fim && inicio > fim) {
-        status.textContent = "A data inicial não pode ser posterior à data final.";
+        status.textContent =
+            "A data inicial não pode ser posterior à data final.";
+
         contador.textContent = "0 oportunidades";
         grade.replaceChildren();
         return;
@@ -162,27 +183,16 @@ function filtrarOportunidades() {
             `${item.titulo} ${item.resumo} ${item.fonte}`
         );
 
-        if (termo && !texto.includes(termo)) {
-            return false;
-        }
+        if (termo && !texto.includes(termo)) return false;
+        if (categoria && item.categoria !== categoria) return false;
+        if (fonte && item.fonte !== fonte) return false;
 
-        if (categoria && item.categoria !== categoria) {
-            return false;
-        }
+        const data = (
+            item.publicado_iso || item.publicado || ""
+        ).slice(0, 10);
 
-        if (fonte && item.fonte !== fonte) {
-            return false;
-        }
-
-        const data = item.publicado_iso || item.publicado || "";
-
-        if (inicio && (!data || data.slice(0, 10) < inicio)) {
-            return false;
-        }
-
-        if (fim && (!data || data.slice(0, 10) > fim)) {
-            return false;
-        }
+        if (inicio && (!data || data < inicio)) return false;
+        if (fim && (!data || data > fim)) return false;
 
         return true;
     });
@@ -199,7 +209,7 @@ function filtrarOportunidades() {
             : `${filtradas.length} oportunidades encontradas`;
 
     status.textContent = filtradas.length
-        ? "Resultados do arquivo histórico."
+        ? "Resultados do arquivo de oportunidades."
         : "Nenhuma oportunidade encontrada com esses filtros.";
 }
 
@@ -213,40 +223,70 @@ function limparTudo() {
     filtrarOportunidades();
 }
 
+async function carregarArquivo(caminho) {
+    const resposta = await fetch(
+        `${caminho}?t=${Date.now()}`,
+        { cache: "no-store" }
+    );
+
+    if (!resposta.ok) {
+        throw new Error(`Não foi possível carregar ${caminho}`);
+    }
+
+    const dados = await resposta.json();
+
+    if (Array.isArray(dados)) return dados;
+
+    if (Array.isArray(dados.noticias)) {
+        return dados.noticias;
+    }
+
+    return [];
+}
+
 async function carregarHistorico() {
     try {
-        status.textContent = "Carregando oportunidades do histórico...";
+        status.textContent = "Carregando oportunidades...";
 
-        const resposta = await fetch(
-            `${ARQUIVO_HISTORICO}?t=${Date.now()}`,
-            { cache: "no-store" }
+        const resultados = await Promise.all(
+            ARQUIVOS_DADOS.map(caminho => carregarArquivo(caminho))
         );
 
-        if (!resposta.ok) {
-            throw new Error("Não foi possível acessar o histórico.");
-        }
+        const todas = resultados.flat();
 
-        const dados = await resposta.json();
+        // Junta os dois arquivos e elimina registros com o mesmo link.
+        const registros = new Map();
 
-        oportunidades = Array.isArray(dados)
-            ? dados
-            : Array.isArray(dados.noticias)
-                ? dados.noticias
-                : [];
+        todas.forEach(item => {
+            if (!item || typeof item !== "object") return;
 
-        // Preserva todas as oportunidades arquivadas.
-        // A consulta por datas será feita pelos filtros da página.
+            const link = validarLink(item.link);
+            if (!link) return;
+
+            const anterior = registros.get(link) || {};
+            registros.set(link, { ...anterior, ...item, link });
+        });
+
+        oportunidades = [...registros.values()];
+
+        oportunidades.sort((a, b) => {
+            const dataA = Date.parse(a.publicado_iso || a.publicado || "") || 0;
+            const dataB = Date.parse(b.publicado_iso || b.publicado || "") || 0;
+
+            return dataB - dataA;
+        });
 
         preencherFontes();
         filtrarOportunidades();
 
     } catch (erro) {
-        console.error("Erro ao carregar histórico:", erro);
+        console.error("Erro ao carregar oportunidades:", erro);
 
         grade.replaceChildren();
-        contador.textContent = "Histórico indisponível";
+        contador.textContent = "Dados indisponíveis";
+
         status.textContent =
-            "Não foi possível carregar o histórico. Verifique se o arquivo data/historico.json já foi gerado pelo coletor.";
+            "Não foi possível carregar os arquivos de oportunidades. Verifique se o coletor já gerou os arquivos JSON.";
     }
 }
 
