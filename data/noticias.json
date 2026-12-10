@@ -1,7 +1,168 @@
 {
-  "atualizado_em": "2026-12-10T02:03:03.988982+00:00",
+  "atualizado_em": "2026-12-10T21:43:54.928193+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFES abre 80 vagas em especialização em Docência EaD gratuita",
+      "resumo": "<p>Especialização em Docência EaD do Ifes tem 80 vagas gratuitas, 390 horas e sorteio sem prova. Inscrições vão até 17 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifes-abre-80-vagas-em-especializacao-em-docencia-ead-gratuita/\">IFES abre 80 vagas em especialização em Docência Ea",
+      "link": "https://www.pebsp.com/ifes-abre-80-vagas-em-especializacao-em-docencia-ead-gratuita/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 21:29:00 +0000"
+    },
+    {
+      "titulo": "2 Institutos Federais e MEC têm inscrições abertas para Cursos de Inteligência Artificial EAD",
+      "resumo": "<p>Cursos gratuitos para professores: IFTO, IFRJ e MEC abrem formações on-line de 60 a 280 horas, com inscrições até 14 de dezembro de 2026</p>\n<p>O post <a href=\"https://www.pebsp.com/2-institutos-federais-e-mec-tem-inscricoes-abertas-para-cursos-de-inteligencia-artificial-ead/\">2 Institutos Federa",
+      "link": "https://www.pebsp.com/2-institutos-federais-e-mec-tem-inscricoes-abertas-para-cursos-de-inteligencia-artificial-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 17:01:51 +0000"
+    },
+    {
+      "titulo": "Instituto Federal encerra inscrições hoje para 1720 vagas em Curso de Extensão EAD",
+      "resumo": "<p>Práticas pedagógicas inclusivas: IFCE prorrogou até 10 de dezembro as inscrições para 1.720 vagas gratuitas em curso EaD de 120 horas.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-federal-encerra-inscricoes-hoje-para-1720-vagas-em-curso-de-extensao-ead/\">Instituto Federal encerra inscri",
+      "link": "https://www.pebsp.com/instituto-federal-encerra-inscricoes-hoje-para-1720-vagas-em-curso-de-extensao-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 16:02:54 +0000"
+    },
+    {
+      "titulo": "IF Goiano oferece 600 vagas de especialização 100% EAD",
+      "resumo": "<p>O Instituto Federal Goiano (IF Goiano) publicou o Edital PROPPI nº 35/2026, que prevê 600 vagas gratuitas para a Especialização Lato Sensu em Bioinsumos. A formação será realizada integralmente na modalidade Educação a Distância (EaD), sem exigência de encontros presenciais obrigatórios, e terá a",
+      "link": "https://www.pebsp.com/if-goiano-oferece-600-vagas-de-especializacao-100-ead-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 14:49:00 +0000"
+    },
+    {
+      "titulo": "8 Cursos de Especialização oferecem 995 vagas em dezembro",
+      "resumo": "<p>Especialização gratuita com 995 vagas em institutos federais de RR, SC, ES e GO; inscrições terminam entre 13 e 20 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/8-cursos-de-especializacao-oferecem-995-vagas-em-dezembro/\">8 Cursos de Especialização oferecem 995 vagas em dezembr",
+      "link": "https://www.pebsp.com/8-cursos-de-especializacao-oferecem-995-vagas-em-dezembro/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 13:24:56 +0000"
+    },
+    {
+      "titulo": "UFGD abre 293 vagas para portador de diploma e transferência",
+      "resumo": "<p>UFGD tem 293 vagas para portador de diploma, transferência e reintegração. Inscrição gratuita até 8 de janeiro de 2027, em 32 ofertas de graduação.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufgd-abre-293-vagas-para-portador-de-diploma-e-transferencia/\">UFGD abre 293 vagas para portador de dipl",
+      "link": "https://www.pebsp.com/ufgd-abre-293-vagas-para-portador-de-diploma-e-transferencia/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 11:19:34 +0000"
+    },
+    {
+      "titulo": "UEM abre 4 mil vagas para cursos superior por transferência e portador de diploma",
+      "resumo": "<p>Transferência externa UEM 2027: edital abre 3.366 vagas presenciais e 620 EaD; inscrições de 1 a 10 de dezembro, com taxa de R$ 156.</p>\n<p>O post <a href=\"https://www.pebsp.com/uem-abre-4-mil-vagas-para-cursos-superior-por-transferencia-e-portador-de-diploma/\">UEM abre 4 mil vagas para cursos su",
+      "link": "https://www.pebsp.com/uem-abre-4-mil-vagas-para-cursos-superior-por-transferencia-e-portador-de-diploma/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 10 Dec 2026 09:29:46 +0000"
+    },
+    {
+      "titulo": "Comunicação Estratégica para Eventos Culturais é o tema do novo curso gratuito do Ministério da Cultura; inscrições abertas",
+      "resumo": "<p>Estão abertas as inscrições para o novo curso gratuito e totalmente online, que é ofertado pelo Ministério da Cultura, sobre</p>\n<p>The post <a href=\"https://infoeducacao.com.br/comunicacao-estrategica-para-eventos-culturais-e-o-tema-do-novo-curso-gratuito-do-ministerio-da-cultura-inscricoes-aber",
+      "link": "https://infoeducacao.com.br/comunicacao-estrategica-para-eventos-culturais-e-o-tema-do-novo-curso-gratuito-do-ministerio-da-cultura-inscricoes-abertas/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 10 Dec 2026 13:15:44 +0000"
+    },
+    {
+      "titulo": "Ministério da Cultura abre inscrições para curso gratuito online, de 160 horas, sobre Espetacularidades Drag",
+      "resumo": "<p>O Ministério da Cultura abriu inscrições para a primeira turma do curso gratuito e totalmente online sobre Espetacularidades Drag: técnicas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ministerio-da-cultura-abre-inscricoes-para-curso-gratuito-online-de-160-horas-sobre-espetacularidades-dr",
+      "link": "https://infoeducacao.com.br/ministerio-da-cultura-abre-inscricoes-para-curso-gratuito-online-de-160-horas-sobre-espetacularidades-drag/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 10 Dec 2026 12:39:49 +0000"
+    },
+    {
+      "titulo": "Ministério da Cultura abre inscrições para curso gratuito, online e com certificado sobre E-Cards e Minivideos para Divulgação Cultural",
+      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que é ofertado pelo Ministério da Cultura,</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ministerio-da-cultura-abre-inscricoes-para-curso-gratuiot-online-e-com-certificado-sobre-e-cards-e-minivideos-par",
+      "link": "https://infoeducacao.com.br/ministerio-da-cultura-abre-inscricoes-para-curso-gratuiot-online-e-com-certificado-sobre-e-cards-e-minivideos-para-divulgacao-cultural/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 10 Dec 2026 12:05:23 +0000"
+    },
+    {
+      "titulo": "IFTO abre inscrições para curso gratuito online de 280 horas e oferece certificado",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Tocantins (IFTO), campus Paraíso do Tocantins , está com inscrições abertas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifto-abre-inscricoes-para-curso-gratuito-online-de-280-horas-e-oferece-certificado/\">IFTO abre inscrições para ",
+      "link": "https://infoeducacao.com.br/ifto-abre-inscricoes-para-curso-gratuito-online-de-280-horas-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 10 Dec 2026 11:42:25 +0000"
+    },
+    {
+      "titulo": "IFRS abre inscrições para curso gratuito online de Automação de Sistemas e oferece certificado",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS) está recebendo inscrições para o curso</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifrs-arecebe-inscricoes-para-curso-gratuito-online-de-automacao-de-sistemas-e-oferece-certificado/\">IFRS abre inscrições pa",
+      "link": "https://infoeducacao.com.br/ifrs-arecebe-inscricoes-para-curso-gratuito-online-de-automacao-de-sistemas-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 09 Dec 2026 19:26:51 +0000"
+    },
+    {
+      "titulo": "UFPR abre 2.400 vagas em especialização gratuita online",
+      "resumo": "<p>A Universidade Federal do Paraná (UFPR) abriu 2400 vagas na especialização gratuita online em Primeira Infância, Diversidades, Desigualdades e Políticas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufpr-abre-2-400-vagas-em-especializacao-gratuita-online/\">UFPR abre 2.400 vagas em especial",
+      "link": "https://infoeducacao.com.br/ufpr-abre-2-400-vagas-em-especializacao-gratuita-online/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 09 Dec 2026 12:05:23 +0000"
+    },
+    {
+      "titulo": "Fiocruz abre inscrições para a primeira turma de especialização gratuita 2027",
+      "resumo": "<p>O Instituto Oswaldo Cruz, da Fundação Oswaldo Cruz (Fiocruz), abriu inscrições para a especialização gratuita em Avaliação e Promoção da</p>\n<p>The post <a href=\"https://infoeducacao.com.br/fiocruz-abre-inscricoes-para-a-primeira-turma-de-especializacao-gratuita-2027/\">Fiocruz abre inscrições par",
+      "link": "https://infoeducacao.com.br/fiocruz-abre-inscricoes-para-a-primeira-turma-de-especializacao-gratuita-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 09 Dec 2026 08:49:36 +0000"
+    },
+    {
+      "titulo": "USP abre vagas em cursos gratuitos de Mestrado, Doutorado e Doutorado Direto 2027",
+      "resumo": "<p>A Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto da Universidade de São Paulo (USP) abriu inscrições para os</p>\n<p>The post <a href=\"https://infoeducacao.com.br/usp-abre-vagas-em-cursos-gratuitos-de-mestrado-doutorado-e-doutorado-direto-2027/\">USP abre vagas em cursos gratuitos de M",
+      "link": "https://infoeducacao.com.br/usp-abre-vagas-em-cursos-gratuitos-de-mestrado-doutorado-e-doutorado-direto-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Tue, 08 Dec 2026 18:11:17 +0000"
+    },
+    {
+      "titulo": "Merendeiras e outros profissionais de alimentação escolar podem fazer capacitação gratuita",
+      "resumo": "“Curso Nacional de Capacitação para Merendeiras(os): alimentação saudável e sustentável nas escolas” é voltado para profissionais de alimentação das redes municipais, estaduais e federal de ensino.",
+      "link": "https://ifrs.edu.br/merendeiras-e-outros-profissionais-de-alimentacao-escolar-podem-fazer-capacitacao-gratuita/",
+      "fonte": "IFRS",
+      "publicado": "Thu, 10 Dec 2026 11:12:06 +0000"
+    },
+    {
+      "titulo": "Processo Seletivo Indígena – Prova e sorteio ocorrem nesta quinta-feira",
+      "resumo": "A prova é destinada aos candidatos dos cursos superiores de graduação e será aplicada presencialmente no dia 10 de dezembro. Na mesma data, ocorre o sorteio para os cursos técnicos.",
+      "link": "https://ifrs.edu.br/processo-seletivo-indigena-prova-e-sorteio-ocorrem-nesta-quinta-feira/",
+      "fonte": "IFRS",
+      "publicado": "Tue, 08 Dec 2026 14:27:24 +0000"
+    },
+    {
+      "titulo": "Como tirar visto de estudante para os EUA em 7 passos",
+      "resumo": "<p>Se você pretende estudar nos Estados Unidos, vai precisar de um visto de estudante para lá. E aí surge a questão: como tirar visto de estudante para os EUA? Trata-se de um procedimento um pouco demorado, que exige uma série de formulários, documentos e etapas online e presenciais. E as regras fic",
+      "link": "https://www.estudarfora.org.br/visto-de-estudante-eua-7-passos/",
+      "fonte": "Estudar Fora",
+      "publicado": "Thu, 10 Dec 2026 13:00:13 +0000"
+    },
+    {
+      "titulo": "Conheça a fundação alemã que aceita candidaturas para bolsas o ano inteiro",
+      "resumo": "<p>Quem sonha em estudar na Alemanha costuma esbarrar em uma dúvida: como se manter por lá? Uma das respostas pode estar na Friedrich-Ebert-Stiftung (FES), fundação ligada à social-democracia alemã que concede bolsas a estudantes do país e do exterior. E o melhor? A organização não trabalha com um e",
+      "link": "https://www.estudarfora.org.br/fundacao-alema-que-recebe-pedidos-de-bolsa-o-ano-inteiro/",
+      "fonte": "Estudar Fora",
+      "publicado": "Wed, 09 Dec 2026 14:20:40 +0000"
+    },
+    {
+      "titulo": "Bolsas de graduação e mestrado na University College Dublin, na Irlanda",
+      "resumo": "<p>A University College Dublin (UCD), uma das melhores da Irlanda, está com inscrições abertas para as Bolsas de Estudo Global Excellence para o ano acadêmico 2027/28. As bolsas são direcionadas para estudantes internacionais de graduação e mestrado (graduate taught) que querem começar a estudar em ",
+      "link": "https://www.estudarfora.org.br/bolsas-university-college-dublin-irlanda/",
+      "fonte": "Estudar Fora",
+      "publicado": "Wed, 09 Dec 2026 12:00:01 +0000"
+    },
+    {
+      "titulo": "Bolsas de até 100% para pós na Universidade de Sydney",
+      "resumo": "<p>Quem sonha em fazer pesquisa na Austrália tem uma oportunidade à vista. A Universidade de Sydney está com inscrições abertas para as bolsas do Australian Government Research Training Program (RTP) e para as bolsas equivalentes oferecidas pela própria universidade, voltadas a estudantes internacio",
+      "link": "https://www.estudarfora.org.br/universidade-sydney-rtp/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 08 Dec 2026 12:30:45 +0000"
+    },
+    {
+      "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
+      "resumo": "<p>Para quem procura bolsas com inscrições abertas, não faltam oportunidades entre março e abril. Confira!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/\">As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro</a> appeared first on <a href=\"h",
+      "link": "https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 08 Dec 2026 11:30:52 +0000"
+    },
+    {
+      "titulo": "MBA internacional blended: saiba o que é e como fazer um",
+      "resumo": "<p>Muita gente que pensa em fazer um MBA internacional acaba desistindo do plano por causa da grande mudança que ele exige: deixar o emprego, mudar de país, lidar com a burocracia e arcar com os custos. Já o ensino 100% online resolve esses obstáculos, mas deixa de fora partes importantes da experiê",
+      "link": "https://www.estudarfora.org.br/mba-internacional-blended-bebs/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 08 Dec 2026 11:18:59 +0000"
+    },
     {
       "titulo": "Sem mensalidade, IFSC e IFMG somam 200 vagas em 3 cursos de especialização 100% EaD",
       "resumo": "<p>Quem tem graduação e quer uma especialização gratuita em educação e tecnologia tem duas oportunidades abertas nos próximos dias: o Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina &#8211; IFSC encerra as inscrições na segunda-feira, 14 de dezembro de 2026, para 120 vagas em T",
@@ -36,34 +197,6 @@
       "link": "https://www.pebsp.com/ifsc-encerra-inscricoes-para-gestao-publica-ead-nesta-semana/",
       "fonte": "PEBSP",
       "publicado": "Wed, 09 Dec 2026 13:45:00 +0000"
-    },
-    {
-      "titulo": "IFRS abre inscrições para curso gratuito online de Automação de Sistemas e oferece certificado",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS) está recebendo inscrições para o curso</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifrs-arecebe-inscricoes-para-curso-gratuito-online-de-automacao-de-sistemas-e-oferece-certificado/\">IFRS abre inscrições pa",
-      "link": "https://infoeducacao.com.br/ifrs-arecebe-inscricoes-para-curso-gratuito-online-de-automacao-de-sistemas-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Wed, 09 Dec 2026 19:26:51 +0000"
-    },
-    {
-      "titulo": "UFPR abre 2.400 vagas em especialização gratuita online",
-      "resumo": "<p>A Universidade Federal do Paraná (UFPR) abriu 2400 vagas na especialização gratuita online em Primeira Infância, Diversidades, Desigualdades e Políticas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufpr-abre-2-400-vagas-em-especializacao-gratuita-online/\">UFPR abre 2.400 vagas em especial",
-      "link": "https://infoeducacao.com.br/ufpr-abre-2-400-vagas-em-especializacao-gratuita-online/",
-      "fonte": "InfoEducação",
-      "publicado": "Wed, 09 Dec 2026 12:05:23 +0000"
-    },
-    {
-      "titulo": "Fiocruz abre inscrições para a primeira turma de especialização gratuita 2027",
-      "resumo": "<p>O Instituto Oswaldo Cruz, da Fundação Oswaldo Cruz (Fiocruz), abriu inscrições para a especialização gratuita em Avaliação e Promoção da</p>\n<p>The post <a href=\"https://infoeducacao.com.br/fiocruz-abre-inscricoes-para-a-primeira-turma-de-especializacao-gratuita-2027/\">Fiocruz abre inscrições par",
-      "link": "https://infoeducacao.com.br/fiocruz-abre-inscricoes-para-a-primeira-turma-de-especializacao-gratuita-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Wed, 09 Dec 2026 08:49:36 +0000"
-    },
-    {
-      "titulo": "USP abre vagas em cursos gratuitos de Mestrado, Doutorado e Doutorado Direto 2027",
-      "resumo": "<p>A Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto da Universidade de São Paulo (USP) abriu inscrições para os</p>\n<p>The post <a href=\"https://infoeducacao.com.br/usp-abre-vagas-em-cursos-gratuitos-de-mestrado-doutorado-e-doutorado-direto-2027/\">USP abre vagas em cursos gratuitos de M",
-      "link": "https://infoeducacao.com.br/usp-abre-vagas-em-cursos-gratuitos-de-mestrado-doutorado-e-doutorado-direto-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Tue, 08 Dec 2026 18:11:17 +0000"
     },
     {
       "titulo": "Terminam hoje as inscrições para a seleção da especialização gratuita da Unila 2027",
@@ -101,53 +234,11 @@
       "publicado": "Mon, 07 Dec 2026 19:08:26 +0000"
     },
     {
-      "titulo": "Processo Seletivo Indígena – Prova e sorteio ocorrem nesta quinta-feira",
-      "resumo": "A prova é destinada aos candidatos dos cursos superiores de graduação e será aplicada presencialmente no dia 10 de dezembro. Na mesma data, ocorre o sorteio para os cursos técnicos.",
-      "link": "https://ifrs.edu.br/processo-seletivo-indigena-prova-e-sorteio-ocorrem-nesta-quinta-feira/",
-      "fonte": "IFRS",
-      "publicado": "Tue, 08 Dec 2026 14:27:24 +0000"
-    },
-    {
       "titulo": "Instituto quântico da UFPE prevê 30% dos R$ 15 milhões da Finep para bolsas de estudantes e pós-doutores",
       "resumo": "<p>O Quanta, no Recife, recebe R$ 15 milhões em três anos e reúne quase 100 pós-graduandos e pós-doutores. Além disso, o instituto pesquisa para a Petrobras um sensor quântico de vazamento de metano em plataformas offshore e promete o primeiro processador até o fim de 2026. O Instituto de Tecnologia",
       "link": "https://clickpetroleoegas.com.br/instituto-quantico-da-ufpe-preve-30-dos-r-15-milhoes-da-finep-para-bolsas-de-estudantes-e-pos-doutores-btl96/",
       "fonte": "CPG Click Petróleo e Gás",
       "publicado": "Wed, 09 Dec 2026 21:30:48 +0000"
-    },
-    {
-      "titulo": "Conheça a fundação alemã que aceita candidaturas para bolsas o ano inteiro",
-      "resumo": "<p>Quem sonha em estudar na Alemanha costuma esbarrar em uma dúvida: como se manter por lá? Uma das respostas pode estar na Friedrich-Ebert-Stiftung (FES), fundação ligada à social-democracia alemã que concede bolsas a estudantes do país e do exterior. E o melhor? A organização não trabalha com um e",
-      "link": "https://www.estudarfora.org.br/fundacao-alema-que-recebe-pedidos-de-bolsa-o-ano-inteiro/",
-      "fonte": "Estudar Fora",
-      "publicado": "Wed, 09 Dec 2026 14:20:40 +0000"
-    },
-    {
-      "titulo": "Bolsas de graduação e mestrado na University College Dublin, na Irlanda",
-      "resumo": "<p>A University College Dublin (UCD), uma das melhores da Irlanda, está com inscrições abertas para as Bolsas de Estudo Global Excellence para o ano acadêmico 2027/28. As bolsas são direcionadas para estudantes internacionais de graduação e mestrado (graduate taught) que querem começar a estudar em ",
-      "link": "https://www.estudarfora.org.br/bolsas-university-college-dublin-irlanda/",
-      "fonte": "Estudar Fora",
-      "publicado": "Wed, 09 Dec 2026 12:00:01 +0000"
-    },
-    {
-      "titulo": "Bolsas de até 100% para pós na Universidade de Sydney",
-      "resumo": "<p>Quem sonha em fazer pesquisa na Austrália tem uma oportunidade à vista. A Universidade de Sydney está com inscrições abertas para as bolsas do Australian Government Research Training Program (RTP) e para as bolsas equivalentes oferecidas pela própria universidade, voltadas a estudantes internacio",
-      "link": "https://www.estudarfora.org.br/universidade-sydney-rtp/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 08 Dec 2026 12:30:45 +0000"
-    },
-    {
-      "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
-      "resumo": "<p>Para quem procura bolsas com inscrições abertas, não faltam oportunidades entre março e abril. Confira!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/\">As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro</a> appeared first on <a href=\"h",
-      "link": "https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 08 Dec 2026 11:30:52 +0000"
-    },
-    {
-      "titulo": "MBA internacional blended: saiba o que é e como fazer um",
-      "resumo": "<p>Muita gente que pensa em fazer um MBA internacional acaba desistindo do plano por causa da grande mudança que ele exige: deixar o emprego, mudar de país, lidar com a burocracia e arcar com os custos. Já o ensino 100% online resolve esses obstáculos, mas deixa de fora partes importantes da experiê",
-      "link": "https://www.estudarfora.org.br/mba-internacional-blended-bebs/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 08 Dec 2026 11:18:59 +0000"
     },
     {
       "titulo": "Bolsas integrais de pós-graduação na Bélgica, na KU Leuven",
@@ -2010,97 +2101,6 @@
       "link": "https://www.pebsp.com/universidade-federal-tem-300-vagas/",
       "fonte": "PEBSP",
       "publicado": "Mon, 23 Nov 2026 19:29:43 +0000"
-    },
-    {
-      "titulo": "4 Especializações gratuitas do IFSC encerram inscrições hoje",
-      "resumo": "<p>Especialização IFSC encerra hoje as inscrições para 150 vagas em quatro cursos de pós-graduação gratuita para ingresso em 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/4-especializacoes-gratuitas-do-ifsc-encerram-inscricoes-hoje/\">4 Especializações gratuitas do IFSC encerram inscrições hoje<",
-      "link": "https://www.pebsp.com/4-especializacoes-gratuitas-do-ifsc-encerram-inscricoes-hoje/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 23 Nov 2026 19:08:07 +0000"
-    },
-    {
-      "titulo": "UERGS abre 545 vagas de graduação com ingresso pelas notas do ENEM",
-      "resumo": "<p>A Universidade Estadual do Rio Grande do Sul (UERGS) abriu inscrições para o Processo Seletivo de Ingresso Acadêmico 2027, ofertando 545 vagas gratuitas em 15 cursos de graduação distribuídos por 19 unidades universitárias no estado. A seleção utiliza exclusivamente as notas obtidas pelo candidat",
-      "link": "https://www.pebsp.com/uergs-abre-545-vagas-de-graduacao-com-ingresso-pelas-notas-do-enem-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 23 Nov 2026 17:32:47 +0000"
-    },
-    {
-      "titulo": "IFB abre 115 vagas para portador de diploma e transferências 2027/1",
-      "resumo": "<p>IFB São Sebastião portador de diploma: 115 vagas em cursos presenciais, inscrição gratuita até 22 de novembro de 2026, por edital 12/2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifb-abre-115-vagas-para-portador-de-diploma-e-transferencias-2027-1/\">IFB abre 115 vagas para portador de diploma",
-      "link": "https://www.pebsp.com/ifb-abre-115-vagas-para-portador-de-diploma-e-transferencias-2027-1/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 23 Nov 2026 15:06:44 +0000"
-    },
-    {
-      "titulo": "SENAI-DF oferece 6.465 vagas em qualificação e aperfeiçoamento profissional",
-      "resumo": "<p>O Serviço Nacional de Aprendizagem Industrial do Distrito Federal (SENAI-DF) abriu processo seletivo para preencher 6.465 vagas gratuitas em cursos de Aperfeiçoamento Profissional e Qualificação Profissional. As inscrições seguem abertas até o dia 15 de março de 2027, exclusivamente pela internet",
-      "link": "https://www.pebsp.com/senai-df-oferece-6-465-vagas-em-qualificacao-e-aperfeicoamento-profissional-presenciais-e-ead-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 23 Nov 2026 13:28:05 +0000"
-    },
-    {
-      "titulo": "Especialização em Viticultura do IFRS tem 25 vagas abertas para 2027",
-      "resumo": "<p>Especialização em Viticultura do IFRS abre 25 vagas em Bento Gonçalves; inscrições gratuitas até 6 de dezembro de 2026, por formulário eletrônico.</p>\n<p>O post <a href=\"https://www.pebsp.com/especializacao-em-viticultura-do-ifrs-tem-25-vagas-abertas-para-2027/\">Especialização em Viticultura do I",
-      "link": "https://www.pebsp.com/especializacao-em-viticultura-do-ifrs-tem-25-vagas-abertas-para-2027/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 23 Nov 2026 12:06:32 +0000"
-    },
-    {
-      "titulo": "MEC tem 5 Cursos de Formação com até 180 horas cada; mais de 5 mil vagas abertas",
-      "resumo": "<p>Cursos gratuitos Avamec: o MEC oferta 5 formações a distância com certificado, de 80 a 180 horas, e 2.500 vagas no curso de EJA e Educação Especial.</p>\n<p>O post <a href=\"https://www.pebsp.com/mec-tem-5-cursos-de-formacao-com-ate-180-horas-cada-mais-de-5-mil-vagas-abertas/\">MEC tem 5 Cursos de F",
-      "link": "https://www.pebsp.com/mec-tem-5-cursos-de-formacao-com-ate-180-horas-cada-mais-de-5-mil-vagas-abertas/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 23 Nov 2026 10:03:35 +0000"
-    },
-    {
-      "titulo": "IFRS abre inscrições para cursos gratuito, 100% online, de 200 horas, de Monitor de Transporte Escolar",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS)  abriu vagas gratuitas no curso totalmente</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifrs-abre-inscricoes-para-cursos-gratuito-100-online-de-200-horas-de-monitor-de-transporte-escolar/\">IFRS abre inscriçõ",
-      "link": "https://infoeducacao.com.br/ifrs-abre-inscricoes-para-cursos-gratuito-100-online-de-200-horas-de-monitor-de-transporte-escolar/",
-      "fonte": "InfoEducação",
-      "publicado": "Sun, 22 Nov 2026 08:09:11 +0000"
-    },
-    {
-      "titulo": "Especialização gratuita em Agroextrativismo Pesqueiro e Desenvolvimento Rural",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Pará (IFPA) &#8211; Campus Vigia está selecionando 30 alunos para a</p>\n<p>The post <a href=\"https://infoeducacao.com.br/especializacao-gratuita-em-agroextrativismo-pesqueiro-e-desenvolvimento-rural/\">Especialização gratuita em Agroextrativ",
-      "link": "https://infoeducacao.com.br/especializacao-gratuita-em-agroextrativismo-pesqueiro-e-desenvolvimento-rural/",
-      "fonte": "InfoEducação",
-      "publicado": "Sun, 22 Nov 2026 07:41:14 +0000"
-    },
-    {
-      "titulo": "IFRS abre inscirções para cursos gratuito online de Psicologia Aplicada à Reabilitação e oferece certificado",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS) está recebendo inscrições de interessados em</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifrs-abre-inscircoes-para-cursos-gratuito-online-de-psicologia-aplicada-a-reabilitacao-e-oferece-certificado/\">IFRS a",
-      "link": "https://infoeducacao.com.br/ifrs-abre-inscircoes-para-cursos-gratuito-online-de-psicologia-aplicada-a-reabilitacao-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Sat, 21 Nov 2026 12:23:21 +0000"
-    },
-    {
-      "titulo": "Cursos gratuitos de extensão em Educação Especial Inclusiva – UFPel/CERFOCS-RS – inscrições abertas",
-      "resumo": "<p>O Centro de Formação Continuada e em Serviço em Educação Especial Inclusiva do Rio Grande do Sul (CERFOCS-RS), em parceria</p>\n<p>The post <a href=\"https://infoeducacao.com.br/cursos-gratuitos-de-extensao-em-educacao-especial-inclusiva-ufpel-cerfocs-rs-inscricoes-abertas/\">Cursos gratuitos de ext",
-      "link": "https://infoeducacao.com.br/cursos-gratuitos-de-extensao-em-educacao-especial-inclusiva-ufpel-cerfocs-rs-inscricoes-abertas/",
-      "fonte": "InfoEducação",
-      "publicado": "Sat, 21 Nov 2026 11:49:00 +0000"
-    },
-    {
-      "titulo": "IFRS abre inscrições para curso gratuito online sobre Autismo em Sala de Aula",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifrs-abre-inscricoes-para-curso-gratuito-online-sobre-autismo-em-sala-de-aula\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"560\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/11/2150825101-1.jpg\" width=\"1000\" /><",
-      "link": "https://www.horabrasil.com.br/2026/11/23/ifrs-abre-inscricoes-para-curso-gratuito-online-sobre-autismo-em-sala-de-aula/",
-      "fonte": "Hora Brasil",
-      "publicado": "Mon, 23 Nov 2026 11:05:36 +0000"
-    },
-    {
-      "titulo": "MEC oferece cursos gratuitos EaD de 180 horas com certificado",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"comecam-hoje-as-inscricoes-para-as-1320-vagas-em-cursos-de-especializacao-gratuitos-100-online curso mec\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"425\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/04/pexels-",
-      "link": "https://www.horabrasil.com.br/2026/11/23/mec-oferece-cursos-gratuitos-ead-de-180-horas-com-certificado/",
-      "fonte": "Hora Brasil",
-      "publicado": "Mon, 23 Nov 2026 10:00:59 +0000"
-    },
-    {
-      "titulo": "Pós-graduação gratuita no IFSP tem vagas em Tecnologia da Informação e seleção sem prova",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-17-10-as-inscricoes-para-a-especializacao-gratuita-ead-em-geoprocessamento\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"562\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/10/89727-1.jpg\" width=\"1000\"",
-      "link": "https://www.horabrasil.com.br/2026/11/23/pos-graduacao-gratuita-no-ifsp-tem-vagas-em-tecnologia-da-informacao-e-selecao-sem-prova/",
-      "fonte": "Hora Brasil",
-      "publicado": "Mon, 23 Nov 2026 09:00:30 +0000"
     }
   ]
 }
