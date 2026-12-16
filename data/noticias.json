@@ -1,7 +1,49 @@
 {
-  "atualizado_em": "2026-12-16T05:27:46.153036+00:00",
+  "atualizado_em": "2026-12-16T16:33:22.874255+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFSULDEMINAS abre 300 vagas para Técnico em Informática EAD",
+      "resumo": "<p>O Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS) abriu inscrições para o Processo Seletivo do Edital 246/2026, destinado a cursos técnicos subsequentes na modalidade a distância (EaD) para o primeiro semestre de 2027. O curso Técnico Subsequente em Informática oferece 300 vagas em 6 polo",
+      "link": "https://www.pebsp.com/ifsuldeminas-abre-300-vagas-para-tecnico-em-informatica-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 16 Dec 2026 15:12:04 +0000"
+    },
+    {
+      "titulo": "IFES e UFPel encerram inscrições para Especializações nesta quinta",
+      "resumo": "<p>Especialização EAD gratuita: Ifes e UFPel somam 390 vagas, com inscrições até 17 de dezembro de 2026 para graduados de qualquer área.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifes-e-ufpel-encerram-inscricoes-para-especializacoes-nesta-quinta/\">IFES e UFPel encerram inscrições para Especializa",
+      "link": "https://www.pebsp.com/ifes-e-ufpel-encerram-inscricoes-para-especializacoes-nesta-quinta/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 16 Dec 2026 13:32:35 +0000"
+    },
+    {
+      "titulo": "Especialização EaD do IFTM tem 100 vagas para Ciências e Matemática",
+      "resumo": "<p>Especialização EaD do IFTM abre 100 vagas em Ciências da Natureza e Matemática; inscrições até 10 de janeiro de 2027, taxa de R$ 30.</p>\n<p>O post <a href=\"https://www.pebsp.com/especializacao-ead-do-iftm-tem-100-vagas-para-ciencias-e-matematica/\">Especialização EaD do IFTM tem 100 vagas para Ciê",
+      "link": "https://www.pebsp.com/especializacao-ead-do-iftm-tem-100-vagas-para-ciencias-e-matematica/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 16 Dec 2026 11:08:11 +0000"
+    },
+    {
+      "titulo": "UFPEL abre inscrições para Especialização em História EAD",
+      "resumo": "<p>Especialização EaD gratuita da UFPel tem 150 vagas em seis polos do RS, sem taxa, para graduados de qualquer área. Inscrições de 3 a 17 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufpel-abre-inscricoes-para-especializacao-em-historia-ead/\">UFPEL abre inscrições para Especial",
+      "link": "https://www.pebsp.com/ufpel-abre-inscricoes-para-especializacao-em-historia-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 16 Dec 2026 08:05:26 +0000"
+    },
+    {
+      "titulo": "IFMS abre 755 vagas em 26 cursos gratuitos de inglês e espanhol",
+      "resumo": "<p>Curso gratuito de inglês e espanhol no IFMS: são 755 vagas em MS, com inscrições até 16 de dezembro de 2026 na Central de Seleção.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifms-abre-755-vagas-em-26-cursos-gratuitos-de-ingles-e-espanhol/\">IFMS abre 755 vagas em 26 cursos gratuitos de inglês e ",
+      "link": "https://www.pebsp.com/ifms-abre-755-vagas-em-26-cursos-gratuitos-de-ingles-e-espanhol/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 16 Dec 2026 07:28:01 +0000"
+    },
+    {
+      "titulo": "IFRO abre 1.306 vagas de graduação gratuita; inscrições até 17/12",
+      "resumo": "<p>Graduação gratuita no IFRO: 1.306 vagas em 10 campi de Rondônia para o PSU 2027/1. Inscrições vão até 13 de dezembro, às 23h59.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifro-abre-1-306-vagas-de-graduacao-gratuita-inscricoes-ate-17-12/\">IFRO abre 1.306 vagas de graduação gratuita; inscrições a",
+      "link": "https://www.pebsp.com/ifro-abre-1-306-vagas-de-graduacao-gratuita-inscricoes-ate-17-12/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 16 Dec 2026 05:45:23 +0000"
+    },
     {
       "titulo": "UFPel recebe inscrições para pós-graduação gratuita e EAD em História até 17/12",
       "resumo": "<p>A Universidade Federal de Pelotas (UFPel) está com inscrições abertas para o processo seletivo do Curso de Especialização em História: Pesquisa, Ensino e Patrimônio Cultural, na modalidade Educação a Distância (EaD). Regido pelo Edital nº 186/2026, o certame oferta 150 vagas gratuitas destinadas ",
@@ -17,25 +59,32 @@
       "publicado": "Tue, 15 Dec 2026 20:31:47 +0000"
     },
     {
-      "titulo": "UFRRJ e Ministério das Mulheres lançam especialização EaD sobre violência de gênero",
-      "resumo": "<p>A Universidade Federal Rural do Rio de Janeiro (UFRRJ), por meio da Coordenadoria de Educação a Distância (CEAD) e em parceria com o Ministério das Mulheres, abriu as inscrições para a 1ª turma do Curso de Especialização em Políticas Públicas e Enfrentamento à Violência de Gênero na modalidade a ",
-      "link": "https://www.pebsp.com/ufrrj-e-ministerio-das-mulheres-lancam-especializacao-ead-sobre-violencia-de-genero-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 15 Dec 2026 19:02:40 +0000"
+      "titulo": "UFPR recebe inscrições para curso gratuito online de Desenvolvimento de Aplicações Web",
+      "resumo": "<p>A Universidade Federal do Paraná (UFPR) está recebendo inscrições de interessados em participar do curso gratuito, totalmente online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufpr-recebe-inscricoes-para-curso-gratuito-online-de-desenvolvimento-de-aplicacoes-web/\">UFPR recebe insc",
+      "link": "https://infoeducacao.com.br/ufpr-recebe-inscricoes-para-curso-gratuito-online-de-desenvolvimento-de-aplicacoes-web/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 16 Dec 2026 13:51:39 +0000"
     },
     {
-      "titulo": "UNEB e IFMG têm inscrições abertas para Especializações Gratuitas",
-      "resumo": "<p>Pós-graduação gratuita no IFMG: 80 vagas EaD com inscrições até 18 de dezembro, às 17h. UNEB tem 32 vagas presenciais até 4 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/uneb-e-ifmg-tem-inscricoes-abertas-para-especializacoes-gratuitas/\">UNEB e IFMG têm inscrições abertas para ",
-      "link": "https://www.pebsp.com/uneb-e-ifmg-tem-inscricoes-abertas-para-especializacoes-gratuitas/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 15 Dec 2026 17:25:34 +0000"
+      "titulo": "UFPel abre 20 mil vagas em cursos gratuitos online e oferece certificado",
+      "resumo": "<p>A Universidade Federal de Pelotas (UFPel) está recebendo inscrições de pessoas interessadas em participar de um ou dois cursos gratuitos,</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufpel-abre-20-mil-vagas-em-cursos-gratuitos-online-e-oferece-certificado/\">UFPel abre 20 mil vagas em curs",
+      "link": "https://infoeducacao.com.br/ufpel-abre-20-mil-vagas-em-cursos-gratuitos-online-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 16 Dec 2026 12:48:37 +0000"
     },
     {
-      "titulo": "Instituto Federal abre vagas em curso de Especialização em Educação e Tecnologia",
-      "resumo": "<p>Professores e demais profissionais da educação já podem se inscrever na Especialização em Educação, Ciência e Tecnologia do IFPR Campus União da Vitória, que é regida pelo Edital nº 106/2026 e oferece 40 vagas gratuitas para a turma 2027. As inscrições seguem abertas até 12 de fevereiro de 2027 e",
-      "link": "https://www.pebsp.com/instituto-federal-abre-vagas-em-curso-de-especializacao-em-educacao-e-tecnologia-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 15 Dec 2026 16:32:11 +0000"
+      "titulo": "UFSC está com vagas abertas em 31 cursos gratuitos online com certificado",
+      "resumo": "<p>A Universidade Federal de Santa Catarina (UFSC) está recebendo inscrições para 31 cursos gratuitos, 100% online, que podem ser feitos</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufsc-esta-com-vagas-abertas-em-31-cursos-gratuitos-online-com-certificado/\">UFSC está com vagas abertas em 31 ",
+      "link": "https://infoeducacao.com.br/ufsc-esta-com-vagas-abertas-em-31-cursos-gratuitos-online-com-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 16 Dec 2026 12:19:39 +0000"
+    },
+    {
+      "titulo": "Curso online gratuito sobre Plantas Medicinais e Fitoterápicos recebe inscrições e oferece certificado",
+      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-online-gratuito-sobre-plantas-medicinais-e-fitoterapicos-recebe-inscricoes-e-oferece-certificado/\">Curso online gr",
+      "link": "https://infoeducacao.com.br/curso-online-gratuito-sobre-plantas-medicinais-e-fitoterapicos-recebe-inscricoes-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 16 Dec 2026 08:05:00 +0000"
     },
     {
       "titulo": "Unesp abre 726 vagas em cursos de graduação gratuitos",
@@ -59,34 +108,6 @@
       "publicado": "Mon, 14 Dec 2026 13:14:41 +0000"
     },
     {
-      "titulo": "29 cursos de especialização gratuitos online, EAD ou presenciais com inscrições abertas hoje e vagas para 2027",
-      "resumo": "<p>Hoje (14) estão abertas as inscrições para os seguintes cursos de especialização gratuitos, 100% online. EAD ou presenciais, com vagas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027",
-      "link": "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 14 Dec 2026 11:29:09 +0000"
-    },
-    {
-      "titulo": "Ayurveda é o tema do curso gratuito a distância com inscrições abertas hoje",
-      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ayurveda-e-o-tema-do-curso-gratuito-a-distancia-com-inscricoes-abertas-hoje/\">Ayurveda é o tema do curso gratuito a dist",
-      "link": "https://infoeducacao.com.br/ayurveda-e-o-tema-do-curso-gratuito-a-distancia-com-inscricoes-abertas-hoje/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 14 Dec 2026 09:35:47 +0000"
-    },
-    {
-      "titulo": "Aromaterapia é o tema do curso gratuito online do SUS com carga horária de 100h e certificado; inscrições abertas",
-      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/\">Aroma",
-      "link": "https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/",
-      "fonte": "InfoEducação",
-      "publicado": "Sun, 13 Dec 2026 15:22:35 +0000"
-    },
-    {
-      "titulo": "Curso gratuito online sobre Terapia de Florais recebe inscrições e oferece certificado",
-      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-gratuito-online-sobre-terapia-de-florais-recebe-inscricoes-e-oferece-certificado/\">Curso gratuito online sobre Ter",
-      "link": "https://infoeducacao.com.br/curso-gratuito-online-sobre-terapia-de-florais-recebe-inscricoes-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Sun, 13 Dec 2026 14:56:11 +0000"
-    },
-    {
       "titulo": "IFRS é destaque no Conceito Enade 2025",
       "resumo": "Sete dos 14 cursos de graduação avaliados alcançaram conceitos considerados de excelência; graduações dos campi Bento Gonçalves e Osório obtiveram a nota máxima",
       "link": "https://ifrs.edu.br/ifrs-e-destaque-no-conceito-enade-2025/",
@@ -106,6 +127,27 @@
       "link": "https://ifrs.edu.br/processo-seletivo-indigena-prova-e-sorteio-ocorrem-nesta-quinta-feira/",
       "fonte": "IFRS",
       "publicado": "Tue, 08 Dec 2026 14:27:24 +0000"
+    },
+    {
+      "titulo": "Visto australiano para estudantes: como conseguir?",
+      "resumo": "<p>A Austrália segue entre os destinos favoritos de brasileiros que querem estudar fora, seja para fazer graduação, pós, curso técnico ou intercâmbio de inglês. Mas, para ficar mais de três meses estudando no país, é preciso tirar o Student visa (subclasse 500), o visto de estudante australiano. E o",
+      "link": "https://www.estudarfora.org.br/visto-australiano-para-estudantes-como-conseguir/",
+      "fonte": "Estudar Fora",
+      "publicado": "Wed, 16 Dec 2026 12:38:52 +0000"
+    },
+    {
+      "titulo": "Estude na University College London com bolsas integrais",
+      "resumo": "<p>A University College London, uma das melhores universidades do Reino Unido, oferece todos os anos bolsas integrais e parciais para estudantes internacionais de graduação e mestrado. Na edição 2027/2028 do programa de mestrado são mais de 80 bolsas. Na graduação, o número da edição anterior foi de",
+      "link": "https://www.estudarfora.org.br/como-estudar-na-university-college-london-com-bolsas-de-estudo-integrais/",
+      "fonte": "Estudar Fora",
+      "publicado": "Wed, 16 Dec 2026 12:00:40 +0000"
+    },
+    {
+      "titulo": "Yale e Instituto Trajetórias anunciam novas bolsas de mestrado para brasileiros",
+      "resumo": "<p>A Universidade Yale, uma das melhores do mundo, e o Instituto Trajetórias mantêm uma parceria que oferece bolsas de estudo para brasileiros que querem fazer mestrado na universidade norte-americana. Para quem quer começar o curso em 2027, a chance continua aberta. A iniciativa cobre áreas importa",
+      "link": "https://www.estudarfora.org.br/yale-trajetorias-bolsas/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 15 Dec 2026 17:47:32 +0000"
     },
     {
       "titulo": "Pós-graduação em liderança climática do Insper abre bolsas integrais para a turma de 2027",
@@ -134,6 +176,83 @@
       "link": "https://www.estudarfora.org.br/faq-principais-perguntas-sobre-estudar-na-china/",
       "fonte": "Estudar Fora",
       "publicado": "Fri, 11 Dec 2026 17:19:59 +0000"
+    },
+    {
+      "titulo": "Instituto Federal oferece curso gratuito online de Assistente Administrativo com certificado de 200 horas",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Instituto\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/09/pexels-shvetsa-3986999.jpg\" width=\"640\" /></div>\n<p>Quem deseja adquirir conhecimentos para trabalhar ",
+      "link": "https://www.horabrasil.com.br/2026/12/16/instituto-federal-oferece-curso-gratuito-online-de-assistente-administrativo-com-certificado-de-200-horas/",
+      "fonte": "Hora Brasil",
+      "publicado": "Wed, 16 Dec 2026 13:57:04 +0000"
+    },
+    {
+      "titulo": "USP abre 5 mil vagas em curso gratuito online de inteligência artificial generativa",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"USP recebe inscrições para curso EAD gratuito sobre Metabolismo Humano e Obesidade\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"426\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2018/07/home-office-2452806_640-1.jpg",
+      "link": "https://www.horabrasil.com.br/2026/12/16/usp-abre-5-mil-vagas-em-curso-gratuito-online-de-inteligencia-artificial-generativa/",
+      "fonte": "Hora Brasil",
+      "publicado": "Wed, 16 Dec 2026 13:54:48 +0000"
+    },
+    {
+      "titulo": "USP oferece 8 mil vagas em curso gratuito online de neurociência e psicologia com certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"usp mestrado doutorado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"525\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/01/usp-cursos-gratuitos.jpg\" width=\"700\" /></div>\n<p>A Universidade de São Paulo (USP) está ",
+      "link": "https://www.horabrasil.com.br/2026/12/16/usp-oferece-8-mil-vagas-em-curso-gratuito-online-de-neurociencia-e-psicologia-com-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Wed, 16 Dec 2026 13:37:41 +0000"
+    },
+    {
+      "titulo": "USP oferece 5 mil vagas em curso gratuito online de inteligência artificial para professores",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ufsc-e-usp-recebem-inscricoes-para-cursos-gratuitos-100-online\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"360\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2025/12/vitaly-gariev-tnikNZcsQjk-unsplash.jpg\" width=\"64",
+      "link": "https://www.horabrasil.com.br/2026/12/16/usp-oferece-5-mil-vagas-em-curso-gratuito-online-de-inteligencia-artificial-para-professores/",
+      "fonte": "Hora Brasil",
+      "publicado": "Wed, 16 Dec 2026 13:35:27 +0000"
+    },
+    {
+      "titulo": "UFRRJ e Ministério das Mulheres lançam especialização EaD sobre violência de gênero",
+      "resumo": "<p>A Universidade Federal Rural do Rio de Janeiro (UFRRJ), por meio da Coordenadoria de Educação a Distância (CEAD) e em parceria com o Ministério das Mulheres, abriu as inscrições para a 1ª turma do Curso de Especialização em Políticas Públicas e Enfrentamento à Violência de Gênero na modalidade a ",
+      "link": "https://www.pebsp.com/ufrrj-e-ministerio-das-mulheres-lancam-especializacao-ead-sobre-violencia-de-genero-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 15 Dec 2026 19:02:40 +0000"
+    },
+    {
+      "titulo": "UNEB e IFMG têm inscrições abertas para Especializações Gratuitas",
+      "resumo": "<p>Pós-graduação gratuita no IFMG: 80 vagas EaD com inscrições até 18 de dezembro, às 17h. UNEB tem 32 vagas presenciais até 4 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/uneb-e-ifmg-tem-inscricoes-abertas-para-especializacoes-gratuitas/\">UNEB e IFMG têm inscrições abertas para ",
+      "link": "https://www.pebsp.com/uneb-e-ifmg-tem-inscricoes-abertas-para-especializacoes-gratuitas/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 15 Dec 2026 17:25:34 +0000"
+    },
+    {
+      "titulo": "Instituto Federal abre vagas em curso de Especialização em Educação e Tecnologia",
+      "resumo": "<p>Professores e demais profissionais da educação já podem se inscrever na Especialização em Educação, Ciência e Tecnologia do IFPR Campus União da Vitória, que é regida pelo Edital nº 106/2026 e oferece 40 vagas gratuitas para a turma 2027. As inscrições seguem abertas até 12 de fevereiro de 2027 e",
+      "link": "https://www.pebsp.com/instituto-federal-abre-vagas-em-curso-de-especializacao-em-educacao-e-tecnologia-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 15 Dec 2026 16:32:11 +0000"
+    },
+    {
+      "titulo": "29 cursos de especialização gratuitos online, EAD ou presenciais com inscrições abertas hoje e vagas para 2027",
+      "resumo": "<p>Hoje (14) estão abertas as inscrições para os seguintes cursos de especialização gratuitos, 100% online. EAD ou presenciais, com vagas</p>\n<p>The post <a href=\"https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027",
+      "link": "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 14 Dec 2026 11:29:09 +0000"
+    },
+    {
+      "titulo": "Ayurveda é o tema do curso gratuito a distância com inscrições abertas hoje",
+      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ayurveda-e-o-tema-do-curso-gratuito-a-distancia-com-inscricoes-abertas-hoje/\">Ayurveda é o tema do curso gratuito a dist",
+      "link": "https://infoeducacao.com.br/ayurveda-e-o-tema-do-curso-gratuito-a-distancia-com-inscricoes-abertas-hoje/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 14 Dec 2026 09:35:47 +0000"
+    },
+    {
+      "titulo": "Aromaterapia é o tema do curso gratuito online do SUS com carga horária de 100h e certificado; inscrições abertas",
+      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/\">Aroma",
+      "link": "https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/",
+      "fonte": "InfoEducação",
+      "publicado": "Sun, 13 Dec 2026 15:22:35 +0000"
+    },
+    {
+      "titulo": "Curso gratuito online sobre Terapia de Florais recebe inscrições e oferece certificado",
+      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-gratuito-online-sobre-terapia-de-florais-recebe-inscricoes-e-oferece-certificado/\">Curso gratuito online sobre Ter",
+      "link": "https://infoeducacao.com.br/curso-gratuito-online-sobre-terapia-de-florais-recebe-inscricoes-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Sun, 13 Dec 2026 14:56:11 +0000"
     },
     {
       "titulo": "Como tirar visto de estudante para os EUA em 7 passos",
@@ -1982,125 +2101,6 @@
       "link": "https://www.pebsp.com/quer-atuar-na-ead-5-institutos-federais-selecionam-professores-para-curso-tecnico-a-distancia/",
       "fonte": "PEBSP",
       "publicado": "Sat, 28 Nov 2026 19:07:02 +0000"
-    },
-    {
-      "titulo": "IFSULDEMINAS abre 150 vagas para Especialização em Informática na Educação",
-      "resumo": "<p>O IFSULDEMINAS oferece a pós-graduação em Informática na Educação, em nível de especialização, pelo campus Poços de Caldas. O curso visa capacitar profissionais da educação a conceber e utilizar projetos educacionais que incorporem as Tecnologias da Informação e Comunicação e os Objetos de Aprend",
-      "link": "https://www.pebsp.com/ifsuldeminas-abre-150-vagas-para-especializacao-em-informatica-na-educacao/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 15:11:42 +0000"
-    },
-    {
-      "titulo": "Curso técnico em Administração EaD: 170 vagas abertas no IFNMG",
-      "resumo": "<p>As inscrições para o curso técnico em Administração EaD estão abertas de 27 de novembro a 8 de dezembro de 2026. O curso é ofertado pelo Instituto Federal do Norte de Minas Gerais (IFNMG), Campus Teófilo Otoni, na modalidade a distância semipresencial. IFNMG recebe inscrições para Técnico em Admi",
-      "link": "https://www.pebsp.com/curso-tecnico-em-administracao-ead-170-vagas-abertas-no-ifnmg/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 13:22:21 +0000"
-    },
-    {
-      "titulo": "USP abre 8 mil vagas em curso a distância sobre Inteligência Artificial na Educação",
-      "resumo": "<p>A Escola Superior de Agricultura &#8220;Luiz de Queiroz&#8221; (Esalq/USP) abriu 8.000 vagas gratuitas no curso Inteligência Artificial na Educação: o que professores e gestores precisam saber para usar, avaliar e decidir, oferecido a distância e aberto a todo o território nacional e ao exterior.",
-      "link": "https://www.pebsp.com/usp-abre-8-mil-vagas-em-curso-a-distancia-sobre-inteligencia-artificial-na-educacao-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 12:16:12 +0000"
-    },
-    {
-      "titulo": "Universidades oferecem quase 12 mil vagas para cursos destinados a professores",
-      "resumo": "<p>Cursos gratuitos com certificado para educadores: 11.632 vagas EaD em Minas e cursos da USP com inscrições até 3 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/universidades-oferecem-quase-12-mil-vagas-para-cursos-destinados-a-professores/\">Universidades oferecem quase 12 mil v",
-      "link": "https://www.pebsp.com/universidades-oferecem-quase-12-mil-vagas-para-cursos-destinados-a-professores/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 11:29:00 +0000"
-    },
-    {
-      "titulo": "IFMT abre vagas para Formador, Supervisor e Tutor de cursos EAD",
-      "resumo": "<p>Seleção CERFOCS do IFMT abre 6 vagas de bolsistas em Sorriso (MT): formador, supervisor e tutor presencial. Inscrições de 19 a 30 de novembro.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifmt-abre-vagas-para-formador-supervisor-e-tutor-de-cursos-ead/\">IFMT abre vagas para Formador, Supervisor e ",
-      "link": "https://www.pebsp.com/ifmt-abre-vagas-para-formador-supervisor-e-tutor-de-cursos-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 07:11:28 +0000"
-    },
-    {
-      "titulo": "IFRR oferece especializações a distância em Educação Indígena e Linguística Aplicada",
-      "resumo": "<p>O Instituto Federal de Roraima (IFRR) abriu 325 vagas gratuitas em duas pós-graduações lato sensu a distância no Campus Bonfim, com ingresso no primeiro semestre de 2027. São 150 vagas em Docência na Educação Escolar Indígena e 175 vagas em Linguística Aplicada, ofertadas pelo programa UAB/Capes/",
-      "link": "https://www.pebsp.com/ifrr-oferece-especializacoes-a-distancia-em-educacao-indigena-e-linguistica-aplicada/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 06:19:36 +0000"
-    },
-    {
-      "titulo": "IFAL abre vagas para Gestão Ambiental, Letras, Engenharia e Exatas",
-      "resumo": "<p>Graduação no Ifal: 140 vagas em Marechal Deodoro e Santana do Ipanema, com seleção pelas notas do Enem. Inscrições vão até 10 e 15 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifal-abre-vagas-para-gestao-ambiental-letras-engenharia-e-exatas/\">IFAL abre vagas para Gestão Ambien",
-      "link": "https://www.pebsp.com/ifal-abre-vagas-para-gestao-ambiental-letras-engenharia-e-exatas/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 28 Nov 2026 05:45:19 +0000"
-    },
-    {
-      "titulo": "2 Especializações EAD do IFRN oferecem 80 vagas gratuitas",
-      "resumo": "<p>Especialização EaD IFRN: 80 vagas em dois cursos, taxa de R$ 80 e inscrições até 30 de novembro de 2026 pelo Portal do Candidato.</p>\n<p>O post <a href=\"https://www.pebsp.com/2-especializacoes-ead-do-ifrn-oferecem-80-vagas-gratuitas/\">2 Especializações EAD do IFRN oferecem 80 vagas gratuitas</a> ",
-      "link": "https://www.pebsp.com/2-especializacoes-ead-do-ifrn-oferecem-80-vagas-gratuitas/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 23:19:21 +0000"
-    },
-    {
-      "titulo": "IFB abre 40 vagas para pós-graduação a distância em Matemática, Educação e Tecnologias",
-      "resumo": "<p>O Instituto Federal de Brasília (IFB) abriu nesta quinta-feira (26) as inscrições para a Especialização em Matemática, Educação e Tecnologias 2027/1, com 40 vagas, 360 horas de carga horária e aulas a distância. Quem quiser disputar uma vaga tem até as 20h de 7 de dezembro de 2026 (horário de Bra",
-      "link": "https://www.pebsp.com/ifb-abre-40-vagas-para-pos-graduacao-a-distancia-em-matematica-educacao-e-tecnologias-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 19:14:00 +0000"
-    },
-    {
-      "titulo": "5 cursos gratuitos da USP somam 450 vagas para quem trabalha na Educação",
-      "resumo": "<p>Cursos gratuitos USP para professores somam 450 vagas, com inscrições até 30 de novembro e 3 de dezembro de 2026; veja datas e requisitos.</p>\n<p>O post <a href=\"https://www.pebsp.com/5-cursos-gratuitos-da-usp-somam-450-vagas-para-quem-trabalha-na-educacao/\">5 cursos gratuitos da USP somam 450 va",
-      "link": "https://www.pebsp.com/5-cursos-gratuitos-da-usp-somam-450-vagas-para-quem-trabalha-na-educacao/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 17:26:14 +0000"
-    },
-    {
-      "titulo": "IFMS abre 2.070 vagas em cursos técnicos em Administração e Logística",
-      "resumo": "<p>Quem busca curso técnico gratuito em Mato Grosso do Sul tem 2.070 vagas abertas em Técnico em Administração (1.145) e Técnico em Logística (925), ofertadas pelo Instituto Federal de Mato Grosso do Sul (IFMS) em 27 locais: 10 campi, 16 polos e o Centro de Referência de Amambai. As inscrições para ",
-      "link": "https://www.pebsp.com/ifms-abre-2-070-vagas-em-cursos-tecnicos-em-administracao-e-logistica-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 15:13:07 +0000"
-    },
-    {
-      "titulo": "IFNMG abre seleção para Curso Técnico em Inteligência Artificial EAD",
-      "resumo": "<p>As inscrições para o curso técnico em Inteligência Artificial EaD estão abertas de 27 de novembro a 8 de dezembro de 2026. O curso é ofertado pelo Instituto Federal do Norte de Minas Gerais (IFNMG), Campus Teófilo Otoni, na modalidade a distância semipresencial. O Edital nº 244/2026 retifica o Ed",
-      "link": "https://www.pebsp.com/ifnmg-abre-selecao-para-curso-tecnico-em-inteligencia-artificial-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 13:06:34 +0000"
-    },
-    {
-      "titulo": "Seleção do IFAP abre vagas para 13 Cursos de Graduação sem provas",
-      "resumo": "<p>Vestibulinho IFAP 2027 recebe inscrições até 30 de novembro para reingresso, transferência e portador de diploma em 13 cursos superiores.</p>\n<p>O post <a href=\"https://www.pebsp.com/selecao-do-ifap-abre-vagas-para-13-cursos-de-graduacao-sem-provas/\">Seleção do IFAP abre vagas para 13 Cursos de G",
-      "link": "https://www.pebsp.com/selecao-do-ifap-abre-vagas-para-13-cursos-de-graduacao-sem-provas/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 11:50:21 +0000"
-    },
-    {
-      "titulo": "IFNMG abre 670 vagas em cursos técnicos EaD em cinco polos",
-      "resumo": "<p>Estudantes que concluíram ou estão cursando o ensino médio podem concorrer a vagas em cursos técnicos EaD, na modalidade semipresencial, do Instituto Federal do Norte de Minas Gerais (IFNMG), campus Teófilo Otoni. O IFNMG oferece 670 vagas em cinco polos: Capelinha, Carlos Chagas, Itaipé, Nanuque",
-      "link": "https://www.pebsp.com/ifnmg-abre-670-vagas-em-cursos-tecnicos-ead-em-cinco-polos/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 10:18:32 +0000"
-    },
-    {
-      "titulo": "Com seleção sem provas, IFSP abre vagas de Especialização no Ensino da Matemática",
-      "resumo": "<p>Sem prova, sem taxa de inscrição e com seleção feita apenas pela análise de documentos: o Instituto Federal de São Paulo (IFSP), Campus Bragança Paulista, abriu 25 vagas para a Especialização em Ensino da Matemática dos Anos Iniciais do Ensino Fundamental, com aulas presenciais à noite e início e",
-      "link": "https://www.pebsp.com/com-selecao-sem-provas-ifsp-abre-vagas-de-especializacao-no-ensino-da-matematica-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 08:10:43 +0000"
-    },
-    {
-      "titulo": "IFF lança pós-graduação em Educação, Desenvolvimento Territorial e Sustentabilidade",
-      "resumo": "<p>O Instituto Federal Fluminense (IFF) abriu o Edital 127/2026 &#8211; PROPPIE/IFFLU, com 23 vagas para a Pós-Graduação Lato Sensu em Educação, Desenvolvimento Territorial e Sustentabilidade, no Campus Bom Jesus do Itabapoana. As inscrições vão de 25 de novembro de 2026 a 24 de janeiro de 2027, a t",
-      "link": "https://www.pebsp.com/iffluminense-lanca-pos-graduacao-em-educacao-desenvolvimento-territorial-e-sustentabilidade-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 27 Nov 2026 05:45:00 +0000"
-    },
-    {
-      "titulo": "Especialização em Auditoria Contábil EaD: UERN oferece 150 vagas",
-      "resumo": "<p>A UERN abriu inscrições para o processo seletivo de discentes do Curso de Especialização em Auditoria Contábil, na modalidade a distância. O curso é um programa de pós-graduação lato sensu, financiado pela Universidade Aberta do Brasil (UAB/CAPES) e aprovado pela Resolução nº 20/2026 do CONSEPE/F",
-      "link": "https://www.pebsp.com/especializacao-em-auditoria-contabil-ead-uern-oferece-150-vagas/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 26 Nov 2026 23:39:56 +0000"
     }
   ]
 }
