@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-18T03:29:50.473703+00:00",
+  "atualizado_em": "2026-12-18T11:50:56.243802+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFSP e IFMT somam 480 vagas gratuitas em cursos técnicos integrados na EJA",
+      "resumo": "<p>Dois institutos federais abriram inscrições gratuitas para cursos técnicos integrados ao ensino médio na modalidade EJA com início em 2027: o IFSP oferece 445 vagas em 11 campi paulistas (Edital nº 229/2026) e o IFMT disponibiliza 35 vagas em Sorriso (MT) no curso Técnico em Agroindústria (Edital",
+      "link": "https://www.pebsp.com/ifsp-e-ifmt-somam-480-vagas-gratuitas-em-cursos-tecnicos-integrados-na-eja-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 18 Dec 2026 09:10:09 +0000"
+    },
+    {
+      "titulo": "Cephas abre 2 mil vagas em 4 Cursos de Qualificação Gratuitos e EAD",
+      "resumo": "<p>Cursos gratuitos Cephas abrem 2 mil vagas EaD em São José dos Campos, com inscrições até 31 de janeiro de 2027 ou até acabarem as vagas.</p>\n<p>O post <a href=\"https://www.pebsp.com/cephas-abre-2-mil-vagas-em-4-cursos-de-qualificacao-gratuitos-e-ead/\">Cephas abre 2 mil vagas em 4 Cursos de Qualif",
+      "link": "https://www.pebsp.com/cephas-abre-2-mil-vagas-em-4-cursos-de-qualificacao-gratuitos-e-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 18 Dec 2026 05:45:52 +0000"
+    },
     {
       "titulo": "IFSP abre vagas de especialização gratuita em Controle e Automação",
       "resumo": "<p>O Instituto Federal de São Paulo (IFSP) Campus São Paulo abre, em 21 de dezembro de 2026, as inscrições para 25 vagas gratuitas na Especialização em Controle e Automação, curso de pós-graduação lato sensu com 530,5 horas e aulas no período noturno, no bairro do Canindé, na capital paulista. O Edi",
@@ -36,34 +50,6 @@
       "link": "https://www.pebsp.com/instituto-federal-abre-vagas-para-formacao-de-profissional-de-apoio-escolar-com-bolsa-pronatec/",
       "fonte": "PEBSP",
       "publicado": "Thu, 17 Dec 2026 13:01:15 +0000"
-    },
-    {
-      "titulo": "Sem provas, IFCE seleciona candidatos para cursos técnicos integrados ao Ensino Médio",
-      "resumo": "<p>O Instituto Federal do Ceará (IFCE) abriu inscrições para 105 vagas gratuitas em três cursos técnicos integrados ao ensino médio: Agropecuária e Desenvolvimento de Sistemas, no Campus Tianguá (Edital nº 27/2026), e Meio Ambiente, no Campus Limoeiro do Norte (Edital nº 28/2026). As inscrições term",
-      "link": "https://www.pebsp.com/sem-provas-ifce-seleciona-candidatos-para-cursos-tecnicos-integrados-ao-ensino-medio-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 17 Dec 2026 12:05:32 +0000"
-    },
-    {
-      "titulo": "Presencial supera EaD no Enade 2025; veja o que revelam os números do Inep",
-      "resumo": "<p>Enade EaD e presencial 2025: 62% dos participantes de cursos presenciais e 31% dos de EaD ficaram com nota geral acima de 60, aponta o Inep.</p>\n<p>O post <a href=\"https://www.pebsp.com/presencial-supera-ead-no-enade-2025-veja-o-que-revelam-os-numeros-do-inep/\">Presencial supera EaD no Enade 2025",
-      "link": "https://www.pebsp.com/presencial-supera-ead-no-enade-2025-veja-o-que-revelam-os-numeros-do-inep/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 17 Dec 2026 10:12:40 +0000"
-    },
-    {
-      "titulo": "UFSCAR abre 290 vagas para Segunda Graduação em 2027; Inscrições abertas",
-      "resumo": "<p>Segunda graduação UFSCar: 293 vagas para diplomados, com inscrições de 17 a 31 de dezembro de 2026, sem prova e com seleção pela carga horária cursada.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufscar-abre-290-vagas-para-segunda-graduacao-em-2027-inscricoes-abertas/\">UFSCAR abre 290 vagas para",
-      "link": "https://www.pebsp.com/ufscar-abre-290-vagas-para-segunda-graduacao-em-2027-inscricoes-abertas/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 17 Dec 2026 09:45:29 +0000"
-    },
-    {
-      "titulo": "UFRJ e IFF abrem inscrições para Tutores a distância até 22/12",
-      "resumo": "<p>Tutor de educação especial: UFRJ e IFF abrem seleção de bolsistas com R$ 765 em quatro parcelas, curso virtual de 120 horas; inscrições até 22/12.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufrj-e-iff-abrem-inscricoes-para-tutores-a-distancia-ate-22-12/\">UFRJ e IFF abrem inscrições para Tutores",
-      "link": "https://www.pebsp.com/ufrj-e-iff-abrem-inscricoes-para-tutores-a-distancia-ate-22-12/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 17 Dec 2026 07:01:31 +0000"
     },
     {
       "titulo": "UFJF abre 500 vagas na pós-graduação gratuita online de aperfeiçoamento",
@@ -192,11 +178,53 @@
       "publicado": "Fri, 11 Dec 2026 17:19:59 +0000"
     },
     {
+      "titulo": "Unifesp seleciona bolsistas com ensino fundamental completo e paga R$ 1 mil por mês",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"mestrado-seminário-cursos-vaga-curso-cursos-e-eventos-curso-gratuito-EAD-UNIFESP-inscriçõeProfessores Orientadores de TCC\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"290\" src=\"https://www.horabrasil.com.br/wp-content/upload",
+      "link": "https://www.horabrasil.com.br/2026/12/18/unifesp-seleciona-bolsistas-com-ensino-fundamental-completo-e-paga-r-1-mil-por-mes/",
+      "fonte": "Hora Brasil",
+      "publicado": "Fri, 18 Dec 2026 10:00:29 +0000"
+    },
+    {
+      "titulo": "SENAI seleciona bolsistas para projeto de inteligência artificial e paga até R$ 3 mil",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"senai-sp-abre-mais-de-5-900-vagas-para-cursos-tecnicos-gratuitos\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1080\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/10/Senai.jpg\" width=\"1080\" /></div>\n<p>O Serviço ",
+      "link": "https://www.horabrasil.com.br/2026/12/18/senai-seleciona-bolsistas-para-projeto-de-inteligencia-artificial-e-paga-ate-r-3-mil/",
+      "fonte": "Hora Brasil",
+      "publicado": "Fri, 18 Dec 2026 09:00:06 +0000"
+    },
+    {
       "titulo": "IFRO prorroga inscrições para 500 vagas em cursos técnicos gratuitos",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifro-abre-mais-de-900-vagas-em-especializacao-gratuita-ead-ou-presencial\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/06/pexels-liza-summer-6348140.jpg\" width=\"",
       "link": "https://www.horabrasil.com.br/2026/12/17/ifro-prorroga-inscricoes-para-500-vagas-em-cursos-tecnicos-gratuitos/",
       "fonte": "Hora Brasil",
       "publicado": "Fri, 18 Dec 2026 00:29:05 +0000"
+    },
+    {
+      "titulo": "Sem provas, IFCE seleciona candidatos para cursos técnicos integrados ao Ensino Médio",
+      "resumo": "<p>O Instituto Federal do Ceará (IFCE) abriu inscrições para 105 vagas gratuitas em três cursos técnicos integrados ao ensino médio: Agropecuária e Desenvolvimento de Sistemas, no Campus Tianguá (Edital nº 27/2026), e Meio Ambiente, no Campus Limoeiro do Norte (Edital nº 28/2026). As inscrições term",
+      "link": "https://www.pebsp.com/sem-provas-ifce-seleciona-candidatos-para-cursos-tecnicos-integrados-ao-ensino-medio-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 12:05:32 +0000"
+    },
+    {
+      "titulo": "Presencial supera EaD no Enade 2025; veja o que revelam os números do Inep",
+      "resumo": "<p>Enade EaD e presencial 2025: 62% dos participantes de cursos presenciais e 31% dos de EaD ficaram com nota geral acima de 60, aponta o Inep.</p>\n<p>O post <a href=\"https://www.pebsp.com/presencial-supera-ead-no-enade-2025-veja-o-que-revelam-os-numeros-do-inep/\">Presencial supera EaD no Enade 2025",
+      "link": "https://www.pebsp.com/presencial-supera-ead-no-enade-2025-veja-o-que-revelam-os-numeros-do-inep/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 10:12:40 +0000"
+    },
+    {
+      "titulo": "UFSCAR abre 290 vagas para Segunda Graduação em 2027; Inscrições abertas",
+      "resumo": "<p>Segunda graduação UFSCar: 293 vagas para diplomados, com inscrições de 17 a 31 de dezembro de 2026, sem prova e com seleção pela carga horária cursada.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufscar-abre-290-vagas-para-segunda-graduacao-em-2027-inscricoes-abertas/\">UFSCAR abre 290 vagas para",
+      "link": "https://www.pebsp.com/ufscar-abre-290-vagas-para-segunda-graduacao-em-2027-inscricoes-abertas/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 09:45:29 +0000"
+    },
+    {
+      "titulo": "UFRJ e IFF abrem inscrições para Tutores a distância até 22/12",
+      "resumo": "<p>Tutor de educação especial: UFRJ e IFF abrem seleção de bolsistas com R$ 765 em quatro parcelas, curso virtual de 120 horas; inscrições até 22/12.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufrj-e-iff-abrem-inscricoes-para-tutores-a-distancia-ate-22-12/\">UFRJ e IFF abrem inscrições para Tutores",
+      "link": "https://www.pebsp.com/ufrj-e-iff-abrem-inscricoes-para-tutores-a-distancia-ate-22-12/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 07:01:31 +0000"
     },
     {
       "titulo": "Inscrições abertas para 6 cursos gratuitos online de Espanhol do IFSUL com certificado",
@@ -2073,34 +2101,6 @@
       "link": "https://infoeducacao.com.br/ifsuldeminas-prorroga-as-inscricoes-para-as-728-vagas-em-curso-gratuito-a-distancia/",
       "fonte": "InfoEducação",
       "publicado": "Sat, 28 Nov 2026 10:58:48 +0000"
-    },
-    {
-      "titulo": "Santa Catarina terá nova etapa de matrículas para cursos técnicos gratuitos em dezembro",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Palhoça -Praia-Guarda-do-Embaú Santa Catarina\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"480\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/01/640px-Guarda_do_Embaú_-_Palhoça_-_Santa_Catarina.jpg\" width=\"640\" ",
-      "link": "https://www.horabrasil.com.br/2026/12/01/santa-catarina-tera-nova-etapa-de-matriculas-para-cursos-tecnicos-gratuitos-em-dezembro/",
-      "fonte": "Hora Brasil",
-      "publicado": "Tue, 01 Dec 2026 08:00:45 +0000"
-    },
-    {
-      "titulo": "IA na educação: USP abre 8 mil vagas gratuitas e online",
-      "resumo": "<p>IA na educação: USP abre 8 mil vagas gratuitas em curso on-line para professores e gestores escolares. Inscrições até 9 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ia-na-educacao-usp-abre-8-mil-vagas-gratuitas-e-online/\">IA na educação: USP abre 8 mil vagas gratuitas e onlin",
-      "link": "https://www.pebsp.com/ia-na-educacao-usp-abre-8-mil-vagas-gratuitas-e-online/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 30 Nov 2026 10:58:26 +0000"
-    },
-    {
-      "titulo": "IFAP abre 130 vagas em cursos superiores para quem já tem graduação",
-      "resumo": "<p>IFAP portador de diploma: 130 vagas remanescentes em graduações presenciais para 2027.1; inscrições até 30 de novembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifap-abre-130-vagas-em-cursos-superiores-para-quem-ja-tem-graduacao/\">IFAP abre 130 vagas em cursos superiores para quem já ",
-      "link": "https://www.pebsp.com/ifap-abre-130-vagas-em-cursos-superiores-para-quem-ja-tem-graduacao/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 30 Nov 2026 08:55:23 +0000"
-    },
-    {
-      "titulo": "UFRA e UAB abrem 300 vagas de especialização EAD em Gestão Escolar e Gestão Pública",
-      "resumo": "<p>A Universidade Federal Rural da Amazônia (UFRA) recebe inscrições gratuitas até 4 de dezembro de 2026 para duas especializações a distância do Sistema Universidade Aberta do Brasil (UAB): Gestão Escolar (Edital nº 003/2026) e Gestão Pública (Edital nº 004/2026). São 300 vagas no total, sendo 150 ",
-      "link": "https://www.pebsp.com/ufra-e-uab-abrem-300-vagas-de-especializacao-ead-em-gestao-escolar-e-gestao-publica-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 30 Nov 2026 08:32:31 +0000"
     }
   ]
 }
