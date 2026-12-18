@@ -1,7 +1,14 @@
 {
-  "atualizado_em": "2026-12-17T21:40:37.229307+00:00",
+  "atualizado_em": "2026-12-18T03:29:50.473703+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFSP abre vagas de especialização gratuita em Controle e Automação",
+      "resumo": "<p>O Instituto Federal de São Paulo (IFSP) Campus São Paulo abre, em 21 de dezembro de 2026, as inscrições para 25 vagas gratuitas na Especialização em Controle e Automação, curso de pós-graduação lato sensu com 530,5 horas e aulas no período noturno, no bairro do Canindé, na capital paulista. O Edi",
+      "link": "https://www.pebsp.com/ifsp-abre-vagas-de-especializacao-gratuita-em-controle-e-automacao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 23:35:21 +0000"
+    },
     {
       "titulo": "IFTM abre 987 vagas remanescentes para cursos técnicos e de graduação em 2027",
       "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro (IFTM) abriu processo seletivo com 987 vagas remanescentes para ingresso no primeiro semestre de 2027 em cursos técnicos e de graduação. As oportunidades, regidas pelo Edital nº 16/2026, são distribuídas entre nove campi e",
@@ -57,20 +64,6 @@
       "link": "https://www.pebsp.com/ufrj-e-iff-abrem-inscricoes-para-tutores-a-distancia-ate-22-12/",
       "fonte": "PEBSP",
       "publicado": "Thu, 17 Dec 2026 07:01:31 +0000"
-    },
-    {
-      "titulo": "IFPR abre vagas remanescentes para Curso de Especialização gratuito",
-      "resumo": "<p>Especialização em Ensino de Ciências e Matemática no IFPR Foz do Iguaçu tem 21 vagas por sorteio público; inscrições vão até 10 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifpr-abre-vagas-remanescentes-para-curso-de-especializacao-gratuito/\">IFPR abre vagas remanescentes para",
-      "link": "https://www.pebsp.com/ifpr-abre-vagas-remanescentes-para-curso-de-especializacao-gratuito/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 17 Dec 2026 05:45:36 +0000"
-    },
-    {
-      "titulo": "IFBA abre 200 vagas gratuitas em cursos de formação EaD na área da saúde",
-      "resumo": "<p>O Instituto Federal da Bahia (IFBA) abriu 200 vagas gratuitas em dois cursos de formação continuada na modalidade EaD, voltados a profissionais da saúde e da área de radiologia. As inscrições vão de 17 de dezembro de 2026 a 18 de janeiro de 2027, exclusivamente pela internet, e não há cobrança de",
-      "link": "https://www.pebsp.com/ifba-abre-200-vagas-gratuitas-em-cursos-de-formacao-ead-na-area-da-saude-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 17 Dec 2026 02:40:55 +0000"
     },
     {
       "titulo": "UFJF abre 500 vagas na pós-graduação gratuita online de aperfeiçoamento",
@@ -199,6 +192,13 @@
       "publicado": "Fri, 11 Dec 2026 17:19:59 +0000"
     },
     {
+      "titulo": "IFRO prorroga inscrições para 500 vagas em cursos técnicos gratuitos",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifro-abre-mais-de-900-vagas-em-especializacao-gratuita-ead-ou-presencial\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/06/pexels-liza-summer-6348140.jpg\" width=\"",
+      "link": "https://www.horabrasil.com.br/2026/12/17/ifro-prorroga-inscricoes-para-500-vagas-em-cursos-tecnicos-gratuitos/",
+      "fonte": "Hora Brasil",
+      "publicado": "Fri, 18 Dec 2026 00:29:05 +0000"
+    },
+    {
       "titulo": "Inscrições abertas para 6 cursos gratuitos online de Espanhol do IFSUL com certificado",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"IFSul-especialização\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"429\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2020/11/ifsul.png\" width=\"700\" /></div>\n<p>O Instituto Federal de Educação, Ciência e Tecnologia Su",
       "link": "https://www.horabrasil.com.br/2026/12/17/inscricoes-abertas-para-6-cursos-gratuitos-online-de-espanhol-do-ifsul-com-certificado/",
@@ -211,6 +211,20 @@
       "link": "https://www.horabrasil.com.br/2026/12/17/resultado-do-vestibular-furg-2027-confira-o-listao-de-aprovados/",
       "fonte": "Hora Brasil",
       "publicado": "Thu, 17 Dec 2026 19:51:13 +0000"
+    },
+    {
+      "titulo": "IFPR abre vagas remanescentes para Curso de Especialização gratuito",
+      "resumo": "<p>Especialização em Ensino de Ciências e Matemática no IFPR Foz do Iguaçu tem 21 vagas por sorteio público; inscrições vão até 10 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifpr-abre-vagas-remanescentes-para-curso-de-especializacao-gratuito/\">IFPR abre vagas remanescentes para",
+      "link": "https://www.pebsp.com/ifpr-abre-vagas-remanescentes-para-curso-de-especializacao-gratuito/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 05:45:36 +0000"
+    },
+    {
+      "titulo": "IFBA abre 200 vagas gratuitas em cursos de formação EaD na área da saúde",
+      "resumo": "<p>O Instituto Federal da Bahia (IFBA) abriu 200 vagas gratuitas em dois cursos de formação continuada na modalidade EaD, voltados a profissionais da saúde e da área de radiologia. As inscrições vão de 17 de dezembro de 2026 a 18 de janeiro de 2027, exclusivamente pela internet, e não há cobrança de",
+      "link": "https://www.pebsp.com/ifba-abre-200-vagas-gratuitas-em-cursos-de-formacao-ead-na-area-da-saude-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 17 Dec 2026 02:40:55 +0000"
     },
     {
       "titulo": "Terminam em 18/12 as inscrições para os cursos de especialização gratuitos e 100% online do IFMG com vagas em 2027",
@@ -2087,20 +2101,6 @@
       "link": "https://www.pebsp.com/ufra-e-uab-abrem-300-vagas-de-especializacao-ead-em-gestao-escolar-e-gestao-publica-dcs/",
       "fonte": "PEBSP",
       "publicado": "Mon, 30 Nov 2026 08:32:31 +0000"
-    },
-    {
-      "titulo": "8 editais de mestrado e especialização têm 374 vagas com inscrições até dezembro",
-      "resumo": "<p>Vagas de pós-graduação em 8 editais: 374 vagas em mestrados e especializações de universidades e institutos federais, com prazos até fevereiro de 2027</p>\n<p>O post <a href=\"https://www.pebsp.com/8-editais-de-mestrado-e-especializacao-tem-374-vagas-com-inscricoes-ate-dezembro/\">8 editais de mestr",
-      "link": "https://www.pebsp.com/8-editais-de-mestrado-e-especializacao-tem-374-vagas-com-inscricoes-ate-dezembro/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 30 Nov 2026 05:02:37 +0000"
-    },
-    {
-      "titulo": "IFNMG oferece vagas para Curso Técnico em Serviços Jurídicos EAD",
-      "resumo": "<p>As inscrições para o curso técnico em Serviços Jurídicos EaD estão abertas de 27 de novembro a 8 de dezembro de 2026. O curso é ofertado pelo Instituto Federal do Norte de Minas Gerais (IFNMG), Campus Teófilo Otoni, na modalidade a distância semipresencial. O Edital nº 244/2026 retifica o Edital ",
-      "link": "https://www.pebsp.com/ifnmg-oferece-vagas-para-curso-tecnico-em-servicos-juridicos-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 29 Nov 2026 23:45:10 +0000"
     }
   ]
 }
