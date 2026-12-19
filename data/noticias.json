@@ -1,7 +1,63 @@
 {
-  "atualizado_em": "2026-12-19T03:24:56.273044+00:00",
+  "atualizado_em": "2026-12-19T11:19:53.886787+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "Inscrições para o Sisu 2027 começam em janeiro e abrangem notas das três últimas edições do Enem; saiba as datas",
+      "resumo": "Candidatos podem concorrer a vagas em cursos de graduação nas universidades participantes com a nota das edições do Enem de 2024, 2025 e 2026",
+      "link": "https://www.cnnbrasil.com.br/educacao/inscricoes-para-o-sisu-2027-comecam-em-janeiro-e-abrangem-notas-das-tres-ultimas-edicoes-do-enem-saiba-as-datas/",
+      "fonte": "CNN Brasil",
+      "publicado": "Fri, 18 Dec 2026 21:47:43 +0000"
+    },
+    {
+      "titulo": "Visto australiano para estudantes: como conseguir?",
+      "resumo": "<p>A Austrália segue entre os destinos favoritos de brasileiros que querem estudar fora, seja para fazer graduação, pós, curso técnico ou intercâmbio de inglês. Mas, para ficar mais de três meses estudando no país, é preciso tirar o Student visa (subclasse 500), o visto de estudante australiano. E o",
+      "link": "https://www.estudarfora.org.br/visto-australiano-para-estudantes-como-conseguir/",
+      "fonte": "Estudar Fora",
+      "publicado": "Wed, 16 Dec 2026 12:38:52 +0000"
+    },
+    {
+      "titulo": "Estude na University College London com bolsas integrais",
+      "resumo": "<p>A University College London, uma das melhores universidades do Reino Unido, oferece todos os anos bolsas integrais e parciais para estudantes internacionais de graduação e mestrado. Na edição 2027/2028 do programa de mestrado são mais de 80 bolsas. Na graduação, o número da edição anterior foi de",
+      "link": "https://www.estudarfora.org.br/como-estudar-na-university-college-london-com-bolsas-de-estudo-integrais/",
+      "fonte": "Estudar Fora",
+      "publicado": "Wed, 16 Dec 2026 12:00:40 +0000"
+    },
+    {
+      "titulo": "Yale e Instituto Trajetórias anunciam novas bolsas de mestrado para brasileiros",
+      "resumo": "<p>A Universidade Yale, uma das melhores do mundo, e o Instituto Trajetórias mantêm uma parceria que oferece bolsas de estudo para brasileiros que querem fazer mestrado na universidade norte-americana. Para quem quer começar o curso em 2027, a chance continua aberta. A iniciativa cobre áreas importa",
+      "link": "https://www.estudarfora.org.br/yale-trajetorias-bolsas/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 15 Dec 2026 17:47:32 +0000"
+    },
+    {
+      "titulo": "Pós-graduação em liderança climática do Insper abre bolsas integrais para a turma de 2027",
+      "resumo": "<p>Quem quer trabalhar com clima, mas esbarra no custo de uma pós-graduação de ponta, tem uma oportunidade concreta para 2027. O Insper e o Grupo Boticário firmaram uma parceria que garante bolsas de estudo integrais para a segunda turma do Insper Earthshot Climate Leadership Program, pós-graduação ",
+      "link": "https://www.estudarfora.org.br/pos-graduacao-em-lideranca-climatica-insper/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 15 Dec 2026 16:59:51 +0000"
+    },
+    {
+      "titulo": "Bolsas integrais de graduação na melhor universidade de Singapura",
+      "resumo": "<p>Já pensou em fazer faculdade em Singapura? A Universidade Nacional de Singapura (NUS), considerada a melhor do país, abre as inscrições de graduação para o ano letivo 2027/2028. Quem se candidatar concorre também à NUS International Undergraduate Scholarship, que oferece bolsas integrais para est",
+      "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
+    },
+    {
+      "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
+      "resumo": "<p>Para quem procura bolsas com inscrições abertas, não faltam oportunidades entre março e abril. Confira!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/\">As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro</a> appeared first on <a href=\"h",
+      "link": "https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/",
+      "fonte": "Estudar Fora",
+      "publicado": "Tue, 15 Dec 2026 11:30:52 +0000"
+    },
+    {
+      "titulo": "FAQ: principais perguntas sobre estudar na China",
+      "resumo": "<p>1- Dá para estudar na China em inglês? Sim. Muitas universidades chinesas oferecem cursos inteiramente em inglês, principalmente no mestrado e no doutorado, em áreas como negócios, engenharia, relações internacionais e medicina. Programas de bolsa muito procurados, como a Schwarzman Scholars, na ",
+      "link": "https://www.estudarfora.org.br/faq-principais-perguntas-sobre-estudar-na-china/",
+      "fonte": "Estudar Fora",
+      "publicado": "Fri, 11 Dec 2026 17:19:59 +0000"
+    },
     {
       "titulo": "Sem taxas, Universidade Federal abre 472 vagas em cursos de graduação",
       "resumo": "<p>A Universidade Federal do Sul da Bahia (UFSB) abriu, pelo Edital nº 34/2026, o processo seletivo para 472 vagas em cursos de graduação com ingresso no período letivo 2027.1. As inscrições são feitas exclusivamente pela internet, de 14 de dezembro de 2026 a 14 de janeiro de 2027, e a seleção consi",
@@ -99,62 +155,6 @@
       "link": "https://ifrs.edu.br/ifrs-e-destaque-no-conceito-enade-2025/",
       "fonte": "IFRS",
       "publicado": "Mon, 14 Dec 2026 16:45:37 +0000"
-    },
-    {
-      "titulo": "Inscrições para o Sisu 2027 começam em janeiro e abrangem notas das três últimas edições do Enem; saiba as datas",
-      "resumo": "Candidatos podem concorrer a vagas em cursos de graduação nas universidades participantes com a nota das edições do Enem de 2024, 2025 e 2026",
-      "link": "https://www.cnnbrasil.com.br/educacao/inscricoes-para-o-sisu-2027-comecam-em-janeiro-e-abrangem-notas-das-tres-ultimas-edicoes-do-enem-saiba-as-datas/",
-      "fonte": "CNN Brasil",
-      "publicado": "Fri, 18 Dec 2026 21:47:43 +0000"
-    },
-    {
-      "titulo": "Visto australiano para estudantes: como conseguir?",
-      "resumo": "<p>A Austrália segue entre os destinos favoritos de brasileiros que querem estudar fora, seja para fazer graduação, pós, curso técnico ou intercâmbio de inglês. Mas, para ficar mais de três meses estudando no país, é preciso tirar o Student visa (subclasse 500), o visto de estudante australiano. E o",
-      "link": "https://www.estudarfora.org.br/visto-australiano-para-estudantes-como-conseguir/",
-      "fonte": "Estudar Fora",
-      "publicado": "Wed, 16 Dec 2026 12:38:52 +0000"
-    },
-    {
-      "titulo": "Estude na University College London com bolsas integrais",
-      "resumo": "<p>A University College London, uma das melhores universidades do Reino Unido, oferece todos os anos bolsas integrais e parciais para estudantes internacionais de graduação e mestrado. Na edição 2027/2028 do programa de mestrado são mais de 80 bolsas. Na graduação, o número da edição anterior foi de",
-      "link": "https://www.estudarfora.org.br/como-estudar-na-university-college-london-com-bolsas-de-estudo-integrais/",
-      "fonte": "Estudar Fora",
-      "publicado": "Wed, 16 Dec 2026 12:00:40 +0000"
-    },
-    {
-      "titulo": "Yale e Instituto Trajetórias anunciam novas bolsas de mestrado para brasileiros",
-      "resumo": "<p>A Universidade Yale, uma das melhores do mundo, e o Instituto Trajetórias mantêm uma parceria que oferece bolsas de estudo para brasileiros que querem fazer mestrado na universidade norte-americana. Para quem quer começar o curso em 2027, a chance continua aberta. A iniciativa cobre áreas importa",
-      "link": "https://www.estudarfora.org.br/yale-trajetorias-bolsas/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 15 Dec 2026 17:47:32 +0000"
-    },
-    {
-      "titulo": "Pós-graduação em liderança climática do Insper abre bolsas integrais para a turma de 2027",
-      "resumo": "<p>Quem quer trabalhar com clima, mas esbarra no custo de uma pós-graduação de ponta, tem uma oportunidade concreta para 2027. O Insper e o Grupo Boticário firmaram uma parceria que garante bolsas de estudo integrais para a segunda turma do Insper Earthshot Climate Leadership Program, pós-graduação ",
-      "link": "https://www.estudarfora.org.br/pos-graduacao-em-lideranca-climatica-insper/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 15 Dec 2026 16:59:51 +0000"
-    },
-    {
-      "titulo": "Bolsas integrais de graduação na melhor universidade de Singapura",
-      "resumo": "<p>Já pensou em fazer faculdade em Singapura? A Universidade Nacional de Singapura (NUS), considerada a melhor do país, abre as inscrições de graduação para o ano letivo 2027/2028. Quem se candidatar concorre também à NUS International Undergraduate Scholarship, que oferece bolsas integrais para est",
-      "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
-    },
-    {
-      "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
-      "resumo": "<p>Para quem procura bolsas com inscrições abertas, não faltam oportunidades entre março e abril. Confira!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/\">As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro</a> appeared first on <a href=\"h",
-      "link": "https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/",
-      "fonte": "Estudar Fora",
-      "publicado": "Tue, 15 Dec 2026 11:30:52 +0000"
-    },
-    {
-      "titulo": "FAQ: principais perguntas sobre estudar na China",
-      "resumo": "<p>1- Dá para estudar na China em inglês? Sim. Muitas universidades chinesas oferecem cursos inteiramente em inglês, principalmente no mestrado e no doutorado, em áreas como negócios, engenharia, relações internacionais e medicina. Programas de bolsa muito procurados, como a Schwarzman Scholars, na ",
-      "link": "https://www.estudarfora.org.br/faq-principais-perguntas-sobre-estudar-na-china/",
-      "fonte": "Estudar Fora",
-      "publicado": "Fri, 11 Dec 2026 17:19:59 +0000"
     },
     {
       "titulo": "UFRJ abre 20 vagas para bolsistas que realizarão trabalho a distância",
