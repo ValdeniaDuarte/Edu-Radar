@@ -1,7 +1,28 @@
 {
-  "atualizado_em": "2026-12-20T16:37:08.680178+00:00",
+  "atualizado_em": "2026-12-20T20:58:22.948716+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFG encerra inscrições para especialização gratuita em Docência neste domingo",
+      "resumo": "<p>IFG abre inscrições para especialização gratuita em Docência com 30 vagas no Câmpus Senador Canedo e prazo até 20 de dezembro.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifg-encerra-inscricoes-para-especializacao-gratuita-em-docencia-neste-domingo/\">IFG encerra inscrições para especialização gr",
+      "link": "https://www.pebsp.com/ifg-encerra-inscricoes-para-especializacao-gratuita-em-docencia-neste-domingo/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 19:45:41 +0000"
+    },
+    {
+      "titulo": "UFVJM e UNIFAL-MG somam 4.762 vagas remanescentes de graduação",
+      "resumo": "<p>Duas universidades federais de Minas Gerais — a Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) e a Universidade Federal de Alfenas (UNIFAL-MG) — estão com processos seletivos abertos para o preenchimento de vagas remanescentes e ociosas em cursos de graduação com ingresso previs",
+      "link": "https://www.pebsp.com/ufvjm-e-unifal-mg-somam-4-762-vagas-remanescentes-de-graduacao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 19:15:59 +0000"
+    },
+    {
+      "titulo": "Universidades Federais somam 1.830 vagas gratuitas de graduação e pós-graduação",
+      "resumo": "<p>Duas portas de entrada na universidade pública estão abertas neste fim de ano: a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) oferece 1.330 vagas de graduação em 5 campi pelo Processo Seletivo Regular 2027, com inscrição gratuita até 11 de janeiro de 2027, e a Universidade Federal de",
+      "link": "https://www.pebsp.com/universidades-federais-somam-1-830-vagas-gratuitas-de-graduacao-e-pos-graduacao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 17:49:18 +0000"
+    },
     {
       "titulo": "Institutos Federais ofertam 207 vagas em especializações gratuitas em Turismo e Gestão Escolar",
       "resumo": "<p>Profissionais graduados em qualquer área do conhecimento têm à disposição 207 vagas gratuitas em cursos de pós-graduação lato sensu ofertados por dois Institutos Federais: o Instituto Federal de Roraima (IFRR), por meio do Campus Boa Vista, e o Instituto Federal do Rio Grande do Sul (IFRS), no Ca",
@@ -22,27 +43,6 @@
       "link": "https://www.pebsp.com/ifsuldeminas-abre-300-vagas-em-tecnico-em-geoprocessamento-ead/",
       "fonte": "PEBSP",
       "publicado": "Sun, 20 Dec 2026 06:03:01 +0000"
-    },
-    {
-      "titulo": "UTFPR oferece 258 vagas em 80 ofertas de curso em 3 formas de ingresso",
-      "resumo": "<p>A Universidade Tecnológica Federal do Paraná (UTFPR) abriu em 18 de dezembro de 2026 as inscrições do Concurso Seletivo MaisENEM UTFPR 2027/1, que oferece 258 vagas regulares em 80 ofertas de curso de graduação presencial, distribuídas em 11 campi. As regras estão no Edital nº 65/2026 – PROGRAD. ",
-      "link": "https://www.pebsp.com/utfpr-oferece-258-vagas-em-80-ofertas-de-curso-em-3-formas-de-ingresso-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 20 Dec 2026 01:08:07 +0000"
-    },
-    {
-      "titulo": "Pós-Graduação: UFGD tem 190 vagas gratuitas abertas para ingresso em 2027",
-      "resumo": "<p>Mestrado e doutorado na UFGD: 190 vagas gratuitas em 7 programas, com inscrições até 27 de novembro de 2026 e até 29 de janeiro de 2027</p>\n<p>O post <a href=\"https://www.pebsp.com/pos-graduacao-ufgd-tem-190-vagas-gratuitas-abertas-para-ingresso-em-2027/\">Pós-Graduação: UFGD tem 190 vagas gratuit",
-      "link": "https://www.pebsp.com/pos-graduacao-ufgd-tem-190-vagas-gratuitas-abertas-para-ingresso-em-2027/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 19 Dec 2026 22:19:18 +0000"
-    },
-    {
-      "titulo": "UFJF abre 500 vagas gratuitas em curso 100% EaD de Gestão Pública em Defesa Civil",
-      "resumo": "<p>Quem tem diploma de graduação em qualquer área pode se candidatar a uma das 500 vagas gratuitas do curso de pós-graduação lato sensu em Gestão Pública em Proteção e Defesa Civil, na categoria Aperfeiçoamento, oferecido pela Universidade Federal de Juiz de Fora (UFJF) na modalidade totalmente a di",
-      "link": "https://www.pebsp.com/ufjf-abre-500-vagas-gratuitas-em-curso-100-ead-de-gestao-publica-em-defesa-civil-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 19 Dec 2026 20:33:37 +0000"
     },
     {
       "titulo": "IF Goiano abre inscrições para 600 vagas em especialização gratuita online",
@@ -150,6 +150,34 @@
       "publicado": "Fri, 11 Dec 2026 17:19:59 +0000"
     },
     {
+      "titulo": "Ministério da Cultura abre vagas gratuitas no curso online sobre E-Cards e Minivideos e oferece certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ministério da cultura - minc\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"445\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/07/ministerio-da-cultura-minc.jpg\" width=\"800\" /></div>\n<p>O Ministério da Cultura est",
+      "link": "https://www.horabrasil.com.br/2026/12/20/ministerio-da-cultura-abre-vagas-gratuita-no-curso-online-sobre-e-cards-e-minivideos-e-oferece-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 20 Dec 2026 18:01:52 +0000"
+    },
+    {
+      "titulo": "Inscrições abertas para 6 cursos de especialização gratuitos 2027 da UNIFAP",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"comecam-amanha-as-inscricoes-para-a-especializacao-gratuita-a-distancia-da-unifap-if mec\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2025/06/pexels-cottonbro-508223",
+      "link": "https://www.horabrasil.com.br/2026/12/20/inscricoes-abertas-para-6-cursos-de-especializacao-gratuitos-2027-da-unifap/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 20 Dec 2026 17:46:07 +0000"
+    },
+    {
+      "titulo": "Terminam hoje as inscrições para a especialização gratuita a distância do IFRR 2027",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"CURSO-ifrr-abre-200-vagas-em-especializacao-gratuita-ead-\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1200\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/05/ifrr.jpeg\" width=\"1200\" /></div>\n<p>Hoje, dia 20 de d",
+      "link": "https://www.horabrasil.com.br/2026/12/20/terminam-hoje-as-inscricoes-para-a-especializacao-gratuita-a-distancia-do-ifrr-2027/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 20 Dec 2026 17:21:02 +0000"
+    },
+    {
+      "titulo": "Terminam em 13/01 as inscrições para a especialização gratuita da Escola Superior do Instituto Butantan 2027",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"e-books-gratuitos-Instituto-Butantan\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"480\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/01/640px-Instituto_Butantan_May_2018_04.jpg\" width=\"640\" /></div>\n<p>Serão enc",
+      "link": "https://www.horabrasil.com.br/2026/12/20/terminam-em-13-01-as-inscricoes-para-a-especializacao-gratuita-da-escola-superior-do-instituto-butantan-2027/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sun, 20 Dec 2026 16:59:37 +0000"
+    },
+    {
       "titulo": "ESALQ USP abre inscrições para curso gratuito e totalmente online sobre Python para Análise de Dados e oferece certificado",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"USP abre inscrições para mais de 20 cursos virtuais gratuitos\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"336\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2015/07/logo-usp-size-598.jpg\" width=\"597\" /></div>\n<p>A E",
       "link": "https://www.horabrasil.com.br/2026/12/20/esalq-usp-abre-inscricoes-para-curso-gratuito-e-totalmente-online-sobre-python-para-analise-de-dados-e-oferece-certificado/",
@@ -162,6 +190,27 @@
       "link": "https://www.horabrasil.com.br/2026/12/20/usp-abre-inscricoes-para-curso-online-gratuito-e-com-certificado-sobre-lideranca-situacional/",
       "fonte": "Hora Brasil",
       "publicado": "Sun, 20 Dec 2026 14:28:09 +0000"
+    },
+    {
+      "titulo": "UTFPR oferece 258 vagas em 80 ofertas de curso em 3 formas de ingresso",
+      "resumo": "<p>A Universidade Tecnológica Federal do Paraná (UTFPR) abriu em 18 de dezembro de 2026 as inscrições do Concurso Seletivo MaisENEM UTFPR 2027/1, que oferece 258 vagas regulares em 80 ofertas de curso de graduação presencial, distribuídas em 11 campi. As regras estão no Edital nº 65/2026 – PROGRAD. ",
+      "link": "https://www.pebsp.com/utfpr-oferece-258-vagas-em-80-ofertas-de-curso-em-3-formas-de-ingresso-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 01:08:07 +0000"
+    },
+    {
+      "titulo": "Pós-Graduação: UFGD tem 190 vagas gratuitas abertas para ingresso em 2027",
+      "resumo": "<p>Mestrado e doutorado na UFGD: 190 vagas gratuitas em 7 programas, com inscrições até 27 de novembro de 2026 e até 29 de janeiro de 2027</p>\n<p>O post <a href=\"https://www.pebsp.com/pos-graduacao-ufgd-tem-190-vagas-gratuitas-abertas-para-ingresso-em-2027/\">Pós-Graduação: UFGD tem 190 vagas gratuit",
+      "link": "https://www.pebsp.com/pos-graduacao-ufgd-tem-190-vagas-gratuitas-abertas-para-ingresso-em-2027/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 19 Dec 2026 22:19:18 +0000"
+    },
+    {
+      "titulo": "UFJF abre 500 vagas gratuitas em curso 100% EaD de Gestão Pública em Defesa Civil",
+      "resumo": "<p>Quem tem diploma de graduação em qualquer área pode se candidatar a uma das 500 vagas gratuitas do curso de pós-graduação lato sensu em Gestão Pública em Proteção e Defesa Civil, na categoria Aperfeiçoamento, oferecido pela Universidade Federal de Juiz de Fora (UFJF) na modalidade totalmente a di",
+      "link": "https://www.pebsp.com/ufjf-abre-500-vagas-gratuitas-em-curso-100-ead-de-gestao-publica-em-defesa-civil-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 19 Dec 2026 20:33:37 +0000"
     },
     {
       "titulo": "Curso gratuito sobre inclusão de pessoas com deficiência abre 3 mil vagas para servidores",
@@ -2052,55 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/12/03/inscricoes-abertas-para-a-especializacao-gratuita-em-divulgacao-e-popularizacao-da-ciencia/",
       "fonte": "Hora Brasil",
       "publicado": "Thu, 03 Dec 2026 13:35:25 +0000"
-    },
-    {
-      "titulo": "IFRR seleciona 325 alunos para cursos de especialização gratuitos a distância; inscrições abertas",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifrr-abre-150-vagas-em-especializacao-gratuita-e-aceita-inscricoes-de-pessoas-de-todo-o-brasil ssa\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/11/7052-1.jpg\" w",
-      "link": "https://www.horabrasil.com.br/2026/12/03/ifrr-seleciona-325-alunos-para-cursos-de-especializacao-gratuitos-a-distancia-inscricoes-abertas/",
-      "fonte": "Hora Brasil",
-      "publicado": "Thu, 03 Dec 2026 13:30:29 +0000"
-    },
-    {
-      "titulo": "Ifes abre inscrições para três especializações gratuitas EaD para 2027",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-gratuito-de-pos-graduacao-de-aperfeicoamento-do-ifes-abre-1350-vagas\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/12/pexels-gustavo-fring-3874618.jpg\" wid",
-      "link": "https://www.horabrasil.com.br/2026/12/03/ifes-abre-inscricoes-para-tres-especializacoes-gratuitas-ead-para-2027/",
-      "fonte": "Hora Brasil",
-      "publicado": "Thu, 03 Dec 2026 13:00:30 +0000"
-    },
-    {
-      "titulo": "Terminam em 07/12 as inscrições para a especialização gratuita do Instituto Butantan que paga bolsa de R$ 1.650",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"e-books-gratuitos-Instituto-Butantan\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"480\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/01/640px-Instituto_Butantan_May_2018_04.jpg\" width=\"640\" /></div>\n<p>Terminam ",
-      "link": "https://www.horabrasil.com.br/2026/12/03/terminam-em-07-12-as-inscricoes-para-a-especializacao-gratuita-do-instituto-butantan-que-paga-bolsa-de-r-1-650/",
-      "fonte": "Hora Brasil",
-      "publicado": "Thu, 03 Dec 2026 11:18:24 +0000"
-    },
-    {
-      "titulo": "Fuvest 2027: veja como será a segunda fase, os horários das provas e o que levar",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Fuvest\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"573\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2016/11/fuvest.jpg\" width=\"1140\" /></div>\n<p>A segunda fase da Fuvest 2027 será realizada nos dias 6 e 7 de dezem",
-      "link": "https://www.horabrasil.com.br/2026/12/03/fuvest-2027-veja-como-sera-a-segunda-fase-os-horarios-das-provas-e-o-que-levar/",
-      "fonte": "Hora Brasil",
-      "publicado": "Thu, 03 Dec 2026 11:00:47 +0000"
-    },
-    {
-      "titulo": "Cursos gratuitos do MEC no Avamec: 5 formações com certificado",
-      "resumo": "<p>Cursos gratuitos do MEC no Avamec: quatro formações de 180 horas e uma de 80 horas com 2.500 vagas, todas a distância e com certificado.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-gratuitos-do-mec-no-avamec-5-formacoes-com-certificado/\">Cursos gratuitos do MEC no Avamec: 5 formações com ",
-      "link": "https://www.pebsp.com/cursos-gratuitos-do-mec-no-avamec-5-formacoes-com-certificado/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 03 Dec 2026 13:29:11 +0000"
-    },
-    {
-      "titulo": "Universidade Federal tem vagas abertas para Mediador Pedagógico EAD",
-      "resumo": "<p>Mediador pedagógico UFSC: até 3 vagas com bolsa de R$ 1.100 por mês, 20 horas semanais, em Florianópolis. Inscrições até 9 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/universidade-federal-tem-vagas-abertas-para-mediador-pedagogico-ead/\">Universidade Federal tem vagas abertas",
-      "link": "https://www.pebsp.com/universidade-federal-tem-vagas-abertas-para-mediador-pedagogico-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 03 Dec 2026 11:29:59 +0000"
-    },
-    {
-      "titulo": "Professores poderão fazer cursos gratuitos na USP em janeiro de 2027: Inscrições encerram hoje",
-      "resumo": "<p>A Universidade de São Paulo (USP) realiza a 29ª edição do Encontro USP Escola, evento de formação continuada para docentes da Educação Básica. Esta parte apresenta os cursos 29 a 42 da lista oficial, que vão de &#8220;O Sofrimento Docente em Debates Performativos diante das Artes da Cena&#8221; a",
-      "link": "https://www.pebsp.com/professores-poderao-fazer-cursos-gratuitos-na-usp-em-janeiro-de-2027-inscricoes-encerram-hoje/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 03 Dec 2026 09:55:48 +0000"
     }
   ]
 }
