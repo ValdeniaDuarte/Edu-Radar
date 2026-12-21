@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-21T13:56:27.710921+00:00",
+  "atualizado_em": "2026-12-21T23:57:21.426943+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "Universidade encerra inscrições para 1625 vagas de graduação em 23/12",
+      "resumo": "<p>A Universidade Federal do Amapá (UNIFAP) encerra nesta quarta-feira, 23 de dezembro de 2026, as inscrições para 1.625 vagas em cursos de graduação presenciais. A participação é gratuita, não há prova própria e a classificação usa as notas do Enem 2025 ou 2026. Para os professores e futuros docent",
+      "link": "https://www.pebsp.com/universidade-encerra-inscricoes-para-1-625-vagas-gratuitas-de-graduacao-em-23-12-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 21 Dec 2026 22:12:10 +0000"
+    },
+    {
+      "titulo": "Cursos gratuitos IFSC Araranguá: 126 vagas em 5 qualificações",
+      "resumo": "<p>Cursos gratuitos IFSC Araranguá têm 126 vagas, com Educação Especial e Matemática Básica a distância. Inscrições até 4 de fevereiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-gratuitos-ifsc-ararangua-126-vagas-em-5-qualificacoes/\">Cursos gratuitos IFSC Araranguá: 126 vagas em 5 ",
+      "link": "https://www.pebsp.com/cursos-gratuitos-ifsc-ararangua-126-vagas-em-5-qualificacoes/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 21 Dec 2026 18:15:58 +0000"
+    },
     {
       "titulo": "MEC e UFPR oferecem 2,4 mil vagas em Curso de Especialização em Infância EAD",
       "resumo": "<p>Especialização em primeira infância da UFPR abre 2.400 vagas a distância; as inscrições vão até 7 de janeiro de 2027 pelo SIGA.</p>\n<p>O post <a href=\"https://www.pebsp.com/mec-e-ufpr-oferecem-24-mil-vagas-em-curso-de-especializacao-em-infancia-ead/\">MEC e UFPR oferecem 2,4 mil vagas em Curso de ",
@@ -10,8 +24,8 @@
       "publicado": "Mon, 21 Dec 2026 13:29:19 +0000"
     },
     {
-      "titulo": "UFMG aabre mais de 2 mil vagas em cursos de graduação por transferência e portador de diploma",
-      "resumo": "<p>UFMG abre 2.048 vagas remanescentes por transferência e novo título para 2027. Veja as vagas de cada curso. Inscrições até 29 de dezembro, taxa de R$ 215.</p>\n<p>O post <a href=\"https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/\">UFMG aabre mais de",
+      "titulo": "UFMG abre mais de 2 mil vagas em cursos de graduação por transferência e portador de diploma",
+      "resumo": "<p>UFMG abre 2.048 vagas remanescentes por transferência e novo título para 2027. Veja as vagas de cada curso. Inscrições até 29 de dezembro, taxa de R$ 215.</p>\n<p>O post <a href=\"https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/\">UFMG abre mais de ",
       "link": "https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/",
       "fonte": "PEBSP",
       "publicado": "Mon, 21 Dec 2026 11:08:06 +0000"
@@ -31,28 +45,14 @@
       "publicado": "Sun, 20 Dec 2026 22:09:37 +0000"
     },
     {
-      "titulo": "IFG encerra inscrições para especialização gratuita em Docência neste domingo",
-      "resumo": "<p>IFG abre inscrições para especialização gratuita em Docência com 30 vagas no Câmpus Senador Canedo e prazo até 20 de dezembro.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifg-encerra-inscricoes-para-especializacao-gratuita-em-docencia-neste-domingo/\">IFG encerra inscrições para especialização gr",
-      "link": "https://www.pebsp.com/ifg-encerra-inscricoes-para-especializacao-gratuita-em-docencia-neste-domingo/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 20 Dec 2026 19:45:41 +0000"
+      "titulo": "MEC abre 5 mil vagas em curso gratuito sobre Fundamentos da Educação Digital no Brasil",
+      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que é ofertado pelo Ministério da Educação</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ec-abre-5-mil-vagas-em-curso-gratuito-sobre-fundamentos-da-educacao-digital-no-brasil/\">MEC abre 5 mil vagas em c",
+      "link": "https://infoeducacao.com.br/ec-abre-5-mil-vagas-em-curso-gratuito-sobre-fundamentos-da-educacao-digital-no-brasil/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 21 Dec 2026 18:23:02 +0000"
     },
     {
-      "titulo": "UFVJM e UNIFAL-MG somam 4.762 vagas remanescentes de graduação",
-      "resumo": "<p>Duas universidades federais de Minas Gerais — a Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) e a Universidade Federal de Alfenas (UNIFAL-MG) — estão com processos seletivos abertos para o preenchimento de vagas remanescentes e ociosas em cursos de graduação com ingresso previs",
-      "link": "https://www.pebsp.com/ufvjm-e-unifal-mg-somam-4-762-vagas-remanescentes-de-graduacao-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 20 Dec 2026 19:15:59 +0000"
-    },
-    {
-      "titulo": "Universidades Federais somam 1.830 vagas gratuitas de graduação e pós-graduação",
-      "resumo": "<p>Duas portas de entrada na universidade pública estão abertas neste fim de ano: a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) oferece 1.330 vagas de graduação em 5 campi pelo Processo Seletivo Regular 2027, com inscrição gratuita até 11 de janeiro de 2027, e a Universidade Federal de",
-      "link": "https://www.pebsp.com/universidades-federais-somam-1-830-vagas-gratuitas-de-graduacao-e-pos-graduacao-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 20 Dec 2026 17:49:18 +0000"
-    },
-    {
-      "titulo": "IFPR seleciona alunos para vagas remanescetnes em especialização gratuita 2027",
+      "titulo": "IFPR seleciona alunos para vagas remanescentes em especialização gratuita 2027",
       "resumo": "<p>O Campus Foz do Iguaçu do Instituto Federal de Educação, Ciência e Tecnologia do Paraná (IFPR) está selecionando alunos para</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifpr-seleciona-alunos-para-vagas-remanescetnes-em-especializacao-gratuita-2027/\">IFPR seleciona alunos para vagas reman",
       "link": "https://infoeducacao.com.br/ifpr-seleciona-alunos-para-vagas-remanescetnes-em-especializacao-gratuita-2027/",
       "fonte": "InfoEducação",
@@ -122,6 +122,13 @@
       "publicado": "Mon, 14 Dec 2026 16:45:37 +0000"
     },
     {
+      "titulo": "PRIO procura analista de comunicação com imprensa sênior no Rio, pede inglês avançado e recebe inscrições até 31 de dezembro",
+      "resumo": "<p>A PRIO publicou em 13 de outubro a vaga de Analista de Comunicação com Imprensa Sênior, presencial, no Rio de Janeiro. O anúncio pede graduação em Comunicação, Jornalismo ou Relações Públicas, experiência sólida em PR e inglês avançado. Inscrições até 31 de dezembro. A PRIO, que se apresenta no a",
+      "link": "https://clickpetroleoegas.com.br/prio-procura-analista-de-comunicacao-com-imprensa-senior-no-rio-pede-ingles-avancado-e-recebe-inscricoes-ate-31-de-dezembro-btl96/",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado": "Mon, 21 Dec 2026 18:59:07 +0000"
+    },
+    {
       "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
       "resumo": "<p>Para quem procura bolsas com inscrições abertas, não faltam oportunidades entre março e abril. Confira!</p>\n<p>The post <a href=\"https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/\">As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro</a> appeared first on <a href=\"h",
       "link": "https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/",
@@ -169,6 +176,55 @@
       "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
       "fonte": "Estudar Fora",
       "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
+    },
+    {
+      "titulo": "USP oferece 10 mil vagas em cursos gratuitos online de inteligência artificial com certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"usp mestrado doutorado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"525\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/01/usp-cursos-gratuitos.jpg\" width=\"700\" /></div>\n<p>A Universidade de São Paulo (USP) está ",
+      "link": "https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 21 Dec 2026 23:13:01 +0000"
+    },
+    {
+      "titulo": "Sem prova própria e sem taxa: Unifap oferece 1.625 vagas em cursos gratuitos de graduação",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"unifap-abre-162-vagas-em-especializacao-gratuita-para-professores-IFAP\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/12/pexels-keira-burton-6147053.jpg\" width=\"6",
+      "link": "https://www.horabrasil.com.br/2026/12/21/sem-prova-propria-e-sem-taxa-unifap-oferece-1-625-vagas-em-cursos-gratuitos-de-graduacao/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 21 Dec 2026 22:24:31 +0000"
+    },
+    {
+      "titulo": "Já tem diploma? UFSCar oferece 293 vagas para segunda graduação gratuita",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"pós-graduação-UFSCAR\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"467\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2020/08/640px-Logomarca_UFSCAR.png\" width=\"640\" /></div>\n<p>Profissionais que já concluíram o ensin",
+      "link": "https://www.horabrasil.com.br/2026/12/21/ja-tem-diploma-ufscar-oferece-293-vagas-para-segunda-graduacao-gratuita/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 21 Dec 2026 22:21:31 +0000"
+    },
+    {
+      "titulo": "Instituto Federal oferece mais de 500 vagas em cursos gratuitos EaD, incluindo Libras",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"instituto-federal-seleciona-160-alunos-para-especializacao-gratuita-com-aulas-online\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/10/2149476737-1.jpg\" width=\"10",
+      "link": "https://www.horabrasil.com.br/2026/12/21/instituto-federal-oferece-mais-de-500-vagas-em-cursos-gratuitos-ead-incluindo-libras/",
+      "fonte": "Hora Brasil",
+      "publicado": "Mon, 21 Dec 2026 17:00:15 +0000"
+    },
+    {
+      "titulo": "IFG encerra inscrições para especialização gratuita em Docência neste domingo",
+      "resumo": "<p>IFG abre inscrições para especialização gratuita em Docência com 30 vagas no Câmpus Senador Canedo e prazo até 20 de dezembro.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifg-encerra-inscricoes-para-especializacao-gratuita-em-docencia-neste-domingo/\">IFG encerra inscrições para especialização gr",
+      "link": "https://www.pebsp.com/ifg-encerra-inscricoes-para-especializacao-gratuita-em-docencia-neste-domingo/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 19:45:41 +0000"
+    },
+    {
+      "titulo": "UFVJM e UNIFAL-MG somam 4.762 vagas remanescentes de graduação",
+      "resumo": "<p>Duas universidades federais de Minas Gerais — a Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) e a Universidade Federal de Alfenas (UNIFAL-MG) — estão com processos seletivos abertos para o preenchimento de vagas remanescentes e ociosas em cursos de graduação com ingresso previs",
+      "link": "https://www.pebsp.com/ufvjm-e-unifal-mg-somam-4-762-vagas-remanescentes-de-graduacao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 19:15:59 +0000"
+    },
+    {
+      "titulo": "Universidades Federais somam 1.830 vagas gratuitas de graduação e pós-graduação",
+      "resumo": "<p>Duas portas de entrada na universidade pública estão abertas neste fim de ano: a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) oferece 1.330 vagas de graduação em 5 campi pelo Processo Seletivo Regular 2027, com inscrição gratuita até 11 de janeiro de 2027, e a Universidade Federal de",
+      "link": "https://www.pebsp.com/universidades-federais-somam-1-830-vagas-gratuitas-de-graduacao-e-pos-graduacao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 17:49:18 +0000"
     },
     {
       "titulo": "UFGD tem 123 vagas para cursos de pós-graduação 2027",
@@ -2045,62 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/12/04/terminam-em-09-12-as-inscricoes-para-o-bacharelado-gratuito-ead-em-administracao-publica-2027/",
       "fonte": "Hora Brasil",
       "publicado": "Fri, 04 Dec 2026 11:28:54 +0000"
-    },
-    {
-      "titulo": "Terminam nesta sexta-feira as inscrições para 800 vagas em especializações gratuitas EaD do IFSULDEMINAS",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifsuldeminas-seleciona-tutores-a-distancia-para-cursos-uab- curso\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2025/07/pexels-karolina-grabowska-4467737.jpg\" width=\"",
-      "link": "https://www.horabrasil.com.br/2026/12/04/terminam-nesta-sexta-feira-as-inscricoes-para-800-vagas-em-especializacoes-gratuitas-ead-do-ifsuldeminas/",
-      "fonte": "Hora Brasil",
-      "publicado": "Fri, 04 Dec 2026 10:00:30 +0000"
-    },
-    {
-      "titulo": "IFMG abre 107 vagas para Engenharia e Gestão Ambiental para quem já tem graduação",
-      "resumo": "<p>Vagas remanescentes no IFMG Governador Valadares: 107 vagas gratuitas em quatro cursos superiores, inscrição até 7 de dezembro e sorteio público se houver excesso.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifmg-abre-107-vagas-para-engenharia-e-gestao-ambiental-para-quem-ja-tem-graduacao/\">IFMG",
-      "link": "https://www.pebsp.com/ifmg-abre-107-vagas-para-engenharia-e-gestao-ambiental-para-quem-ja-tem-graduacao/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 17:59:51 +0000"
-    },
-    {
-      "titulo": "UFCG abre 287 vagas para graduados em 56 ofertas de cursos gratuitos",
-      "resumo": "<p>A Universidade Federal de Campina Grande (UFCG) abre em 7 de dezembro de 2026 as inscrições do Processo Seletivo para Ingresso de Graduado (PSIG) 2027.1, com 287 vagas distribuídas em 56 ofertas de curso e turno para quem já concluiu uma graduação. Não há prova: a classificação sai do histórico a",
-      "link": "https://www.pebsp.com/ufcg-abre-287-vagas-para-graduados-em-56-ofertas-de-cursos-gratuitos-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 15:27:00 +0000"
-    },
-    {
-      "titulo": "MEC, IFRN e IFS abrem inscrições para Cursos Gratuitos para Professores",
-      "resumo": "<p>Cursos online gratuitos para professores: MEC com 4 formações de 180h, EJA com 2.500 vagas, francês no IFRN e games com bolsa de até R$ 2 mil.</p>\n<p>O post <a href=\"https://www.pebsp.com/mec-ifrn-e-ifs-abrem-inscricoes-para-cursos-gratuitos-para-professores/\">MEC, IFRN e IFS abrem inscrições par",
-      "link": "https://www.pebsp.com/mec-ifrn-e-ifs-abrem-inscricoes-para-cursos-gratuitos-para-professores/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 11:40:06 +0000"
-    },
-    {
-      "titulo": "Escola Politécnica da USP anuncia 5 mil vagas em curso gratuito e 100% online",
-      "resumo": "<p>A Escola Politécnica da Universidade de São Paulo (USP) anunciou a abertura de 5 mil vagas no curso gratuito e</p>\n<p>The post <a href=\"https://infoeducacao.com.br/escola-politecnica-da-usp-anuncia-5-mil-vagas-em-curso-gratuito-e-100-online/\">Escola Politécnica da USP anuncia 5 mil vagas em curso",
-      "link": "https://infoeducacao.com.br/escola-politecnica-da-usp-anuncia-5-mil-vagas-em-curso-gratuito-e-100-online/",
-      "fonte": "InfoEducação",
-      "publicado": "Thu, 03 Dec 2026 11:20:25 +0000"
-    },
-    {
-      "titulo": "USP recebe inscrições para curso 100% online e gratuito da sobre Inteligência Artificial na Gestão de Projetos abre inscrições para 2027",
-      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, online e ao vivo denominado &#8220;Aplicando Inteligência Artificial na Gestão de Projetos&#8221;,</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-100-online-da-usp-sobre-inteligencia-artificial-na-gestao-de-projetos-abre-inscricoes-pa",
-      "link": "https://infoeducacao.com.br/curso-100-online-da-usp-sobre-inteligencia-artificial-na-gestao-de-projetos-abre-inscricoes-para-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Wed, 02 Dec 2026 14:35:37 +0000"
-    },
-    {
-      "titulo": "Terminam em 14/12 as inscrições para a especialização gratuita em Educação de Surdos",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-03-07-as-inscricoes-para-a-especializacao-gratuita-a-distancia-em-atendimento-educacional-especializado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"736\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026",
-      "link": "https://www.horabrasil.com.br/2026/12/04/terminam-em-14-12-as-inscricoes-para-a-especializacao-gratuita-em-educacao-de-surdos/",
-      "fonte": "Hora Brasil",
-      "publicado": "Fri, 04 Dec 2026 08:14:25 +0000"
-    },
-    {
-      "titulo": "Cursos gratuitos online de inteligência artificial com certificado para começar 2027",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"inscricoes-abertas-para-os-cursos-gratuitos-100-online-e-com-certificado-do-ifba curso ifb\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/08/pexels-gustavo-fring-",
-      "link": "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027/",
-      "fonte": "Hora Brasil",
-      "publicado": "Fri, 04 Dec 2026 08:00:17 +0000"
     }
   ]
 }
