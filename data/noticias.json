@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-21T23:57:21.426943+00:00",
+  "atualizado_em": "2026-12-22T05:30:35.255496+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "UFABC abre inscrições para Pós-Graduação em Engenharia de Produção",
+      "resumo": "<p>A Universidade Federal do ABC (UFABC) abriu inscrições para o processo seletivo do Mestrado Acadêmico em Engenharia de Produção, com ingresso previsto para o segundo quadrimestre de 2027. O Edital de Seleção, oferta até 46 vagas distribuídas entre ampla concorrência e cotas, além de 5 sobrevagas ",
+      "link": "https://www.pebsp.com/ufabc-abre-inscricoes-para-pos-graduacao-em-engenharia-de-producao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 01:53:24 +0000"
+    },
+    {
+      "titulo": "UNIFAP abre 336 vagas em seis especializações híbridas em 2027",
+      "resumo": "<p>A Universidade Federal do Amapá (UNIFAP) está com inscrições abertas para 336 vagas em seis especializações do Projeto UNIFAP Digital. A inscrição é gratuita e vai até 16 de janeiro de 2027, com opções em Educação Especial Inclusiva, Inteligência Artificial Aplicada e outras quatro áreas. Univers",
+      "link": "https://www.pebsp.com/unifap-abre-336-vagas-em-seis-especializacoes-hibridas-em-2027-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 00:05:00 +0000"
+    },
     {
       "titulo": "Universidade encerra inscrições para 1625 vagas de graduação em 23/12",
       "resumo": "<p>A Universidade Federal do Amapá (UNIFAP) encerra nesta quarta-feira, 23 de dezembro de 2026, as inscrições para 1.625 vagas em cursos de graduação presenciais. A participação é gratuita, não há prova própria e a classificação usa as notas do Enem 2025 ou 2026. Para os professores e futuros docent",
@@ -29,20 +43,6 @@
       "link": "https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/",
       "fonte": "PEBSP",
       "publicado": "Mon, 21 Dec 2026 11:08:06 +0000"
-    },
-    {
-      "titulo": "Fiocruz abre inscrições para Curso de Saúde Mental com 120 horas",
-      "resumo": "<p>Curso Fiocruz saúde mental em crise: 120 horas a distância para trabalhadores da RAPS, com inscrições até 27 de abril de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/fiocruz-abre-inscricoes-para-curso-de-saude-mental-com-120-horas/\">Fiocruz abre inscrições para Curso de Saúde Mental com 120",
-      "link": "https://www.pebsp.com/fiocruz-abre-inscricoes-para-curso-de-saude-mental-com-120-horas/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 21 Dec 2026 09:06:36 +0000"
-    },
-    {
-      "titulo": "IFSC abre quase 300 vagas para Cursos de Qualificação por Sorteio",
-      "resumo": "<p>Qualificação profissional gratuita no IFSC: 291 vagas em 4 câmpus, seleção por ordem de inscrição até 4 de fevereiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsc-abre-quase-300-vagas-para-cursos-de-qualificacao-por-sorteio/\">IFSC abre quase 300 vagas para Cursos de Qualificação por ",
-      "link": "https://www.pebsp.com/ifsc-abre-quase-300-vagas-para-cursos-de-qualificacao-por-sorteio/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 20 Dec 2026 22:09:37 +0000"
     },
     {
       "titulo": "MEC abre 5 mil vagas em curso gratuito sobre Fundamentos da Educação Digital no Brasil",
@@ -197,6 +197,20 @@
       "link": "https://www.horabrasil.com.br/2026/12/21/ja-tem-diploma-ufscar-oferece-293-vagas-para-segunda-graduacao-gratuita/",
       "fonte": "Hora Brasil",
       "publicado": "Mon, 21 Dec 2026 22:21:31 +0000"
+    },
+    {
+      "titulo": "Fiocruz abre inscrições para Curso de Saúde Mental com 120 horas",
+      "resumo": "<p>Curso Fiocruz saúde mental em crise: 120 horas a distância para trabalhadores da RAPS, com inscrições até 27 de abril de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/fiocruz-abre-inscricoes-para-curso-de-saude-mental-com-120-horas/\">Fiocruz abre inscrições para Curso de Saúde Mental com 120",
+      "link": "https://www.pebsp.com/fiocruz-abre-inscricoes-para-curso-de-saude-mental-com-120-horas/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 21 Dec 2026 09:06:36 +0000"
+    },
+    {
+      "titulo": "IFSC abre quase 300 vagas para Cursos de Qualificação por Sorteio",
+      "resumo": "<p>Qualificação profissional gratuita no IFSC: 291 vagas em 4 câmpus, seleção por ordem de inscrição até 4 de fevereiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsc-abre-quase-300-vagas-para-cursos-de-qualificacao-por-sorteio/\">IFSC abre quase 300 vagas para Cursos de Qualificação por ",
+      "link": "https://www.pebsp.com/ifsc-abre-quase-300-vagas-para-cursos-de-qualificacao-por-sorteio/",
+      "fonte": "PEBSP",
+      "publicado": "Sun, 20 Dec 2026 22:09:37 +0000"
     },
     {
       "titulo": "Instituto Federal oferece mais de 500 vagas em cursos gratuitos EaD, incluindo Libras",
@@ -2087,20 +2101,6 @@
       "link": "https://www.pebsp.com/ifba-abre-vagas-gratuitas-para-especializacao-em-praticas-educacionais-e-juventudes-dcs/",
       "fonte": "PEBSP",
       "publicado": "Fri, 04 Dec 2026 20:05:00 +0000"
-    },
-    {
-      "titulo": "SUS e Fiocruz abrem inscrições para a nova turma do curso gratuito online, de 180 horas, com certificado",
-      "resumo": "<p>Estão abertas as inscrições para a nova turma do curso gratuito e 100% online, que tem carga horária de 180</p>\n<p>The post <a href=\"https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado/\">SUS e Fiocruz abrem inscrições",
-      "link": "https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Thu, 03 Dec 2026 11:32:38 +0000"
-    },
-    {
-      "titulo": "Terminam em 09/12 as inscrições para o Bacharelado gratuito EAD em Administração Pública 2027",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-tecnico-gratuito-ead-em-administracao-abre-inscricoes-para-2027\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"425\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/09/pexels-rcfoto-14139166-4.jpg\" width=\"640\" ",
-      "link": "https://www.horabrasil.com.br/2026/12/04/terminam-em-09-12-as-inscricoes-para-o-bacharelado-gratuito-ead-em-administracao-publica-2027/",
-      "fonte": "Hora Brasil",
-      "publicado": "Fri, 04 Dec 2026 11:28:54 +0000"
     }
   ]
 }
