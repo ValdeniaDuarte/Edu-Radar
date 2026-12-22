@@ -1,7 +1,28 @@
 {
-  "atualizado_em": "2026-12-22T05:30:35.255496+00:00",
+  "atualizado_em": "2026-12-22T13:16:54.527854+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFBAIANO tem vagas abertas para Engenharia Agronômica e TI com seleção sem provas",
+      "resumo": "<p>Graduação no IF Baiano: 72 vagas em Engenharia Agronômica e Gestão da TI em Bom Jesus da Lapa, com notas do Enem. Inscrição até 24/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifbaiano-tem-vagas-abertas-para-engenharia-agronomica-e-ti-com-selecao-sem-provas/\">IFBAIANO tem vagas abertas p",
+      "link": "https://www.pebsp.com/ifbaiano-tem-vagas-abertas-para-engenharia-agronomica-e-ti-com-selecao-sem-provas/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 10:01:12 +0000"
+    },
+    {
+      "titulo": "IFSC abre 381 vagas gratuitas em cursos de qualificação e Inglês",
+      "resumo": "<p>O Instituto Federal de Santa Catarina (IFSC) está com 381 vagas gratuitas abertas em cursos de Qualificação Profissional e de Inglês com ingresso no primeiro semestre de 2027. Não há prova de seleção: a classificação é por ordem de inscrição, e o prazo vai até 4 de fevereiro de 2027. Editais do I",
+      "link": "https://www.pebsp.com/ifsc-abre-381-vagas-gratuitas-em-cursos-de-qualificacao-e-ingles-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 08:26:19 +0000"
+    },
+    {
+      "titulo": "Encerra amanhã o prazo de inscrição para 720 vagas em licenciaturas da UNIFAP",
+      "resumo": "<p>A Universidade Federal do Amapá (UNIFAP) tem 720 vagas em licenciaturas no Processo Seletivo 2027, e as inscrições terminam nesta quarta-feira, 23 de dezembro de 2026. São 17 ofertas de curso presenciais em Macapá e Santana, com inscrição gratuita e seleção pelas notas do Enem 2025 ou 2026. UNIFA",
+      "link": "https://www.pebsp.com/encerra-amanha-o-prazo-de-inscricao-para-720-vagas-em-licenciaturas-da-unifap-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 06:15:05 +0000"
+    },
     {
       "titulo": "UFABC abre inscrições para Pós-Graduação em Engenharia de Produção",
       "resumo": "<p>A Universidade Federal do ABC (UFABC) abriu inscrições para o processo seletivo do Mestrado Acadêmico em Engenharia de Produção, com ingresso previsto para o segundo quadrimestre de 2027. O Edital de Seleção, oferta até 46 vagas distribuídas entre ampla concorrência e cotas, além de 5 sobrevagas ",
@@ -22,27 +43,6 @@
       "link": "https://www.pebsp.com/universidade-encerra-inscricoes-para-1-625-vagas-gratuitas-de-graduacao-em-23-12-dcs/",
       "fonte": "PEBSP",
       "publicado": "Mon, 21 Dec 2026 22:12:10 +0000"
-    },
-    {
-      "titulo": "Cursos gratuitos IFSC Araranguá: 126 vagas em 5 qualificações",
-      "resumo": "<p>Cursos gratuitos IFSC Araranguá têm 126 vagas, com Educação Especial e Matemática Básica a distância. Inscrições até 4 de fevereiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-gratuitos-ifsc-ararangua-126-vagas-em-5-qualificacoes/\">Cursos gratuitos IFSC Araranguá: 126 vagas em 5 ",
-      "link": "https://www.pebsp.com/cursos-gratuitos-ifsc-ararangua-126-vagas-em-5-qualificacoes/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 21 Dec 2026 18:15:58 +0000"
-    },
-    {
-      "titulo": "MEC e UFPR oferecem 2,4 mil vagas em Curso de Especialização em Infância EAD",
-      "resumo": "<p>Especialização em primeira infância da UFPR abre 2.400 vagas a distância; as inscrições vão até 7 de janeiro de 2027 pelo SIGA.</p>\n<p>O post <a href=\"https://www.pebsp.com/mec-e-ufpr-oferecem-24-mil-vagas-em-curso-de-especializacao-em-infancia-ead/\">MEC e UFPR oferecem 2,4 mil vagas em Curso de ",
-      "link": "https://www.pebsp.com/mec-e-ufpr-oferecem-24-mil-vagas-em-curso-de-especializacao-em-infancia-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 21 Dec 2026 13:29:19 +0000"
-    },
-    {
-      "titulo": "UFMG abre mais de 2 mil vagas em cursos de graduação por transferência e portador de diploma",
-      "resumo": "<p>UFMG abre 2.048 vagas remanescentes por transferência e novo título para 2027. Veja as vagas de cada curso. Inscrições até 29 de dezembro, taxa de R$ 215.</p>\n<p>O post <a href=\"https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/\">UFMG abre mais de ",
-      "link": "https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 21 Dec 2026 11:08:06 +0000"
     },
     {
       "titulo": "MEC abre 5 mil vagas em curso gratuito sobre Fundamentos da Educação Digital no Brasil",
@@ -108,25 +108,11 @@
       "publicado": "Sat, 19 Dec 2026 20:11:10 +0000"
     },
     {
-      "titulo": "Escola Superior do Instituto Butantan abre 40 vagas para especialização gratuita 2027",
-      "resumo": "<p>A Escola Superior do Instituto Butantan – ESIB está recebendo inscrições para o processo seletivo da especialização gratuita em Divulgação</p>\n<p>The post <a href=\"https://infoeducacao.com.br/escola-superior-do-instituto-butantan-abre-40-vagas-para-especializacao-gratuita-2027/\">Escola Superior d",
-      "link": "https://infoeducacao.com.br/escola-superior-do-instituto-butantan-abre-40-vagas-para-especializacao-gratuita-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Sat, 19 Dec 2026 11:53:22 +0000"
-    },
-    {
       "titulo": "IFRS é destaque no Conceito Enade 2025",
       "resumo": "Sete dos 14 cursos de graduação avaliados alcançaram conceitos considerados de excelência; graduações dos campi Bento Gonçalves e Osório obtiveram a nota máxima",
       "link": "https://ifrs.edu.br/ifrs-e-destaque-no-conceito-enade-2025/",
       "fonte": "IFRS",
       "publicado": "Mon, 14 Dec 2026 16:45:37 +0000"
-    },
-    {
-      "titulo": "PRIO procura analista de comunicação com imprensa sênior no Rio, pede inglês avançado e recebe inscrições até 31 de dezembro",
-      "resumo": "<p>A PRIO publicou em 13 de outubro a vaga de Analista de Comunicação com Imprensa Sênior, presencial, no Rio de Janeiro. O anúncio pede graduação em Comunicação, Jornalismo ou Relações Públicas, experiência sólida em PR e inglês avançado. Inscrições até 31 de dezembro. A PRIO, que se apresenta no a",
-      "link": "https://clickpetroleoegas.com.br/prio-procura-analista-de-comunicacao-com-imprensa-senior-no-rio-pede-ingles-avancado-e-recebe-inscricoes-ate-31-de-dezembro-btl96/",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Mon, 21 Dec 2026 18:59:07 +0000"
     },
     {
       "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
@@ -176,6 +162,69 @@
       "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
       "fonte": "Estudar Fora",
       "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
+    },
+    {
+      "titulo": "Universidade Federal oferece 508 vagas em cursos gratuitos de graduação",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Inscrições abertas para curso técnico EAD\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/10/cursos-tecnicos-.jpg\" width=\"640\" /></div>\n<p>A Universidade Federal d",
+      "link": "https://www.horabrasil.com.br/2026/12/22/universidade-federal-oferece-508-vagas-em-cursos-gratuitos-de-graduacao/",
+      "fonte": "Hora Brasil",
+      "publicado": "Tue, 22 Dec 2026 10:00:26 +0000"
+    },
+    {
+      "titulo": "Terminam em 15/01 as inscrições para a especialização gratuita da Fiocruz",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"carlos-chagas\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"469\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2020/12/fiocruz_20181113_rodrigo_mexas_00421-1.jpg\" width=\"640\" /></div>\n<p>Terminam no dia 15/01/2027 as ",
+      "link": "https://www.horabrasil.com.br/2026/12/22/terminam-em-15-01-as-inscricoes-para-a-especializacao-gratuita-da-fiocruz/",
+      "fonte": "Hora Brasil",
+      "publicado": "Tue, 22 Dec 2026 09:24:23 +0000"
+    },
+    {
+      "titulo": "Terminam em 27/12 as inscrições para a seleção de tutores a distância da UNIRIO e do CPII",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-27-12-as-inscricoes-para-a-selecao-de-tutores-a-distancia-da-unirio-e-do-cpii\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"512\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/pexels-arpit-brandings",
+      "link": "https://www.horabrasil.com.br/2026/12/22/terminam-em-27-12-as-inscricoes-para-a-selecao-de-tutores-a-distancia-da-unirio-e-do-cpii/",
+      "fonte": "Hora Brasil",
+      "publicado": "Tue, 22 Dec 2026 08:28:17 +0000"
+    },
+    {
+      "titulo": "Instituto Federal oferece 963 vagas em cursos gratuitos de inglês, francês e espanhol com certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Instituto\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/09/pexels-shvetsa-3986999.jpg\" width=\"640\" /></div>\n<p>O Instituto Federal do Triângulo Mineiro (IFTM) es",
+      "link": "https://www.horabrasil.com.br/2026/12/22/instituto-federal-oferece-963-vagas-em-cursos-gratuitos-de-ingles-frances-e-espanhol-com-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Tue, 22 Dec 2026 08:00:29 +0000"
+    },
+    {
+      "titulo": "Cursos gratuitos IFSC Araranguá: 126 vagas em 5 qualificações",
+      "resumo": "<p>Cursos gratuitos IFSC Araranguá têm 126 vagas, com Educação Especial e Matemática Básica a distância. Inscrições até 4 de fevereiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-gratuitos-ifsc-ararangua-126-vagas-em-5-qualificacoes/\">Cursos gratuitos IFSC Araranguá: 126 vagas em 5 ",
+      "link": "https://www.pebsp.com/cursos-gratuitos-ifsc-ararangua-126-vagas-em-5-qualificacoes/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 21 Dec 2026 18:15:58 +0000"
+    },
+    {
+      "titulo": "MEC e UFPR oferecem 2,4 mil vagas em Curso de Especialização em Infância EAD",
+      "resumo": "<p>Especialização em primeira infância da UFPR abre 2.400 vagas a distância; as inscrições vão até 7 de janeiro de 2027 pelo SIGA.</p>\n<p>O post <a href=\"https://www.pebsp.com/mec-e-ufpr-oferecem-24-mil-vagas-em-curso-de-especializacao-em-infancia-ead/\">MEC e UFPR oferecem 2,4 mil vagas em Curso de ",
+      "link": "https://www.pebsp.com/mec-e-ufpr-oferecem-24-mil-vagas-em-curso-de-especializacao-em-infancia-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 21 Dec 2026 13:29:19 +0000"
+    },
+    {
+      "titulo": "UFMG abre mais de 2 mil vagas em cursos de graduação por transferência e portador de diploma",
+      "resumo": "<p>UFMG abre 2.048 vagas remanescentes por transferência e novo título para 2027. Veja as vagas de cada curso. Inscrições até 29 de dezembro, taxa de R$ 215.</p>\n<p>O post <a href=\"https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/\">UFMG abre mais de ",
+      "link": "https://www.pebsp.com/vagas-remanescentes-ufmg-2-048-vagas-por-curso-para-2027-inscricao-ate-29-12/",
+      "fonte": "PEBSP",
+      "publicado": "Mon, 21 Dec 2026 11:08:06 +0000"
+    },
+    {
+      "titulo": "Escola Superior do Instituto Butantan abre 40 vagas para especialização gratuita 2027",
+      "resumo": "<p>A Escola Superior do Instituto Butantan – ESIB está recebendo inscrições para o processo seletivo da especialização gratuita em Divulgação</p>\n<p>The post <a href=\"https://infoeducacao.com.br/escola-superior-do-instituto-butantan-abre-40-vagas-para-especializacao-gratuita-2027/\">Escola Superior d",
+      "link": "https://infoeducacao.com.br/escola-superior-do-instituto-butantan-abre-40-vagas-para-especializacao-gratuita-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Sat, 19 Dec 2026 11:53:22 +0000"
+    },
+    {
+      "titulo": "PRIO procura analista de comunicação com imprensa sênior no Rio, pede inglês avançado e recebe inscrições até 31 de dezembro",
+      "resumo": "<p>A PRIO publicou em 13 de outubro a vaga de Analista de Comunicação com Imprensa Sênior, presencial, no Rio de Janeiro. O anúncio pede graduação em Comunicação, Jornalismo ou Relações Públicas, experiência sólida em PR e inglês avançado. Inscrições até 31 de dezembro. A PRIO, que se apresenta no a",
+      "link": "https://clickpetroleoegas.com.br/prio-procura-analista-de-comunicacao-com-imprensa-senior-no-rio-pede-ingles-avancado-e-recebe-inscricoes-ate-31-de-dezembro-btl96/",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado": "Mon, 21 Dec 2026 18:59:07 +0000"
     },
     {
       "titulo": "USP oferece 10 mil vagas em cursos gratuitos online de inteligência artificial com certificado",
@@ -2052,55 +2101,6 @@
       "link": "https://infoeducacao.com.br/fiocruz-e-sus-abrem-50-mil-vagas-em-curso-online-gratuito-de-85-horas-oferecem-certificado-e-recebem-inscricoes-ate-10-12/",
       "fonte": "InfoEducação",
       "publicado": "Fri, 04 Dec 2026 12:16:33 +0000"
-    },
-    {
-      "titulo": "Especialização gratuita a distância em Gestão Pública da UFRA recebe inscrições até 04/12",
-      "resumo": "<p>A Universidade Federal Rural da Amazônia &#8211; UFRA está selecionando 150 alunos para a especialização gratuita a distância em Gestão</p>\n<p>The post <a href=\"https://infoeducacao.com.br/especializacao-gratuita-a-distancia-em-gestao-publica-da-ufra-recebe-inscricoes-ate-04-12/\">Especialização g",
-      "link": "https://infoeducacao.com.br/especializacao-gratuita-a-distancia-em-gestao-publica-da-ufra-recebe-inscricoes-ate-04-12/",
-      "fonte": "InfoEducação",
-      "publicado": "Thu, 03 Dec 2026 16:20:03 +0000"
-    },
-    {
-      "titulo": "UFRA recebe inscrições para a especialização gratuita a distância em Gestão Escolar até 04/12",
-      "resumo": "<p>A Universidade Federal Rural da Amazônia &#8211; UFRA recebe, até o dia 4 de dezembro de 2026, as inscrições para</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ufra-recebe-inscricoes-para-a-especializacao-gratuita-a-distancia-em-gestao-escolar-ate-04-12/\">UFRA recebe inscrições para a espe",
-      "link": "https://infoeducacao.com.br/ufra-recebe-inscricoes-para-a-especializacao-gratuita-a-distancia-em-gestao-escolar-ate-04-12/",
-      "fonte": "InfoEducação",
-      "publicado": "Thu, 03 Dec 2026 15:37:00 +0000"
-    },
-    {
-      "titulo": "SSA 2027 da UPE: confira os horários das provas do SSA 1 e 2 e o que levar",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ifrr-abre-150-vagas-em-especializacao-gratuita-e-aceita-inscricoes-de-pessoas-de-todo-o-brasil ssa\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/11/7052-1.jpg\" w",
-      "link": "https://www.horabrasil.com.br/2026/12/04/ssa-2027-da-upe-confira-os-horarios-das-provas-do-ssa-1-e-2-e-o-que-levar/",
-      "fonte": "Hora Brasil",
-      "publicado": "Fri, 04 Dec 2026 15:00:48 +0000"
-    },
-    {
-      "titulo": "IFSP encerra inscrições para Especialização em Proeja neste sábado",
-      "resumo": "<p>Especialização em Proeja do IFSP São Paulo oferece 20 vagas para ingresso em 2027.1. Inscrições por e-mail até 5 de dezembro de 2026, pelo Edital 115/2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifsp-encerra-inscricoes-para-especializacao-em-proeja-neste-sabado/\">IFSP encerra inscrições par",
-      "link": "https://www.pebsp.com/ifsp-encerra-inscricoes-para-especializacao-em-proeja-neste-sabado/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 05 Dec 2026 05:45:48 +0000"
-    },
-    {
-      "titulo": "UEPA abre inscrições para Segunda Graduação em Letras-Libras EAD",
-      "resumo": "<p>Segunda graduação em Letras-Libras na UEPA: 150 vagas gratuitas pelo Sistema UAB para quem tem diploma. Inscrições até 9 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/\">UEPA abre inscrições para Segunda Graduação",
-      "link": "https://www.pebsp.com/uepa-abre-inscricoes-para-segunda-graduacao-em-letras-libras-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 23:56:46 +0000"
-    },
-    {
-      "titulo": "Cursos de idiomas, livres e graduação: Confira 3 Universidades com editais abertos",
-      "resumo": "<p>Cursos de idiomas na UFC (1.136 vagas, até 9/12), cursos livres do IFMS sem seleção e 80 vagas de graduação semipresencial na Udesc até 25/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/\">Cursos de idiomas, li",
-      "link": "https://www.pebsp.com/cursos-de-idiomas-livres-e-graduacao-confira-3-universidades-com-editais-abertos/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 23:01:28 +0000"
-    },
-    {
-      "titulo": "IFBA abre vagas gratuitas para especialização em Práticas Educacionais e Juventudes",
-      "resumo": "<p>O Instituto Federal da Bahia (IFBA) &#8211; Campus Camaçari, está com inscrições abertas para 50 vagas gratuitas na especialização em Práticas Educacionais e Juventudes na Contemporaneidade. A formação é oferecida pelo Campus Camaçari e contempla profissionais da Educação e graduados em áreas rel",
-      "link": "https://www.pebsp.com/ifba-abre-vagas-gratuitas-para-especializacao-em-praticas-educacionais-e-juventudes-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 04 Dec 2026 20:05:00 +0000"
     }
   ]
 }
