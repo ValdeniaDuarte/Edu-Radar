@@ -1,63 +1,7 @@
 {
-  "atualizado_em": "2026-12-22T22:40:26.076610+00:00",
+  "atualizado_em": "2026-12-23T04:18:42.451392+00:00",
   "total": 300,
   "noticias": [
-    {
-      "titulo": "Fiocruz lança especialização EaD gratuita sobre prevenção da violência contra mulheres",
-      "resumo": "<p>A Escola Nacional de Saúde Pública Sergio Arouca (ENSP/Fiocruz), em parceria com a Secretaria Nacional de Periferias do Ministério das Cidades, abriu inscrições para 940 vagas gratuitas no Curso de Especialização em Prevenção da Violência contra as Mulheres e Meninas: Gênero, Masculinidades e Ter",
-      "link": "https://www.pebsp.com/fiocruz-lanca-especializacao-ead-gratuita-sobre-prevencao-da-violencia-contra-mulheres-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 21:24:00 +0000"
-    },
-    {
-      "titulo": "Proposta de curso novo na CAPES: Lattes passa a usar ano do edital",
-      "resumo": "<p>Alteração do Edital 20/2026 da CAPES muda o ano de referência das produções no Lattes para cursos novos. Envio vai até 17/02/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/proposta-de-curso-novo-na-capes-lattes-passa-a-usar-ano-do-edital/\">Proposta de curso novo na CAPES: Lattes passa a usar ",
-      "link": "https://www.pebsp.com/proposta-de-curso-novo-na-capes-lattes-passa-a-usar-ano-do-edital/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 19:06:14 +0000"
-    },
-    {
-      "titulo": "Instituto Federal abre vagas para curso técnico em tecnologia a distância",
-      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais (IFSULDEMINAS) abriu 1.000 vagas gratuitas para o curso Técnico Subsequente em Desenvolvimento de Sistemas na modalidade a distância (EaD), com ingresso no 1º semestre de 2027. A seleção ocorre por meio de sorteio eletrô",
-      "link": "https://www.pebsp.com/instituto-federal-abre-vagas-para-curso-tecnico-em-tecnologia-a-distancia-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 17:31:02 +0000"
-    },
-    {
-      "titulo": "Técnico em Cafeicultura EaD: 400 vagas no IFSULDEMINAS com inscrições até 20/01/2027",
-      "resumo": "<p>O Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS) abriu inscrições para o Processo Seletivo do Edital 246/2026, destinado a cursos técnicos subsequentes na modalidade a distância (EaD) para o primeiro semestre de 2027. O curso Técnico Subsequente em Cafeicultura oferece 400 vagas em 8 pol",
-      "link": "https://www.pebsp.com/tecnico-em-cafeicultura-ead-400-vagas-no-ifsuldeminas-com-inscricoes-ate-20-01-2027/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 15:05:07 +0000"
-    },
-    {
-      "titulo": "IFBAIANO tem vagas abertas para Engenharia Agronômica e TI com seleção sem provas",
-      "resumo": "<p>Graduação no IF Baiano: 72 vagas em Engenharia Agronômica e Gestão da TI em Bom Jesus da Lapa, com notas do Enem. Inscrição até 24/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifbaiano-tem-vagas-abertas-para-engenharia-agronomica-e-ti-com-selecao-sem-provas/\">IFBAIANO tem vagas abertas p",
-      "link": "https://www.pebsp.com/ifbaiano-tem-vagas-abertas-para-engenharia-agronomica-e-ti-com-selecao-sem-provas/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 10:01:12 +0000"
-    },
-    {
-      "titulo": "IFSC abre 381 vagas gratuitas em cursos de qualificação e Inglês",
-      "resumo": "<p>O Instituto Federal de Santa Catarina (IFSC) está com 381 vagas gratuitas abertas em cursos de Qualificação Profissional e de Inglês com ingresso no primeiro semestre de 2027. Não há prova de seleção: a classificação é por ordem de inscrição, e o prazo vai até 4 de fevereiro de 2027. Editais do I",
-      "link": "https://www.pebsp.com/ifsc-abre-381-vagas-gratuitas-em-cursos-de-qualificacao-e-ingles-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 08:26:19 +0000"
-    },
-    {
-      "titulo": "Encerra amanhã o prazo de inscrição para 720 vagas em licenciaturas da UNIFAP",
-      "resumo": "<p>A Universidade Federal do Amapá (UNIFAP) tem 720 vagas em licenciaturas no Processo Seletivo 2027, e as inscrições terminam nesta quarta-feira, 23 de dezembro de 2026. São 17 ofertas de curso presenciais em Macapá e Santana, com inscrição gratuita e seleção pelas notas do Enem 2025 ou 2026. UNIFA",
-      "link": "https://www.pebsp.com/encerra-amanha-o-prazo-de-inscricao-para-720-vagas-em-licenciaturas-da-unifap-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 06:15:05 +0000"
-    },
-    {
-      "titulo": "UFABC abre inscrições para Pós-Graduação em Engenharia de Produção",
-      "resumo": "<p>A Universidade Federal do ABC (UFABC) abriu inscrições para o processo seletivo do Mestrado Acadêmico em Engenharia de Produção, com ingresso previsto para o segundo quadrimestre de 2027. O Edital de Seleção, oferta até 46 vagas distribuídas entre ampla concorrência e cotas, além de 5 sobrevagas ",
-      "link": "https://www.pebsp.com/ufabc-abre-inscricoes-para-pos-graduacao-em-engenharia-de-producao-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 22 Dec 2026 01:53:24 +0000"
-    },
     {
       "titulo": "IFFluminense abre inscrições para cinco cursos de especialização gratuitos 2027",
       "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia Fluminense &#8211; IFFluminense abriu 135 vagas distribuídas entre cinco cursos de especialização</p>\n<p>The post <a href=\"https://infoeducacao.com.br/iffluminense-abre-inscricoes-para-cinco-cursos-de-especializacao-gratuitos-2027/\">IFFluminen",
@@ -204,6 +148,62 @@
       "link": "https://www.horabrasil.com.br/2026/12/22/terminam-em-27-12-as-inscricoes-para-a-selecao-de-tutores-a-distancia-da-unirio-e-do-cpii/",
       "fonte": "Hora Brasil",
       "publicado": "Tue, 22 Dec 2026 08:28:17 +0000"
+    },
+    {
+      "titulo": "Fiocruz lança especialização EaD gratuita sobre prevenção da violência contra mulheres",
+      "resumo": "<p>A Escola Nacional de Saúde Pública Sergio Arouca (ENSP/Fiocruz), em parceria com a Secretaria Nacional de Periferias do Ministério das Cidades, abriu inscrições para 940 vagas gratuitas no Curso de Especialização em Prevenção da Violência contra as Mulheres e Meninas: Gênero, Masculinidades e Ter",
+      "link": "https://www.pebsp.com/fiocruz-lanca-especializacao-ead-gratuita-sobre-prevencao-da-violencia-contra-mulheres-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 21:24:00 +0000"
+    },
+    {
+      "titulo": "Proposta de curso novo na CAPES: Lattes passa a usar ano do edital",
+      "resumo": "<p>Alteração do Edital 20/2026 da CAPES muda o ano de referência das produções no Lattes para cursos novos. Envio vai até 17/02/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/proposta-de-curso-novo-na-capes-lattes-passa-a-usar-ano-do-edital/\">Proposta de curso novo na CAPES: Lattes passa a usar ",
+      "link": "https://www.pebsp.com/proposta-de-curso-novo-na-capes-lattes-passa-a-usar-ano-do-edital/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 19:06:14 +0000"
+    },
+    {
+      "titulo": "Instituto Federal abre vagas para curso técnico em tecnologia a distância",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais (IFSULDEMINAS) abriu 1.000 vagas gratuitas para o curso Técnico Subsequente em Desenvolvimento de Sistemas na modalidade a distância (EaD), com ingresso no 1º semestre de 2027. A seleção ocorre por meio de sorteio eletrô",
+      "link": "https://www.pebsp.com/instituto-federal-abre-vagas-para-curso-tecnico-em-tecnologia-a-distancia-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 17:31:02 +0000"
+    },
+    {
+      "titulo": "Técnico em Cafeicultura EaD: 400 vagas no IFSULDEMINAS com inscrições até 20/01/2027",
+      "resumo": "<p>O Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS) abriu inscrições para o Processo Seletivo do Edital 246/2026, destinado a cursos técnicos subsequentes na modalidade a distância (EaD) para o primeiro semestre de 2027. O curso Técnico Subsequente em Cafeicultura oferece 400 vagas em 8 pol",
+      "link": "https://www.pebsp.com/tecnico-em-cafeicultura-ead-400-vagas-no-ifsuldeminas-com-inscricoes-ate-20-01-2027/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 15:05:07 +0000"
+    },
+    {
+      "titulo": "IFBAIANO tem vagas abertas para Engenharia Agronômica e TI com seleção sem provas",
+      "resumo": "<p>Graduação no IF Baiano: 72 vagas em Engenharia Agronômica e Gestão da TI em Bom Jesus da Lapa, com notas do Enem. Inscrição até 24/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifbaiano-tem-vagas-abertas-para-engenharia-agronomica-e-ti-com-selecao-sem-provas/\">IFBAIANO tem vagas abertas p",
+      "link": "https://www.pebsp.com/ifbaiano-tem-vagas-abertas-para-engenharia-agronomica-e-ti-com-selecao-sem-provas/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 10:01:12 +0000"
+    },
+    {
+      "titulo": "IFSC abre 381 vagas gratuitas em cursos de qualificação e Inglês",
+      "resumo": "<p>O Instituto Federal de Santa Catarina (IFSC) está com 381 vagas gratuitas abertas em cursos de Qualificação Profissional e de Inglês com ingresso no primeiro semestre de 2027. Não há prova de seleção: a classificação é por ordem de inscrição, e o prazo vai até 4 de fevereiro de 2027. Editais do I",
+      "link": "https://www.pebsp.com/ifsc-abre-381-vagas-gratuitas-em-cursos-de-qualificacao-e-ingles-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 08:26:19 +0000"
+    },
+    {
+      "titulo": "Encerra amanhã o prazo de inscrição para 720 vagas em licenciaturas da UNIFAP",
+      "resumo": "<p>A Universidade Federal do Amapá (UNIFAP) tem 720 vagas em licenciaturas no Processo Seletivo 2027, e as inscrições terminam nesta quarta-feira, 23 de dezembro de 2026. São 17 ofertas de curso presenciais em Macapá e Santana, com inscrição gratuita e seleção pelas notas do Enem 2025 ou 2026. UNIFA",
+      "link": "https://www.pebsp.com/encerra-amanha-o-prazo-de-inscricao-para-720-vagas-em-licenciaturas-da-unifap-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 06:15:05 +0000"
+    },
+    {
+      "titulo": "UFABC abre inscrições para Pós-Graduação em Engenharia de Produção",
+      "resumo": "<p>A Universidade Federal do ABC (UFABC) abriu inscrições para o processo seletivo do Mestrado Acadêmico em Engenharia de Produção, com ingresso previsto para o segundo quadrimestre de 2027. O Edital de Seleção, oferta até 46 vagas distribuídas entre ampla concorrência e cotas, além de 5 sobrevagas ",
+      "link": "https://www.pebsp.com/ufabc-abre-inscricoes-para-pos-graduacao-em-engenharia-de-producao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Tue, 22 Dec 2026 01:53:24 +0000"
     },
     {
       "titulo": "UNIFAP abre 336 vagas em seis especializações híbridas em 2027",
