@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-24T04:25:22.644623+00:00",
+  "atualizado_em": "2026-12-24T13:01:45.374617+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "Institutos Federais e SENAI têm 13 mil vagas em Cursos Técnicos Presenciais e EAD",
+      "resumo": "<p>Cursos técnicos gratuitos com inscrições até janeiro de 2027: IFPR (9.740 vagas), IFSC (741) e Firjan SENAI RJ (2.880 vagas).</p>\n<p>O post <a href=\"https://www.pebsp.com/institutos-federais-e-senai-tem-13-mil-vagas-em-cursos-tecnicos-presenciais-e-ead/\">Institutos Federais e SENAI têm 13 mil vag",
+      "link": "https://www.pebsp.com/institutos-federais-e-senai-tem-13-mil-vagas-em-cursos-tecnicos-presenciais-e-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 24 Dec 2026 11:42:12 +0000"
+    },
+    {
+      "titulo": "IFMS encerra inscrições para Tutores EAD nos próximos dias",
+      "resumo": "<p>Tutor EAD no IFMS: 20 vagas com bolsa de R$ 765 mensais em curso de Educação Especial Inclusiva. Inscrições até 27 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifms-encerra-inscricoes-para-tutores-ead-nos-proximos-dias/\">IFMS encerra inscrições para Tutores EAD nos próximos d",
+      "link": "https://www.pebsp.com/ifms-encerra-inscricoes-para-tutores-ead-nos-proximos-dias/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 24 Dec 2026 07:04:48 +0000"
+    },
     {
       "titulo": "IFRS abre 32 vagas gratuitas em especialização em Mídia e Cultura",
       "resumo": "<p>O IFRS Campus Alvorada abriu 32 vagas para a Pós-graduação Lato Sensu em Mídia e Cultura, regida pelo Edital nº 74/2021 e ingresso no primeiro semestre de 2027. Presencial e noturna, a especialização recebe inscrições até 5 de fevereiro de 2027 e tem seleção por Memorial Descritivo, sem previsão ",
@@ -31,18 +45,18 @@
       "publicado": "Wed, 23 Dec 2026 15:45:07 +0000"
     },
     {
-      "titulo": "UFJF oferece 500 vagas em Especialização a distância gratuita",
-      "resumo": "<p>Pós-graduação em Defesa Civil da UFJF: 500 vagas gratuitas, 100% a distância, com inscrições até 28 de janeiro de 2027 pelo SIGA-X.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufjf-oferece-500-vagas-em-especializacao-a-distancia-gratuita/\">UFJF oferece 500 vagas em Especialização a distância gra",
-      "link": "https://www.pebsp.com/ufjf-oferece-500-vagas-em-especializacao-a-distancia-gratuita/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 23 Dec 2026 11:45:30 +0000"
+      "titulo": "IFPR abre 9.740 vagas em cursos técnicos gratuitos EAD",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Paraná (IFPR) está selecionando alunos para cursos técnicos gratuitos EAD subsequentes</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifpr-abre-9-740-vagas-em-cursos-tecnicos-gratuitos-ead/\">IFPR abre 9.740 vagas em cursos técnicos gr",
+      "link": "https://infoeducacao.com.br/ifpr-abre-9-740-vagas-em-cursos-tecnicos-gratuitos-ead/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 24 Dec 2026 11:30:13 +0000"
     },
     {
-      "titulo": "Ministério do Desenvolvimento e IFGOIANO abrem 600 vagas em Curso de Especialização EAD",
-      "resumo": "<p>IF Goiano e MDA oferecem 600 vagas gratuitas na pós em Bioinsumos, com seleção nacional, EaD e inscrições até 25 de janeiro.</p>\n<p>O post <a href=\"https://www.pebsp.com/ministerio-do-desenvolvimento-e-ifgoiano-abrem-600-vagas-em-curso-de-especializacao-ead/\">Ministério do Desenvolvimento e IFGOI",
-      "link": "https://www.pebsp.com/ministerio-do-desenvolvimento-e-ifgoiano-abrem-600-vagas-em-curso-de-especializacao-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 23 Dec 2026 09:45:28 +0000"
+      "titulo": "IFPA prorroga as inscrições para a especialização gratuita 2027",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Pará (IFPA), Campus Rural de Marabá, abriu 20 vagas na especialização</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifpa-prorroga-as-inscricoes-para-a-especializacao-gratuita-2027/\">IFPA prorroga as inscrições para a especialização g",
+      "link": "https://infoeducacao.com.br/ifpa-prorroga-as-inscricoes-para-a-especializacao-gratuita-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Thu, 24 Dec 2026 09:55:57 +0000"
     },
     {
       "titulo": "Inpa e UEA oferecem 12 vagas para o doutorado em Clima e Ambiente",
@@ -85,20 +99,6 @@
       "link": "https://infoeducacao.com.br/ifpa-abre-200-vagas-para-especializacao-gratuita-2027/",
       "fonte": "InfoEducação",
       "publicado": "Tue, 22 Dec 2026 16:50:21 +0000"
-    },
-    {
-      "titulo": "MEC abre 5 mil vagas em curso gratuito sobre Fundamentos da Educação Digital no Brasil",
-      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que é ofertado pelo Ministério da Educação</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ec-abre-5-mil-vagas-em-curso-gratuito-sobre-fundamentos-da-educacao-digital-no-brasil/\">MEC abre 5 mil vagas em c",
-      "link": "https://infoeducacao.com.br/ec-abre-5-mil-vagas-em-curso-gratuito-sobre-fundamentos-da-educacao-digital-no-brasil/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 21 Dec 2026 18:23:02 +0000"
-    },
-    {
-      "titulo": "IFPR seleciona alunos para vagas remanescentes em especialização gratuita 2027",
-      "resumo": "<p>O Campus Foz do Iguaçu do Instituto Federal de Educação, Ciência e Tecnologia do Paraná (IFPR) está selecionando alunos para</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifpr-seleciona-alunos-para-vagas-remanescetnes-em-especializacao-gratuita-2027/\">IFPR seleciona alunos para vagas reman",
-      "link": "https://infoeducacao.com.br/ifpr-seleciona-alunos-para-vagas-remanescetnes-em-especializacao-gratuita-2027/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 21 Dec 2026 12:25:49 +0000"
     },
     {
       "titulo": "IFRS é destaque no Conceito Enade 2025",
@@ -155,6 +155,62 @@
       "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
       "fonte": "Estudar Fora",
       "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
+    },
+    {
+      "titulo": "Inscrições abertas para 13 cursos gratuitos e totalmente online do Ministério da Cultura",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ministério da cultura - minc\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"445\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/07/ministerio-da-cultura-minc.jpg\" width=\"800\" /></div>\n<p>Estão abertas as inscrições",
+      "link": "https://www.horabrasil.com.br/2026/12/24/inscricoes-abertas-para-13-cursos-gratuitos-e-totalmente-online-do-ministerio-da-cultura/",
+      "fonte": "Hora Brasil",
+      "publicado": "Thu, 24 Dec 2026 12:41:13 +0000"
+    },
+    {
+      "titulo": "IFMS oferece 390 vagas em cursos técnicos gratuitos com seleção por sorteio",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Profissionais se inscrevendo na capacitação EAD para professores ifms\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"400\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/06/cursos-gratuitos-de-qualificacao-profissio",
+      "link": "https://www.horabrasil.com.br/2026/12/24/ifms-oferece-390-vagas-em-cursos-tecnicos-gratuitos-com-selecao-por-sorteio/",
+      "fonte": "Hora Brasil",
+      "publicado": "Thu, 24 Dec 2026 10:00:18 +0000"
+    },
+    {
+      "titulo": "Ufopa oferece mais de 2 mil vagas em graduação gratuita e aceita notas antigas do Enem",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"especialização-gratuita\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"525\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/08/ufopa.png\" width=\"767\" /></div>\n<p>Quem fez o Exame Nacional do Ensino Médio (Enem) em 2",
+      "link": "https://www.horabrasil.com.br/2026/12/24/ufopa-oferece-mais-de-2-mil-vagas-em-graduacao-gratuita-e-aceita-notas-antigas-do-enem/",
+      "fonte": "Hora Brasil",
+      "publicado": "Thu, 24 Dec 2026 09:00:08 +0000"
+    },
+    {
+      "titulo": "Universidade Federal oferece 1.330 vagas em graduação gratuita usando apenas a nota do Enem",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"universidade-cruzeiro-do-sul-abre-vagas-de-emprego-em-diferentes-areas\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/05/pexels-vojtech-okenka-392018-1.jpg\" width",
+      "link": "https://www.horabrasil.com.br/2026/12/24/universidade-federal-oferece-1-330-vagas-em-graduacao-gratuita-usando-apenas-a-nota-do-enem/",
+      "fonte": "Hora Brasil",
+      "publicado": "Thu, 24 Dec 2026 08:00:46 +0000"
+    },
+    {
+      "titulo": "UFJF oferece 500 vagas em Especialização a distância gratuita",
+      "resumo": "<p>Pós-graduação em Defesa Civil da UFJF: 500 vagas gratuitas, 100% a distância, com inscrições até 28 de janeiro de 2027 pelo SIGA-X.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufjf-oferece-500-vagas-em-especializacao-a-distancia-gratuita/\">UFJF oferece 500 vagas em Especialização a distância gra",
+      "link": "https://www.pebsp.com/ufjf-oferece-500-vagas-em-especializacao-a-distancia-gratuita/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 23 Dec 2026 11:45:30 +0000"
+    },
+    {
+      "titulo": "Ministério do Desenvolvimento e IFGOIANO abrem 600 vagas em Curso de Especialização EAD",
+      "resumo": "<p>IF Goiano e MDA oferecem 600 vagas gratuitas na pós em Bioinsumos, com seleção nacional, EaD e inscrições até 25 de janeiro.</p>\n<p>O post <a href=\"https://www.pebsp.com/ministerio-do-desenvolvimento-e-ifgoiano-abrem-600-vagas-em-curso-de-especializacao-ead/\">Ministério do Desenvolvimento e IFGOI",
+      "link": "https://www.pebsp.com/ministerio-do-desenvolvimento-e-ifgoiano-abrem-600-vagas-em-curso-de-especializacao-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 23 Dec 2026 09:45:28 +0000"
+    },
+    {
+      "titulo": "MEC abre 5 mil vagas em curso gratuito sobre Fundamentos da Educação Digital no Brasil",
+      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que é ofertado pelo Ministério da Educação</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ec-abre-5-mil-vagas-em-curso-gratuito-sobre-fundamentos-da-educacao-digital-no-brasil/\">MEC abre 5 mil vagas em c",
+      "link": "https://infoeducacao.com.br/ec-abre-5-mil-vagas-em-curso-gratuito-sobre-fundamentos-da-educacao-digital-no-brasil/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 21 Dec 2026 18:23:02 +0000"
+    },
+    {
+      "titulo": "IFPR seleciona alunos para vagas remanescentes em especialização gratuita 2027",
+      "resumo": "<p>O Campus Foz do Iguaçu do Instituto Federal de Educação, Ciência e Tecnologia do Paraná (IFPR) está selecionando alunos para</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifpr-seleciona-alunos-para-vagas-remanescetnes-em-especializacao-gratuita-2027/\">IFPR seleciona alunos para vagas reman",
+      "link": "https://infoeducacao.com.br/ifpr-seleciona-alunos-para-vagas-remanescetnes-em-especializacao-gratuita-2027/",
+      "fonte": "InfoEducação",
+      "publicado": "Mon, 21 Dec 2026 12:25:49 +0000"
     },
     {
       "titulo": "Governo confirma perdão automático de dívidas do MEI; veja quem tem direito",
@@ -2045,62 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado/",
       "fonte": "Hora Brasil",
       "publicado": "Sun, 06 Dec 2026 11:43:41 +0000"
-    },
-    {
-      "titulo": "UEPA abre 150 vagas em especialização em Ensino de Ciências",
-      "resumo": "<p>A Universidade do Estado do Pará (UEPA) oferece especialização em Ensino de Ciências (Ciência é 10!), na modalidade a distância, no âmbito do Sistema UAB/CAPES. O curso tem carga horária de 480 horas e é destinado a candidatos com diploma de graduação que estejam em exercício docente na educação ",
-      "link": "https://www.pebsp.com/uepa-abre-150-vagas-em-especializacao-em-ensino-de-ciencias/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 07 Dec 2026 13:08:20 +0000"
-    },
-    {
-      "titulo": "IF Goiano abre 45 vagas gratuitas de Especialização em Inteligência Artificial 100% EAD",
-      "resumo": "<p>O Instituto Federal Goiano (IF Goiano) abriu 45 vagas gratuitas na pós-graduação lato sensu em Inteligência Artificial Aplicada a Dados Corporativos, com ingresso no primeiro semestre de 2027. O curso é 100% EaD, com aulas síncronas à noite, é ofertado pelo Campus Urutaí e aceita graduados de qua",
-      "link": "https://www.pebsp.com/if-goiano-abre-45-vagas-gratuitas-de-especializacao-em-inteligencia-artificial-100-ead-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 07 Dec 2026 11:12:01 +0000"
-    },
-    {
-      "titulo": "Gestão Escolar EAD: Universidade tem 150 vagas abertas para Especialização da UAB",
-      "resumo": "<p>A Universidade Estadual Vale do Acaraú (UVA) abre inscrições para a Especialização em Gestão Escolar (CAPES), pós-graduação lato sensu na modalidade a distância, realizada no âmbito do Programa Universidade Aberta do Brasil (UAB). Podem se candidatar portadores de diploma de licenciatura. O proce",
-      "link": "https://www.pebsp.com/gestao-escolar-ead-universidade-tem-150-vagas-abertas-para-especializacao-da-uab/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 07 Dec 2026 09:27:18 +0000"
-    },
-    {
-      "titulo": "Universidade Federal abre vagas de Especialiação em Estudos Africanos",
-      "resumo": "<p>A Universidade do Estado da Bahia (UNEB) abriu 32 vagas para o curso presencial de Pós-Graduação Lato Sensu – Especialização em Estudos Africanos e Representações da África, ofertado no Departamento de Educação (DEDC), Campus XV, em Valença (BA), com ingresso no semestre letivo 2027.1. Regido pel",
-      "link": "https://www.pebsp.com/universidade-federal-abre-vagas-de-especialiacao-em-estudos-africanos-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 07 Dec 2026 07:55:44 +0000"
-    },
-    {
-      "titulo": "Educação Matemática: UVA abre 150 vagas em cinco polos do Ceará",
-      "resumo": "<p>A Universidade Estadual Vale do Acaraú (UVA) abre inscrições para a Especialização em Tendências da Educação Matemática, pós-graduação lato sensu a distância vinculada ao Programa Universidade Aberta do Brasil (UAB). O curso destina-se a portadores de diploma de licenciatura em Matemática, Física",
-      "link": "https://www.pebsp.com/educacao-matematica-uva-abre-150-vagas-em-cinco-polos-do-ceara/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 07 Dec 2026 05:45:16 +0000"
-    },
-    {
-      "titulo": "Fiocruz abre 1 mil vagas para Especialização 100% EAD",
-      "resumo": "<p>Especialização gratuita Fiocruz sobre violência contra mulheres tem 1.000 vagas EaD e inscrições até 15 de janeiro de 2027, pela plataforma Acesso.</p>\n<p>O post <a href=\"https://www.pebsp.com/fiocruz-abre-1-mil-vagas-para-especializacao-100-ead/\">Fiocruz abre 1 mil vagas para Especialização 100%",
-      "link": "https://www.pebsp.com/fiocruz-abre-1-mil-vagas-para-especializacao-100-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 23:26:13 +0000"
-    },
-    {
-      "titulo": "IFCE abre 520 vagas remanescentes em cursos técnicos de 13 campi",
-      "resumo": "<p>O Instituto Federal do Ceará (IFCE) abriu 520 vagas com número definido em 28 ofertas de cursos técnicos de 13 campi, no Edital nº 26/2026 do Processo Seletivo Complementar 2027.1. As inscrições são gratuitas e acontecem de 7 a 21 de dezembro de 2026, exclusivamente no Q-seleção, e o resultado fi",
-      "link": "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sun, 06 Dec 2026 21:02:24 +0000"
-    },
-    {
-      "titulo": "USP abre vagas gratuitas em curso online sobre Liderança Situacional e oferece certificado",
-      "resumo": "<p>A Escola Superior de Agricultura &#8220;Luiz de Queiroz&#8221; (Esalq), que é uma unidade da Universidade de São Paulo (USP), abriu</p>\n<p>The post <a href=\"https://infoeducacao.com.br/usp-abre-vagas-gratuitas-em-curso-online-sobre-lideranca-situacional-e-oferece-certificado/\">USP abre vagas grat",
-      "link": "https://infoeducacao.com.br/usp-abre-vagas-gratuitas-em-curso-online-sobre-lideranca-situacional-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Sat, 05 Dec 2026 09:57:25 +0000"
     }
   ]
 }
