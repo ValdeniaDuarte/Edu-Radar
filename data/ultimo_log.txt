@@ -1,4 +1,4 @@
-Edu Radar - execução iniciada em 2026-12-24T13:01:03.128329+00:00
+Edu Radar - execução iniciada em 2026-12-24T22:23:34.910062+00:00
 
 === Fonte: Na Prática (confiança: confirmada) ===
   [aviso] https://www.napratica.org.br/feed/ respondeu status 404.

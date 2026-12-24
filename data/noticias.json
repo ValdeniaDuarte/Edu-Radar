@@ -1,7 +1,28 @@
 {
-  "atualizado_em": "2026-12-24T13:01:45.374617+00:00",
+  "atualizado_em": "2026-12-24T22:24:17.668597+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "Instituto Buranran abre especialização em Divulgação Científica",
+      "resumo": "<p>Especialização gratuita em Divulgação Científica em Saúde do Butantan tem 40 vagas, 454 horas e inscrições até 13 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-buranran-abre-especializacao-em-divulgacao-cientifica/\">Instituto Buranran abre especialização em Divulgação",
+      "link": "https://www.pebsp.com/instituto-buranran-abre-especializacao-em-divulgacao-cientifica/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 24 Dec 2026 20:01:42 +0000"
+    },
+    {
+      "titulo": "UFRRJ oferece 70 vagas para Especialização em Violência de Gênero",
+      "resumo": "<p>Especialização em violência de gênero da UFRRJ tem 70 vagas gratuitas a distância, com 405 horas; inscrições vão até 28 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufrrj-oferece-70-vagas-para-especializacao-em-violencia-de-genero/\">UFRRJ oferece 70 vagas para Especialização ",
+      "link": "https://www.pebsp.com/ufrrj-oferece-70-vagas-para-especializacao-em-violencia-de-genero/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 24 Dec 2026 17:14:03 +0000"
+    },
+    {
+      "titulo": "IFSULDEMINAS oferece 680 vagas para Curso Técnico em Recursos Humanos EAD",
+      "resumo": "<p>O Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS) abriu inscrições para o Processo Seletivo do Edital 246/2026, destinado a cursos técnicos subsequentes na modalidade a distância (EaD) para o primeiro semestre de 2027. O curso Técnico Subsequente em Recursos Humanos oferece 680 vagas em 1",
+      "link": "https://www.pebsp.com/ifsuldeminas-oferece-680-vagas-para-curso-tecnico-em-recursos-humanos-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 24 Dec 2026 14:45:45 +0000"
+    },
     {
       "titulo": "Institutos Federais e SENAI têm 13 mil vagas em Cursos Técnicos Presenciais e EAD",
       "resumo": "<p>Cursos técnicos gratuitos com inscrições até janeiro de 2027: IFPR (9.740 vagas), IFSC (741) e Firjan SENAI RJ (2.880 vagas).</p>\n<p>O post <a href=\"https://www.pebsp.com/institutos-federais-e-senai-tem-13-mil-vagas-em-cursos-tecnicos-presenciais-e-ead/\">Institutos Federais e SENAI têm 13 mil vag",
@@ -22,27 +43,6 @@
       "link": "https://www.pebsp.com/ifrs-abre-32-vagas-gratuitas-em-especializacao-em-midia-e-cultura-dcs/",
       "fonte": "PEBSP",
       "publicado": "Wed, 23 Dec 2026 21:19:02 +0000"
-    },
-    {
-      "titulo": "Curso de desenvolvimento web da UFPR tem 30 horas online",
-      "resumo": "<p>Curso de desenvolvimento web da UFPR Aberta tem 30 horas, três módulos e formato autoinstrucional, sem tutoria, com autoinscrição na plataforma.</p>\n<p>O post <a href=\"https://www.pebsp.com/curso-de-desenvolvimento-web-da-ufpr-tem-30-horas-online/\">Curso de desenvolvimento web da UFPR tem 30 hora",
-      "link": "https://www.pebsp.com/curso-de-desenvolvimento-web-da-ufpr-tem-30-horas-online/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 23 Dec 2026 20:02:10 +0000"
-    },
-    {
-      "titulo": "UnB anuncia 1,8 mil vagas em Cursos de Graduação para 2027",
-      "resumo": "<p>Sisu 2027 na UnB tem 1.886 vagas em 106 cursos, com inscrições de 19 a 23 de janeiro e 8 vagas em Medicina. Veja cotas, datas e regras.</p>\n<p>O post <a href=\"https://www.pebsp.com/unb-anuncia-18-mil-vagas-em-cursos-de-graduacao-para-2027/\">UnB anuncia 1,8 mil vagas em Cursos de Graduação para 20",
-      "link": "https://www.pebsp.com/unb-anuncia-18-mil-vagas-em-cursos-de-graduacao-para-2027/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 23 Dec 2026 18:45:00 +0000"
-    },
-    {
-      "titulo": "3 Universidades Federal têm mais de 2 mil vagas abertas para Segunda Graduação",
-      "resumo": "<p>Vagas remanescentes: UNIFAL-MG, UFGD e IFMT somam 2.172 vagas de graduação, com inscrições abertas até 8, 10 e 11 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/3-universidades-federal-tem-mais-de-2-mil-vagas-abertas-para-segunda-graduacao/\">3 Universidades Federal têm mais de 2",
-      "link": "https://www.pebsp.com/3-universidades-federal-tem-mais-de-2-mil-vagas-abertas-para-segunda-graduacao/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 23 Dec 2026 15:45:07 +0000"
     },
     {
       "titulo": "IFPR abre 9.740 vagas em cursos técnicos gratuitos EAD",
@@ -157,6 +157,13 @@
       "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
     },
     {
+      "titulo": "Especialização gratuita em Docência para a Educação Profissional, Científica e Tecnológica seleciona alunos para vagas remanescentes",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"CURSO-cursos-pós-graduação-IFMS-especialização-gratuita\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"350\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/01/IFMS.jpg\" width=\"600\" /></div>\n<p>Estão abertas as inscr",
+      "link": "https://www.horabrasil.com.br/2026/12/24/especializacao-gratuita-em-docencia-para-a-educacao-profissional-cientifica-e-tecnologica-seelciona-alunos-para-vagas-remanescentes/",
+      "fonte": "Hora Brasil",
+      "publicado": "Thu, 24 Dec 2026 13:28:52 +0000"
+    },
+    {
       "titulo": "Inscrições abertas para 13 cursos gratuitos e totalmente online do Ministério da Cultura",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"ministério da cultura - minc\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"445\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/07/ministerio-da-cultura-minc.jpg\" width=\"800\" /></div>\n<p>Estão abertas as inscrições",
       "link": "https://www.horabrasil.com.br/2026/12/24/inscricoes-abertas-para-13-cursos-gratuitos-e-totalmente-online-do-ministerio-da-cultura/",
@@ -176,6 +183,27 @@
       "link": "https://www.horabrasil.com.br/2026/12/24/ufopa-oferece-mais-de-2-mil-vagas-em-graduacao-gratuita-e-aceita-notas-antigas-do-enem/",
       "fonte": "Hora Brasil",
       "publicado": "Thu, 24 Dec 2026 09:00:08 +0000"
+    },
+    {
+      "titulo": "Curso de desenvolvimento web da UFPR tem 30 horas online",
+      "resumo": "<p>Curso de desenvolvimento web da UFPR Aberta tem 30 horas, três módulos e formato autoinstrucional, sem tutoria, com autoinscrição na plataforma.</p>\n<p>O post <a href=\"https://www.pebsp.com/curso-de-desenvolvimento-web-da-ufpr-tem-30-horas-online/\">Curso de desenvolvimento web da UFPR tem 30 hora",
+      "link": "https://www.pebsp.com/curso-de-desenvolvimento-web-da-ufpr-tem-30-horas-online/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 23 Dec 2026 20:02:10 +0000"
+    },
+    {
+      "titulo": "UnB anuncia 1,8 mil vagas em Cursos de Graduação para 2027",
+      "resumo": "<p>Sisu 2027 na UnB tem 1.886 vagas em 106 cursos, com inscrições de 19 a 23 de janeiro e 8 vagas em Medicina. Veja cotas, datas e regras.</p>\n<p>O post <a href=\"https://www.pebsp.com/unb-anuncia-18-mil-vagas-em-cursos-de-graduacao-para-2027/\">UnB anuncia 1,8 mil vagas em Cursos de Graduação para 20",
+      "link": "https://www.pebsp.com/unb-anuncia-18-mil-vagas-em-cursos-de-graduacao-para-2027/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 23 Dec 2026 18:45:00 +0000"
+    },
+    {
+      "titulo": "3 Universidades Federal têm mais de 2 mil vagas abertas para Segunda Graduação",
+      "resumo": "<p>Vagas remanescentes: UNIFAL-MG, UFGD e IFMT somam 2.172 vagas de graduação, com inscrições abertas até 8, 10 e 11 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/3-universidades-federal-tem-mais-de-2-mil-vagas-abertas-para-segunda-graduacao/\">3 Universidades Federal têm mais de 2",
+      "link": "https://www.pebsp.com/3-universidades-federal-tem-mais-de-2-mil-vagas-abertas-para-segunda-graduacao/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 23 Dec 2026 15:45:07 +0000"
     },
     {
       "titulo": "Universidade Federal oferece 1.330 vagas em graduação gratuita usando apenas a nota do Enem",
@@ -2073,34 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/12/07/senar-abre-inscricoes-para-curso-gratuito-online-de-informatica-e-internet-e-oferece-certificado/",
       "fonte": "Hora Brasil",
       "publicado": "Mon, 07 Dec 2026 10:42:34 +0000"
-    },
-    {
-      "titulo": "Terminam em 14/12 as inscrições para a especialização gratuita e totalmente online em Tecnologias para Educação",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-14-12-as-inscricoes-para-a-especializacao-gratuita-e-totalmente-online-em-tecnologias-para-educacao\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/",
-      "link": "https://www.horabrasil.com.br/2026/12/07/terminam-em-14-12-as-inscricoes-para-a-especializacao-gratuita-e-totalmente-online-em-tecnologias-para-educacao/",
-      "fonte": "Hora Brasil",
-      "publicado": "Mon, 07 Dec 2026 08:20:54 +0000"
-    },
-    {
-      "titulo": "Inscrições abertas para os cursos gratuitos online do SENAC de Inteligência Artificial",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-gratuito-de-capacitacao-em-inteligencia-artificial-abre-220-vagas-SENAC\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"376\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/11/ai-generated-7770055_640.jpg\" widt",
-      "link": "https://www.horabrasil.com.br/2026/12/06/inscricoes-abertas-para-os-cursos-gratuitos-online-do-senac-de-inteligencia-artificial/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 06 Dec 2026 13:41:25 +0000"
-    },
-    {
-      "titulo": "SENAC abre vagas gratuitas em 28 cursos online de Marketing e oferece certificado",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Senac\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"524\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/10/senac-logo.jpg\" width=\"800\" /></div>\n<p>O Serviço Nacional de Aprendizagem Comercial - SENAC está recebend",
-      "link": "https://www.horabrasil.com.br/2026/12/06/senac-abre-vagas-gratuitas-em-28-cursos-online-de-marketing-e-oferece-certificado/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 06 Dec 2026 13:14:53 +0000"
-    },
-    {
-      "titulo": "IFSC recebe inscrições para curso gratuito, totalmente online e com certificado",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"pós-graduação-IFSC-especialização-gratuita-ead\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"800\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2021/02/IFSC.jpg\" width=\"1250\" /></div>\n<p>Estão abertas as inscrições pa",
-      "link": "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado/",
-      "fonte": "Hora Brasil",
-      "publicado": "Sun, 06 Dec 2026 11:43:41 +0000"
     }
   ]
 }
