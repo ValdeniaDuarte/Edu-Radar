@@ -1,10 +1,17 @@
 {
-  "atualizado_em": "2026-12-24T22:24:17.668597+00:00",
+  "atualizado_em": "2026-12-25T04:03:45.906266+00:00",
   "total": 300,
   "noticias": [
     {
-      "titulo": "Instituto Buranran abre especialização em Divulgação Científica",
-      "resumo": "<p>Especialização gratuita em Divulgação Científica em Saúde do Butantan tem 40 vagas, 454 horas e inscrições até 13 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-buranran-abre-especializacao-em-divulgacao-cientifica/\">Instituto Buranran abre especialização em Divulgação",
+      "titulo": "IFRS inscreve para Especialização em Mídia e Cultura",
+      "resumo": "<p>Especialização em Mídia e Cultura do IFRS Campus Alvorada tem 32 vagas gratuitas; inscrições até 5 de fevereiro de 2027 e seleção por memorial descritivo.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifrs-inscreve-para-especializacao-em-midia-e-cultura/\">IFRS inscreve para Especialização em Mídia",
+      "link": "https://www.pebsp.com/ifrs-inscreve-para-especializacao-em-midia-e-cultura/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 24 Dec 2026 23:40:49 +0000"
+    },
+    {
+      "titulo": "Instituto Butantan abre especialização em Divulgação Científica",
+      "resumo": "<p>Especialização gratuita em Divulgação Científica em Saúde do Butantan tem 40 vagas, 454 horas e inscrições até 13 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/instituto-buranran-abre-especializacao-em-divulgacao-cientifica/\">Instituto Butantan abre especialização em Divulgação",
       "link": "https://www.pebsp.com/instituto-buranran-abre-especializacao-em-divulgacao-cientifica/",
       "fonte": "PEBSP",
       "publicado": "Thu, 24 Dec 2026 20:01:42 +0000"
@@ -36,13 +43,6 @@
       "link": "https://www.pebsp.com/ifms-encerra-inscricoes-para-tutores-ead-nos-proximos-dias/",
       "fonte": "PEBSP",
       "publicado": "Thu, 24 Dec 2026 07:04:48 +0000"
-    },
-    {
-      "titulo": "IFRS abre 32 vagas gratuitas em especialização em Mídia e Cultura",
-      "resumo": "<p>O IFRS Campus Alvorada abriu 32 vagas para a Pós-graduação Lato Sensu em Mídia e Cultura, regida pelo Edital nº 74/2021 e ingresso no primeiro semestre de 2027. Presencial e noturna, a especialização recebe inscrições até 5 de fevereiro de 2027 e tem seleção por Memorial Descritivo, sem previsão ",
-      "link": "https://www.pebsp.com/ifrs-abre-32-vagas-gratuitas-em-especializacao-em-midia-e-cultura-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Wed, 23 Dec 2026 21:19:02 +0000"
     },
     {
       "titulo": "IFPR abre 9.740 vagas em cursos técnicos gratuitos EAD",
@@ -155,6 +155,13 @@
       "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
       "fonte": "Estudar Fora",
       "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
+    },
+    {
+      "titulo": "IFRS abre 32 vagas gratuitas em especialização em Mídia e Cultura",
+      "resumo": "<p>O IFRS Campus Alvorada abriu 32 vagas para a Pós-graduação Lato Sensu em Mídia e Cultura, regida pelo Edital nº 74/2021 e ingresso no primeiro semestre de 2027. Presencial e noturna, a especialização recebe inscrições até 5 de fevereiro de 2027 e tem seleção por Memorial Descritivo, sem previsão ",
+      "link": "https://www.pebsp.com/ifrs-abre-32-vagas-gratuitas-em-especializacao-em-midia-e-cultura-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Wed, 23 Dec 2026 21:19:02 +0000"
     },
     {
       "titulo": "Especialização gratuita em Docência para a Educação Profissional, Científica e Tecnológica seleciona alunos para vagas remanescentes",
@@ -2094,13 +2101,6 @@
       "link": "https://www.horabrasil.com.br/2026/12/07/fatecs-abrem-vagas-para-auxiliares-de-docentes-2027/",
       "fonte": "Hora Brasil",
       "publicado": "Mon, 07 Dec 2026 11:47:53 +0000"
-    },
-    {
-      "titulo": "Senar abre inscrições para curso gratuito online de Informática e Internet e oferece certificado",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"senar-abre-inscricoes-para-curso-gratuito-online-de-informatica-e-internet-e-oferece-certificado\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"667\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/102380.jpg\" wid",
-      "link": "https://www.horabrasil.com.br/2026/12/07/senar-abre-inscricoes-para-curso-gratuito-online-de-informatica-e-internet-e-oferece-certificado/",
-      "fonte": "Hora Brasil",
-      "publicado": "Mon, 07 Dec 2026 10:42:34 +0000"
     }
   ]
 }
