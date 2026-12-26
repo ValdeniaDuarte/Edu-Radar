@@ -1,7 +1,28 @@
 {
-  "atualizado_em": "2026-12-26T12:13:29.137813+00:00",
+  "atualizado_em": "2026-12-26T21:16:12.535875+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "UFOB abre inscrições para Cursos Técnicos Presenciais e EAD na área da Saúde",
+      "resumo": "<p>Cursos técnicos gratuitos da UFPB têm 180 vagas no CPT-ETS para quem concluiu o Ensino Médio; inscrições vão até 17 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufob-abre-inscricoes-para-cursos-tecnicos-presenciais-e-ead-na-area-da-saude/\">UFOB abre inscrições para Cursos Técn",
+      "link": "https://www.pebsp.com/ufob-abre-inscricoes-para-cursos-tecnicos-presenciais-e-ead-na-area-da-saude/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 26 Dec 2026 19:45:22 +0000"
+    },
+    {
+      "titulo": "Instituto Federal lança curso técnico em Inteligência Artificial integrado ao Ensino Médio",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB) abriu 280 vagas gratuitas para o curso Técnico em Inteligência Artificial Integrado ao Ensino Médio, com ingresso previsto para o ano letivo de 2027. As oportunidades integram o Processo Seletivo para os Cursos Técnicos (PSCT",
+      "link": "https://www.pebsp.com/instituto-federal-lanca-curso-tecnico-em-inteligencia-artificial-integrado-ao-ensino-medio-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 26 Dec 2026 18:32:30 +0000"
+    },
+    {
+      "titulo": "UNIFAL abre 1700 vagas em cursos de graduação gratuitos e seleciona sem provas",
+      "resumo": "<p>Vagas remanescentes UNIFAL-MG: 1.704 vagas em Alfenas, Poços de Caldas e Varginha. Inscrições até 11 de janeiro de 2027; taxa de R$ 50.</p>\n<p>O post <a href=\"https://www.pebsp.com/unifal-abre-1700-vagas-em-cursos-de-graduacao-gratuitos-e-seleciona-sem-provas/\">UNIFAL abre 1700 vagas em cursos de",
+      "link": "https://www.pebsp.com/unifal-abre-1700-vagas-em-cursos-de-graduacao-gratuitos-e-seleciona-sem-provas/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 26 Dec 2026 14:01:25 +0000"
+    },
     {
       "titulo": "UFMT abre 78 vagas remanescentes em graduação EaD de computação",
       "resumo": "<p>Vagas remanescentes na UFMT: 78 vagas gratuitas em Engenharia de Software, IA e Ciência de Dados EaD, com inscrição até 18 de janeiro de 2027</p>\n<p>O post <a href=\"https://www.pebsp.com/ufmt-abre-78-vagas-remanescentes-em-graduacao-ead-de-computacao/\">UFMT abre 78 vagas remanescentes em graduaçã",
@@ -36,27 +57,6 @@
       "link": "https://www.pebsp.com/instituto-federal-abre-2-mil-vagas-em-cursos-de-capacitacao-gratuitos/",
       "fonte": "PEBSP",
       "publicado": "Sat, 26 Dec 2026 03:31:33 +0000"
-    },
-    {
-      "titulo": "Instituto Federal abre 135 vagas em 5 cursos gratuitos de especialização",
-      "resumo": "<p>O Instituto Federal Fluminense (IFF) está com inscrições abertas para 135 vagas em cinco cursos gratuitos de pós-graduação lato sensu no Campus Campos Centro, em Campos dos Goytacazes (RJ). Há opções para quem atua na docência, na literatura, na educação ambiental, em redes de computadores e no p",
-      "link": "https://www.pebsp.com/instituto-federal-abre-135-vagas-em-5-cursos-gratuitos-de-especializacao-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Sat, 26 Dec 2026 01:13:10 +0000"
-    },
-    {
-      "titulo": "IFNMG abre 117 vagas gratuitas em graduação e especialização para 2027",
-      "resumo": "<p>O IFNMG Campus Araçuaí está com inscrições abertas para 87 vagas remanescentes em cursos de graduação e 30 vagas em uma pós-graduação gratuita. São 117 oportunidades com ingresso no primeiro semestre de 2027. Os prazos terminam em 31 de janeiro (graduação) e 1º de fevereiro de 2027 (especializaçã",
-      "link": "https://www.pebsp.com/ifnmg-abre-117-vagas-gratuitas-em-graduacao-e-especializacao-para-2027-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 25 Dec 2026 23:01:31 +0000"
-    },
-    {
-      "titulo": "USP aceita ENEM para 1500 vagas em cursos de graduação gratuitos",
-      "resumo": "<p>Enem-USP 2027: inscrições para 1.500 vagas de graduação na USP terminam em 8 de janeiro de 2027; o ingresso é pela nota do Enem.</p>\n<p>O post <a href=\"https://www.pebsp.com/usp-aceita-enem-para-1500-vagas-em-cursos-de-graduacao-gratuitos/\">USP aceita ENEM para 1500 vagas em cursos de graduação g",
-      "link": "https://www.pebsp.com/usp-aceita-enem-para-1500-vagas-em-cursos-de-graduacao-gratuitos/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 25 Dec 2026 21:00:44 +0000"
     },
     {
       "titulo": "IFPI abre 850 vagas em cursos superiores gratuitos EAD 2027",
@@ -183,6 +183,41 @@
       "link": "https://www.estudarfora.org.br/bolsas-integrais-singapura/",
       "fonte": "Estudar Fora",
       "publicado": "Tue, 15 Dec 2026 16:01:16 +0000"
+    },
+    {
+      "titulo": "Instituto Federal oferece 200 vagas em cursos gratuitos online na área da saúde com certificado",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Instituto\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/09/pexels-shvetsa-3986999.jpg\" width=\"640\" /></div>\n<p>O Instituto Federal de Educação, Ciência e Tecnolo",
+      "link": "https://www.horabrasil.com.br/2026/12/26/instituto-federal-oferece-200-vagas-em-cursos-gratuitos-online-na-area-da-saude-com-certificado/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 26 Dec 2026 19:59:06 +0000"
+    },
+    {
+      "titulo": "PagBank abre trainee em inteligência artificial com chance de imersão no MIT, nos EUA",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"terminam-em-09-12-as-inscricoes-para-as-600-vagas-nos-cursos-de-especializacao-gratuitos-a-distancia-da-uepa ia\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"563\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2026/12/",
+      "link": "https://www.horabrasil.com.br/2026/12/26/pagbank-abre-trainee-em-inteligencia-artificial-com-chance-de-imersao-no-mit-nos-eua/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 26 Dec 2026 19:56:59 +0000"
+    },
+    {
+      "titulo": "Instituto Federal abre 135 vagas em 5 cursos gratuitos de especialização",
+      "resumo": "<p>O Instituto Federal Fluminense (IFF) está com inscrições abertas para 135 vagas em cinco cursos gratuitos de pós-graduação lato sensu no Campus Campos Centro, em Campos dos Goytacazes (RJ). Há opções para quem atua na docência, na literatura, na educação ambiental, em redes de computadores e no p",
+      "link": "https://www.pebsp.com/instituto-federal-abre-135-vagas-em-5-cursos-gratuitos-de-especializacao-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 26 Dec 2026 01:13:10 +0000"
+    },
+    {
+      "titulo": "IFNMG abre 117 vagas gratuitas em graduação e especialização para 2027",
+      "resumo": "<p>O IFNMG Campus Araçuaí está com inscrições abertas para 87 vagas remanescentes em cursos de graduação e 30 vagas em uma pós-graduação gratuita. São 117 oportunidades com ingresso no primeiro semestre de 2027. Os prazos terminam em 31 de janeiro (graduação) e 1º de fevereiro de 2027 (especializaçã",
+      "link": "https://www.pebsp.com/ifnmg-abre-117-vagas-gratuitas-em-graduacao-e-especializacao-para-2027-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 25 Dec 2026 23:01:31 +0000"
+    },
+    {
+      "titulo": "USP aceita ENEM para 1500 vagas em cursos de graduação gratuitos",
+      "resumo": "<p>Enem-USP 2027: inscrições para 1.500 vagas de graduação na USP terminam em 8 de janeiro de 2027; o ingresso é pela nota do Enem.</p>\n<p>O post <a href=\"https://www.pebsp.com/usp-aceita-enem-para-1500-vagas-em-cursos-de-graduacao-gratuitos/\">USP aceita ENEM para 1500 vagas em cursos de graduação g",
+      "link": "https://www.pebsp.com/usp-aceita-enem-para-1500-vagas-em-cursos-de-graduacao-gratuitos/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 25 Dec 2026 21:00:44 +0000"
     },
     {
       "titulo": "IFNMG abre 9 vagas de bolsistas e paga R$ 5 mil por mês",
@@ -2066,41 +2101,6 @@
       "link": "https://www.pebsp.com/federal-prorroga-inscricoes-para-cursos-na-area-da-educacao-especial-ead/",
       "fonte": "PEBSP",
       "publicado": "Tue, 08 Dec 2026 15:25:18 +0000"
-    },
-    {
-      "titulo": "SENAR abre inscrições para curso online gratuito de Produção de Flores e oferece certificado",
-      "resumo": "<p>O Serviço Nacional de Aprendizagem Rural (Senar) está recebendo inscrições para o curso gratuito e totalmente online sobre Produção de</p>\n<p>The post <a href=\"https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-online-gratuito-de-producao-de-flores-e-oferece-certificado/\">SENAR abre ins",
-      "link": "https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-online-gratuito-de-producao-de-flores-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 07 Dec 2026 10:21:40 +0000"
-    },
-    {
-      "titulo": "SENAR abre inscrições para curso gratuito online sobre Reforma Tributária e oferece certificado",
-      "resumo": "<p>O Serviço Nacional de Aprendizagem Rural (Senar) está recebendo inscrições para o curso gratuito e totalmente online sobre Reforma Tributária:</p>\n<p>The post <a href=\"https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-gratuito-online-sobre-reforma-tributaria-e-oferece-certificado/\">SEN",
-      "link": "https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-gratuito-online-sobre-reforma-tributaria-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 07 Dec 2026 09:57:01 +0000"
-    },
-    {
-      "titulo": "Programa da Petrobras abre 99 vagas em cursos gratuitos com bolsa de até R$ 858 em Araucária e Sapucaia do Sul",
-      "resumo": "<p>Editais do Programa Autonomia e Renda Petrobras oferecem três cursos de qualificação para moradores das áreas da Repar e da Refap; seleção é por sorteio eletrônico. O Programa Autonomia e Renda Petrobras abriu 99 vagas em cursos gratuitos de qualificação profissional no Paraná e no Rio Grande do ",
-      "link": "https://clickpetroleoegas.com.br/cursos-gratuitos-petrobras-bolsa-araucaria-sapucaia-do-sul-ctl01/",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Wed, 09 Dec 2026 00:28:51 +0000"
-    },
-    {
-      "titulo": "Grupo Solví reúne 32 oportunidades de estágio para 2027 em oito estados, com bolsa e inscrições até 31 de janeiro",
-      "resumo": "<p>O programa aceita estudantes de bacharelado a partir do terceiro ano, com formatura prevista de dezembro de 2028 a dezembro de 2029. Os estágios são presenciais, com seis horas diárias, e têm seleção em várias etapas.</p>\n<p>O post <a href=\"https://clickpetroleoegas.com.br/grupo-solvi-reune-32-op",
-      "link": "https://clickpetroleoegas.com.br/grupo-solvi-reune-32-oportunidades-de-estagio-para-2027-em-oito-estados-com-bolsa-e-inscricoes-ate-31-de-janeiro-nmb91/",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Tue, 08 Dec 2026 22:48:48 +0000"
-    },
-    {
-      "titulo": "Dona da Lacta e Oreo abre estágio 2027 com bolsas de até R$ 2.290 em três estados e inscrições até janeiro",
-      "resumo": "<p>Com jornada de seis horas por dia, o Programa de Estágio Mondelēz 2027 aceita estudantes com formatura prevista entre junho de 2028 e junho de 2029. A seleção é online e a página geral indica prazo até 7 de janeiro.</p>\n<p>O post <a href=\"https://clickpetroleoegas.com.br/dona-da-lacta-e-oreo-abre",
-      "link": "https://clickpetroleoegas.com.br/dona-da-lacta-e-oreo-abre-estagio-2027-com-bolsas-de-ate-r-2-290-em-tres-estados-e-inscricoes-ate-janeiro-nmb91/",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado": "Tue, 08 Dec 2026 22:12:46 +0000"
     }
   ]
 }
