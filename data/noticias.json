@@ -1,7 +1,35 @@
 {
-  "atualizado_em": "2027-01-01T14:18:12.679546+00:00",
+  "atualizado_em": "2027-01-01T23:05:20.569288+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "UFRB abre 701 vagas em cursos de educação especial inclusiva EAD",
+      "resumo": "<p>Educação especial inclusiva: UFRB oferta 701 vagas gratuitas em cursos de 120 horas na Bahia; inscrições de 2 a 17 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ufrb-abre-701-vagas-em-cursos-de-educacao-especial-inclusiva-ead/\">UFRB abre 701 vagas em cursos de educação especial",
+      "link": "https://www.pebsp.com/ufrb-abre-701-vagas-em-cursos-de-educacao-especial-inclusiva-ead/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 21:45:57 +0000"
+    },
+    {
+      "titulo": "IFES abre 200 vagas para Cursos de Licenciatura para quem já tem Graduação",
+      "resumo": "<p>Licenciatura no Ifes tem 200 vagas gratuitas para transferência e segunda graduação em sete cursos; inscrições de 7 a 27 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao/\">IFES abre 200 vagas para Cursos de",
+      "link": "https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 21:42:19 +0000"
+    },
+    {
+      "titulo": "Unespar abre vagas de especialização em Educação Ambiental",
+      "resumo": "<p>Especialização gratuita em Educação Ambiental da Unespar tem até 30 vagas e inscrições até 31 de janeiro de 2027, com seleção sem provas. Confira o edital!</p>\n<p>O post <a href=\"https://www.pebsp.com/unespar-abre-vagas-de-especializacao-em-educacao-ambiental-dcs/\">Unespar abre vagas de especiali",
+      "link": "https://www.pebsp.com/unespar-abre-vagas-de-especializacao-em-educacao-ambiental-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 18:22:33 +0000"
+    },
+    {
+      "titulo": "IF Baiano lança curso gratuito em Apoio Escolar com 84 vagas",
+      "resumo": "<p>Profissional de Apoio Escolar: o IF Baiano abre 84 vagas gratuitas, com bolsa de R$ 250 e inscrições até 8 de janeiro de 2027 pelo Pronatec.</p>\n<p>O post <a href=\"https://www.pebsp.com/if-baiano-lanca-curso-gratuito-em-apoio-escolar-com-84-vagas-dcs/\">IF Baiano lança curso gratuito em Apoio Esco",
+      "link": "https://www.pebsp.com/if-baiano-lanca-curso-gratuito-em-apoio-escolar-com-84-vagas-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 17:11:38 +0000"
+    },
     {
       "titulo": "Especialização em Ciência de Dados da UNIFAP tem 56 vagas abertas",
       "resumo": "<p>Especialização em Ciência de Dados da UNIFAP abre 56 vagas gratuitas, em formato híbrido, para graduados de qualquer área. Inscrições até 16 de janeiro.</p>\n<p>O post <a href=\"https://www.pebsp.com/especializacao-em-ciencia-de-dados-da-unifap-tem-56-vagas-abertas/\">Especialização em Ciência de Da",
@@ -24,39 +52,11 @@
       "publicado": "Fri, 01 Jan 2027 08:06:29 +0000"
     },
     {
-      "titulo": "IFPI abre 850 vagas de graduação EaD em Tecnologia",
-      "resumo": "<p>IFPI tem 850 vagas em cursos de graduação de Tecnologia em Logística e Tecnologia em Gestão de Cooperativas, em 15 polos e inscrições até 06/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifpi-abre-850-vagas-de-graduacao-ead-em-tecnologia-dcs/\">IFPI abre 850 vagas de graduação EaD em Tecno",
-      "link": "https://www.pebsp.com/ifpi-abre-850-vagas-de-graduacao-ead-em-tecnologia-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 01 Jan 2027 01:12:14 +0000"
-    },
-    {
-      "titulo": "Inscrições para Segunda Graduação da UFSCar encerram nesta quarta-feira",
-      "resumo": "<p>Segunda graduação na UFSCar: 293 vagas para portadores de diploma em 4 campi, com inscrições até 31 de dezembro e seleção por análise curricular.</p>\n<p>O post <a href=\"https://www.pebsp.com/inscricoes-para-segunda-graduacao-da-ufscar-encerram-nesta-quarta-feira/\">Inscrições para Segunda Graduaçã",
-      "link": "https://www.pebsp.com/inscricoes-para-segunda-graduacao-da-ufscar-encerram-nesta-quarta-feira/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 01 Jan 2027 00:32:56 +0000"
-    },
-    {
-      "titulo": "IFNMG tem 436 vagas gratuitas em 4 cursos FIC",
-      "resumo": "<p>Cursos FIC gratuitos IFNMG: 436 vagas em energia solar, veículos elétricos e biodigestores, com bolsa de R$ 3,40 por hora. Inscrições até 18/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifnmg-tem-436-vagas-gratuitas-em-4-cursos-fic-dcs/\">IFNMG tem 436 vagas gratuitas em 4 cursos FIC</a> ",
-      "link": "https://www.pebsp.com/ifnmg-tem-436-vagas-gratuitas-em-4-cursos-fic-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 31 Dec 2026 21:44:57 +0000"
-    },
-    {
-      "titulo": "IFNMG abre vagas de especialização EAD em Biociências",
-      "resumo": "<p>Especialização gratuita em Ensino em Biociências do IFNMG tem 100 vagas 100% EAD; inscrições de 28/12/2026 a 17/01/2027, para graduados de qualquer área.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifnmg-abre-vagas-de-especializacao-ead-em-biociencias-dcs/\">IFNMG abre vagas de especialização EAD",
-      "link": "https://www.pebsp.com/ifnmg-abre-vagas-de-especializacao-ead-em-biociencias-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 31 Dec 2026 20:32:20 +0000"
-    },
-    {
-      "titulo": "UNIFAP abre inscrições para Especialização em Inglês para Negócios",
-      "resumo": "<p>Especialização em inglês para negócios da UNIFAP tem 56 vagas gratuitas, 360 horas e formato híbrido. Inscrições vão até 16 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/unifap-abre-inscricoes-para-especializacao-em-ingles-para-negocios/\">UNIFAP abre inscrições para Especializa",
-      "link": "https://www.pebsp.com/unifap-abre-inscricoes-para-especializacao-em-ingles-para-negocios/",
-      "fonte": "PEBSP",
-      "publicado": "Thu, 31 Dec 2026 15:28:24 +0000"
+      "titulo": "Inscrições abertas para o curso gratuito online de 300 horas do IFRS com certificado",
+      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que possui carga horária de 300 horas,</p>\n<p>The post <a href=\"https://infoeducacao.com.br/inscricoes-abertas-para-o-curso-gratuito-online-de-300-horas-do-ifrs-com-certificado/\">Inscrições abertas para o curs",
+      "link": "https://infoeducacao.com.br/inscricoes-abertas-para-o-curso-gratuito-online-de-300-horas-do-ifrs-com-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Fri, 01 Jan 2027 18:05:33 +0000"
     },
     {
       "titulo": "Começam hoje as inscrições para 44 cursos gratuitos online de 200 horas, que oferecem certificado",
@@ -120,13 +120,6 @@
       "link": "https://infoeducacao.com.br/fundacao-bradesco-recebe-inscricoes-para-46-cusos-gratuito-e-totalmente-online-com-certificado/",
       "fonte": "InfoEducação",
       "publicado": "Wed, 30 Dec 2026 11:33:08 +0000"
-    },
-    {
-      "titulo": "FGV recebe inscrições para curso gratuito online de Introdução à Ciência de Dados",
-      "resumo": "<p>A Fundação Getúlio Vargas está com inscrições abertas para o curso gratuito e totalmente online de Introdução à Ciência de</p>\n<p>The post <a href=\"https://infoeducacao.com.br/fgv-recebe-inscricoes-para-curso-gratuito-online-de-introducao-a-ciencia-de-dados-e-oferece-certificado/\">FGV recebe insc",
-      "link": "https://infoeducacao.com.br/fgv-recebe-inscricoes-para-curso-gratuito-online-de-introducao-a-ciencia-de-dados-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Tue, 29 Dec 2026 18:40:58 +0000"
     },
     {
       "titulo": "Guarda Civil de Monte Mor abre concurso para quem tem ensino médio com salário-base de R$ 3.499,10, vale-alimentação de R$ 1.000 e adicionais de 30% por periculosidade e 5% por regime especial",
@@ -204,6 +197,48 @@
       "link": "https://www.horabrasil.com.br/2027/01/01/ifal-seleciona-295-alunos-para-cursos-de-especializacao-gratuitos-2027/",
       "fonte": "Hora Brasil",
       "publicado": "Fri, 01 Jan 2027 08:32:23 +0000"
+    },
+    {
+      "titulo": "IFPI abre 850 vagas de graduação EaD em Tecnologia",
+      "resumo": "<p>IFPI tem 850 vagas em cursos de graduação de Tecnologia em Logística e Tecnologia em Gestão de Cooperativas, em 15 polos e inscrições até 06/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifpi-abre-850-vagas-de-graduacao-ead-em-tecnologia-dcs/\">IFPI abre 850 vagas de graduação EaD em Tecno",
+      "link": "https://www.pebsp.com/ifpi-abre-850-vagas-de-graduacao-ead-em-tecnologia-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 01:12:14 +0000"
+    },
+    {
+      "titulo": "Inscrições para Segunda Graduação da UFSCar encerram nesta quarta-feira",
+      "resumo": "<p>Segunda graduação na UFSCar: 293 vagas para portadores de diploma em 4 campi, com inscrições até 31 de dezembro e seleção por análise curricular.</p>\n<p>O post <a href=\"https://www.pebsp.com/inscricoes-para-segunda-graduacao-da-ufscar-encerram-nesta-quarta-feira/\">Inscrições para Segunda Graduaçã",
+      "link": "https://www.pebsp.com/inscricoes-para-segunda-graduacao-da-ufscar-encerram-nesta-quarta-feira/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 00:32:56 +0000"
+    },
+    {
+      "titulo": "IFNMG tem 436 vagas gratuitas em 4 cursos FIC",
+      "resumo": "<p>Cursos FIC gratuitos IFNMG: 436 vagas em energia solar, veículos elétricos e biodigestores, com bolsa de R$ 3,40 por hora. Inscrições até 18/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifnmg-tem-436-vagas-gratuitas-em-4-cursos-fic-dcs/\">IFNMG tem 436 vagas gratuitas em 4 cursos FIC</a> ",
+      "link": "https://www.pebsp.com/ifnmg-tem-436-vagas-gratuitas-em-4-cursos-fic-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 31 Dec 2026 21:44:57 +0000"
+    },
+    {
+      "titulo": "IFNMG abre vagas de especialização EAD em Biociências",
+      "resumo": "<p>Especialização gratuita em Ensino em Biociências do IFNMG tem 100 vagas 100% EAD; inscrições de 28/12/2026 a 17/01/2027, para graduados de qualquer área.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifnmg-abre-vagas-de-especializacao-ead-em-biociencias-dcs/\">IFNMG abre vagas de especialização EAD",
+      "link": "https://www.pebsp.com/ifnmg-abre-vagas-de-especializacao-ead-em-biociencias-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 31 Dec 2026 20:32:20 +0000"
+    },
+    {
+      "titulo": "UNIFAP abre inscrições para Especialização em Inglês para Negócios",
+      "resumo": "<p>Especialização em inglês para negócios da UNIFAP tem 56 vagas gratuitas, 360 horas e formato híbrido. Inscrições vão até 16 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/unifap-abre-inscricoes-para-especializacao-em-ingles-para-negocios/\">UNIFAP abre inscrições para Especializa",
+      "link": "https://www.pebsp.com/unifap-abre-inscricoes-para-especializacao-em-ingles-para-negocios/",
+      "fonte": "PEBSP",
+      "publicado": "Thu, 31 Dec 2026 15:28:24 +0000"
+    },
+    {
+      "titulo": "FGV recebe inscrições para curso gratuito online de Introdução à Ciência de Dados",
+      "resumo": "<p>A Fundação Getúlio Vargas está com inscrições abertas para o curso gratuito e totalmente online de Introdução à Ciência de</p>\n<p>The post <a href=\"https://infoeducacao.com.br/fgv-recebe-inscricoes-para-curso-gratuito-online-de-introducao-a-ciencia-de-dados-e-oferece-certificado/\">FGV recebe insc",
+      "link": "https://infoeducacao.com.br/fgv-recebe-inscricoes-para-curso-gratuito-online-de-introducao-a-ciencia-de-dados-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Tue, 29 Dec 2026 18:40:58 +0000"
     },
     {
       "titulo": "MEC abre 5 mil vagas em curso gratuito, 100% online, de 300 horas e com certificado",
@@ -2066,41 +2101,6 @@
       "link": "https://www.pebsp.com/ufpr-abre-384-vagas-remanescentes-em-37-cursos-de-graduacao-gratuitos-dcs/",
       "fonte": "PEBSP",
       "publicado": "Tue, 15 Dec 2026 07:17:00 +0000"
-    },
-    {
-      "titulo": "UNIR lança dois editais de ingresso em cursos de graduação gratuitos em 2027",
-      "resumo": "<p>A Fundação Universidade Federal de Rondônia (UNIR) publicou nesta sexta-feira (11/12) dois editais que regulamentam o ingresso nos cursos presenciais de graduação para o ano letivo de 2027: o Edital nº 08/2026/PROGRAD/UNIR (Bacharelados e Tecnólogos – Ampla Concorrência e Cotas Legais) e o Edital",
-      "link": "https://www.pebsp.com/unir-lanca-dois-editais-de-ingresso-em-cursos-de-graduacao-gratuitos-em-2027-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Tue, 15 Dec 2026 05:09:00 +0000"
-    },
-    {
-      "titulo": "UNIRIO abre 73 vagas para Tutores EAD de Curso a distância",
-      "resumo": "<p>Tutor a distância na UNIRIO: 73 vagas com bolsa de R$ 765 por mês em curso de Educação Especial; inscrições até 27 de dezembro de 2026</p>\n<p>O post <a href=\"https://www.pebsp.com/unirio-abre-73-vagas-para-tutores-ead-de-curso-a-distancia/\">UNIRIO abre 73 vagas para Tutores EAD de Curso a distânc",
-      "link": "https://www.pebsp.com/unirio-abre-73-vagas-para-tutores-ead-de-curso-a-distancia/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 14 Dec 2026 22:13:42 +0000"
-    },
-    {
-      "titulo": "IFTO encerra hoje inscrições para Curso de Inteligência Artificial EAD",
-      "resumo": "<p>Curso de IA para professores do IFTO tem 280 horas, é gratuito, 100% a distância e inscrições até 14 de dezembro de 2026. Veja requisitos.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifto-encerra-hoje-inscricoes-para-curso-de-inteligencia-artificial-ead/\">IFTO encerra hoje inscrições para Curso ",
-      "link": "https://www.pebsp.com/ifto-encerra-hoje-inscricoes-para-curso-de-inteligencia-artificial-ead/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 14 Dec 2026 21:30:29 +0000"
-    },
-    {
-      "titulo": "UERR anuncia 400 vagas para Cursos de Graduação com vagas remanescentes",
-      "resumo": "<p>Vagas remanescentes UERR: 400 vagas em 2027.1, sem prova, com média de Português e Matemática. Inscrições vão até 21 de dezembro de 2026.</p>\n<p>O post <a href=\"https://www.pebsp.com/uerr-anuncia-400-vagas-para-cursos-de-graduacao-com-vagas-remanescentes/\">UERR anuncia 400 vagas para Cursos de Gr",
-      "link": "https://www.pebsp.com/uerr-anuncia-400-vagas-para-cursos-de-graduacao-com-vagas-remanescentes/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 14 Dec 2026 19:48:45 +0000"
-    },
-    {
-      "titulo": "IFPE abre 9 vagas para Tutores da UAB em Cursos a distância",
-      "resumo": "<p>Tutor presencial UAB: IFPE abre seleção com bolsa de R$ 1.100 e 20h semanais em polos de Pernambuco e Alagoas; inscrições vão até 15/12.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifpe-abre-9-vagas-para-tutores-da-uab-em-cursos-a-distancia/\">IFPE abre 9 vagas para Tutores da UAB em Cursos a dis",
-      "link": "https://www.pebsp.com/ifpe-abre-9-vagas-para-tutores-da-uab-em-cursos-a-distancia/",
-      "fonte": "PEBSP",
-      "publicado": "Mon, 14 Dec 2026 17:29:57 +0000"
     }
   ]
 }
