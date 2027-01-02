@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2027-01-02T04:21:50.417612+00:00",
+  "atualizado_em": "2027-01-02T12:52:39.060133+00:00",
   "total": 300,
   "noticias": [
+    {
+      "titulo": "IFES anuncia vagas para cursos de graduação para quem já tem curso superior",
+      "resumo": "<p>Segunda graduação gratuita no Ifes: 712 vagas para transferência e diplomados, com inscrições de 7 a 27 de janeiro de 2027 em 18 campi.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifes-anuncia-vagas-para-cursos-de-graduacao-para-quem-ja-tem-curso-superior/\">IFES anuncia vagas para cursos de grad",
+      "link": "https://www.pebsp.com/ifes-anuncia-vagas-para-cursos-de-graduacao-para-quem-ja-tem-curso-superior/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 02 Jan 2027 08:45:20 +0000"
+    },
+    {
+      "titulo": "Cephas abre 500 vagas em Curso de Gestão de Qualidade EAD",
+      "resumo": "<p>Gestão de Qualidade no Cephas oferece 500 vagas gratuitas em curso EAD de 40 horas; inscrições vão até 31 de janeiro de 2027, às 22h.</p>\n<p>O post <a href=\"https://www.pebsp.com/gestao-de-qualidade-no-cephas-tem-500-vagas-gratuitas/\">Cephas abre 500 vagas em Curso de Gestão de Qualidade EAD</a> ",
+      "link": "https://www.pebsp.com/gestao-de-qualidade-no-cephas-tem-500-vagas-gratuitas/",
+      "fonte": "PEBSP",
+      "publicado": "Sat, 02 Jan 2027 06:00:30 +0000"
+    },
     {
       "titulo": "Vagas na UFGD: 293 para transferência e portador de diploma",
       "resumo": "<p>UFGD oferece 293 oportunidades para ingresso nos cursos de graduação por transferência, portador de diploma e reintegração; inscrições até 08/01/2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/vagas-na-ufgd-293-para-transferencia-e-portador-de-diploma-dcs/\">Vagas na UFGD: 293 para transferênci",
@@ -17,29 +31,22 @@
       "publicado": "Fri, 01 Jan 2027 21:45:57 +0000"
     },
     {
-      "titulo": "IFES abre 200 vagas para Cursos de Licenciatura para quem já tem Graduação",
-      "resumo": "<p>Licenciatura no Ifes tem 200 vagas gratuitas para transferência e segunda graduação em sete cursos; inscrições de 7 a 27 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao/\">IFES abre 200 vagas para Cursos de",
-      "link": "https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 01 Jan 2027 21:42:19 +0000"
+      "titulo": "IFRS abre vagas gratuitas no curso online de Educação 5.0 e Inteligência Artificial e oferece certificado",
+      "resumo": "<p>O Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS) abriu vagas gratuitas no curso online</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ifrs-abre-vagas-gratuitas-no-curso-online-de-educacao-5-0-e-inteligencia-artificial-e-oferece-certificado/\">IFRS abre vagas ",
+      "link": "https://infoeducacao.com.br/ifrs-abre-vagas-gratuitas-no-curso-online-de-educacao-5-0-e-inteligencia-artificial-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Sat, 02 Jan 2027 10:39:35 +0000"
     },
     {
-      "titulo": "Unespar abre vagas de especialização em Educação Ambiental",
-      "resumo": "<p>Especialização gratuita em Educação Ambiental da Unespar tem até 30 vagas e inscrições até 31 de janeiro de 2027, com seleção sem provas. Confira o edital!</p>\n<p>O post <a href=\"https://www.pebsp.com/unespar-abre-vagas-de-especializacao-em-educacao-ambiental-dcs/\">Unespar abre vagas de especiali",
-      "link": "https://www.pebsp.com/unespar-abre-vagas-de-especializacao-em-educacao-ambiental-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 01 Jan 2027 18:22:33 +0000"
+      "titulo": "Curso gratuito online de Recepcionista de Navios e Embarcações abre inscrições e oferece certificado",
+      "resumo": "<p>Estão abertas as inscrições para o curso gratuito e totalmente online, que oferece certificado para os aprovados, sobre Recepcionista de</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-gratuito-online-de-recepcionista-de-navios-e-embarcacoes-abre-inscricoes-e-oferece-certificado/\">Curs",
+      "link": "https://infoeducacao.com.br/curso-gratuito-online-de-recepcionista-de-navios-e-embarcacoes-abre-inscricoes-e-oferece-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Sat, 02 Jan 2027 09:40:54 +0000"
     },
     {
-      "titulo": "IF Baiano lança curso gratuito em Apoio Escolar com 84 vagas",
-      "resumo": "<p>Profissional de Apoio Escolar: o IF Baiano abre 84 vagas gratuitas, com bolsa de R$ 250 e inscrições até 8 de janeiro de 2027 pelo Pronatec.</p>\n<p>O post <a href=\"https://www.pebsp.com/if-baiano-lanca-curso-gratuito-em-apoio-escolar-com-84-vagas-dcs/\">IF Baiano lança curso gratuito em Apoio Esco",
-      "link": "https://www.pebsp.com/if-baiano-lanca-curso-gratuito-em-apoio-escolar-com-84-vagas-dcs/",
-      "fonte": "PEBSP",
-      "publicado": "Fri, 01 Jan 2027 17:11:38 +0000"
-    },
-    {
-      "titulo": "Inscrições abertas para o curso gratuito online de 300 horas do IFRS com certificado",
-      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que possui carga horária de 300 horas,</p>\n<p>The post <a href=\"https://infoeducacao.com.br/inscricoes-abertas-para-o-curso-gratuito-online-de-300-horas-do-ifrs-com-certificado/\">Inscrições abertas para o curs",
+      "titulo": "Curso gratuito online de 300 horas do IFRS abre inscrições e oferece certificado",
+      "resumo": "<p>Estão abertas as inscrições para o curso gratuito, totalmente online e com certificado, que possui carga horária de 300 horas,</p>\n<p>The post <a href=\"https://infoeducacao.com.br/inscricoes-abertas-para-o-curso-gratuito-online-de-300-horas-do-ifrs-com-certificado/\">Curso gratuito online de 300 h",
       "link": "https://infoeducacao.com.br/inscricoes-abertas-para-o-curso-gratuito-online-de-300-horas-do-ifrs-com-certificado/",
       "fonte": "InfoEducação",
       "publicado": "Fri, 01 Jan 2027 18:05:33 +0000"
@@ -94,20 +101,6 @@
       "publicado": "Wed, 30 Dec 2026 12:40:51 +0000"
     },
     {
-      "titulo": "SENAI recebe inscrições para 126 cursos gratuitos e totalmente online",
-      "resumo": "<p>O Serviço Nacional de Aprendizagem Industrial (SENAI) está recebendo inscrições de pessoas de todo o Brasil, com interesse em participar</p>\n<p>The post <a href=\"https://infoeducacao.com.br/senai-recebe-inscricoes-para-126-cursos-gratuitos-e-totalmente-online/\">SENAI recebe inscrições para 126 cu",
-      "link": "https://infoeducacao.com.br/senai-recebe-inscricoes-para-126-cursos-gratuitos-e-totalmente-online/",
-      "fonte": "InfoEducação",
-      "publicado": "Wed, 30 Dec 2026 12:16:20 +0000"
-    },
-    {
-      "titulo": "Fundação Bradesco recebe inscrições para 46 cusos gratuitos e totalmente online com certificado",
-      "resumo": "<p>A Fundação Bradesco está recebendo inscrições de pessoas interessadas em participar de cursos gratuitos, totalmente online e com certificado. São</p>\n<p>The post <a href=\"https://infoeducacao.com.br/fundacao-bradesco-recebe-inscricoes-para-46-cusos-gratuito-e-totalmente-online-com-certificado/\">F",
-      "link": "https://infoeducacao.com.br/fundacao-bradesco-recebe-inscricoes-para-46-cusos-gratuito-e-totalmente-online-com-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Wed, 30 Dec 2026 11:33:08 +0000"
-    },
-    {
       "titulo": "Türkiye Bursları: bolsas integrais do governo turco para graduação, mestrado e doutorado",
       "resumo": "<p>As inscrições para as bolsas Türkiye Bursları (Türkiye Scholarships), do governo da Turquia, vão de 10 de janeiro a 20 de fevereiro de 2027. O programa oferece bolsas integrais para graduação, mestrado e doutorado em universidades turcas, com início das aulas em setembro de 2027. Brasileiros pode",
       "link": "https://www.estudarfora.org.br/turkiye-burslari-bolsas-integrais-do-governo-turco/",
@@ -157,6 +150,27 @@
       "publicado": "Tue, 15 Dec 2026 16:59:51 +0000"
     },
     {
+      "titulo": "IFRS abre vagas gratuitas em cursos de Espanhol online do 1º semestre de 2027",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"inscricoes-abertas-para-curso-de-espanhol-gratuito-100-online-do-ifrs-que-serao-ofertados-no-1o-semestre-de-2025\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"426\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2025/01",
+      "link": "https://www.horabrasil.com.br/2027/01/02/ifrs-abre-vagas-gratuitas-em-cursos-de-espanhol-online-do-1o-semestre-de-2027/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 02 Jan 2027 10:26:45 +0000"
+    },
+    {
+      "titulo": "Instituto Federal oferece 2.280 vagas em curso técnico gratuito de Segurança do Trabalho EaD",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"Instituto\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2024/09/pexels-shvetsa-3986999.jpg\" width=\"640\" /></div>\n<p>O Instituto Federal do Paraná (IFPR) está com insc",
+      "link": "https://www.horabrasil.com.br/2027/01/02/instituto-federal-oferece-2-280-vagas-em-curso-tecnico-gratuito-de-seguranca-do-trabalho-ead/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 02 Jan 2027 09:00:55 +0000"
+    },
+    {
+      "titulo": "UFMG abre concurso público com 108 vagas e ganhos de até R$ 6,4 mil",
+      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"curso-ufmg\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"435\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2018/05/ufmg-e1577114273269.png\" width=\"640\" /></div>\n<p>A Universidade Federal de Minas Gerais (UFMG) public",
+      "link": "https://www.horabrasil.com.br/2027/01/02/ufmg-abre-concurso-publico-com-108-vagas-e-ganhos-de-ate-r-64-mil/",
+      "fonte": "Hora Brasil",
+      "publicado": "Sat, 02 Jan 2027 08:00:50 +0000"
+    },
+    {
       "titulo": "Braskem oferece 45 vagas de estágio técnico com bolsa de até R$ 2.250",
       "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"estágio ebc\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"400\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2022/05/vagas-de-estagio-remoto.jpg\" width=\"600\" /></div>\n<p>A Braskem está com inscrições abertas para 45 v",
       "link": "https://www.horabrasil.com.br/2027/01/01/braskem-oferece-45-vagas-de-estagio-tecnico-com-bolsa-de-ate-r-2-250/",
@@ -169,6 +183,41 @@
       "link": "https://www.horabrasil.com.br/2027/01/01/ifal-seleciona-295-alunos-para-cursos-de-especializacao-gratuitos-2027/",
       "fonte": "Hora Brasil",
       "publicado": "Fri, 01 Jan 2027 08:32:23 +0000"
+    },
+    {
+      "titulo": "IFES abre 200 vagas para Cursos de Licenciatura para quem já tem Graduação",
+      "resumo": "<p>Licenciatura no Ifes tem 200 vagas gratuitas para transferência e segunda graduação em sete cursos; inscrições de 7 a 27 de janeiro de 2027.</p>\n<p>O post <a href=\"https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao/\">IFES abre 200 vagas para Cursos de",
+      "link": "https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 21:42:19 +0000"
+    },
+    {
+      "titulo": "Unespar abre vagas de especialização em Educação Ambiental",
+      "resumo": "<p>Especialização gratuita em Educação Ambiental da Unespar tem até 30 vagas e inscrições até 31 de janeiro de 2027, com seleção sem provas. Confira o edital!</p>\n<p>O post <a href=\"https://www.pebsp.com/unespar-abre-vagas-de-especializacao-em-educacao-ambiental-dcs/\">Unespar abre vagas de especiali",
+      "link": "https://www.pebsp.com/unespar-abre-vagas-de-especializacao-em-educacao-ambiental-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 18:22:33 +0000"
+    },
+    {
+      "titulo": "IF Baiano lança curso gratuito em Apoio Escolar com 84 vagas",
+      "resumo": "<p>Profissional de Apoio Escolar: o IF Baiano abre 84 vagas gratuitas, com bolsa de R$ 250 e inscrições até 8 de janeiro de 2027 pelo Pronatec.</p>\n<p>O post <a href=\"https://www.pebsp.com/if-baiano-lanca-curso-gratuito-em-apoio-escolar-com-84-vagas-dcs/\">IF Baiano lança curso gratuito em Apoio Esco",
+      "link": "https://www.pebsp.com/if-baiano-lanca-curso-gratuito-em-apoio-escolar-com-84-vagas-dcs/",
+      "fonte": "PEBSP",
+      "publicado": "Fri, 01 Jan 2027 17:11:38 +0000"
+    },
+    {
+      "titulo": "SENAI recebe inscrições para 126 cursos gratuitos e totalmente online",
+      "resumo": "<p>O Serviço Nacional de Aprendizagem Industrial (SENAI) está recebendo inscrições de pessoas de todo o Brasil, com interesse em participar</p>\n<p>The post <a href=\"https://infoeducacao.com.br/senai-recebe-inscricoes-para-126-cursos-gratuitos-e-totalmente-online/\">SENAI recebe inscrições para 126 cu",
+      "link": "https://infoeducacao.com.br/senai-recebe-inscricoes-para-126-cursos-gratuitos-e-totalmente-online/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 30 Dec 2026 12:16:20 +0000"
+    },
+    {
+      "titulo": "Fundação Bradesco recebe inscrições para 46 cusos gratuitos e totalmente online com certificado",
+      "resumo": "<p>A Fundação Bradesco está recebendo inscrições de pessoas interessadas em participar de cursos gratuitos, totalmente online e com certificado. São</p>\n<p>The post <a href=\"https://infoeducacao.com.br/fundacao-bradesco-recebe-inscricoes-para-46-cusos-gratuito-e-totalmente-online-com-certificado/\">F",
+      "link": "https://infoeducacao.com.br/fundacao-bradesco-recebe-inscricoes-para-46-cusos-gratuito-e-totalmente-online-com-certificado/",
+      "fonte": "InfoEducação",
+      "publicado": "Wed, 30 Dec 2026 11:33:08 +0000"
     },
     {
       "titulo": "Especialização em Ciência de Dados da UNIFAP tem 56 vagas abertas",
@@ -2052,55 +2101,6 @@
       "link": "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/",
       "fonte": "InfoEducação",
       "publicado": "Mon, 14 Dec 2026 11:29:09 +0000"
-    },
-    {
-      "titulo": "Ayurveda é o tema do curso gratuito a distância com inscrições abertas hoje",
-      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/ayurveda-e-o-tema-do-curso-gratuito-a-distancia-com-inscricoes-abertas-hoje/\">Ayurveda é o tema do curso gratuito a dist",
-      "link": "https://infoeducacao.com.br/ayurveda-e-o-tema-do-curso-gratuito-a-distancia-com-inscricoes-abertas-hoje/",
-      "fonte": "InfoEducação",
-      "publicado": "Mon, 14 Dec 2026 09:35:47 +0000"
-    },
-    {
-      "titulo": "Aromaterapia é o tema do curso gratuito online do SUS com carga horária de 100h e certificado; inscrições abertas",
-      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/\">Aroma",
-      "link": "https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/",
-      "fonte": "InfoEducação",
-      "publicado": "Sun, 13 Dec 2026 15:22:35 +0000"
-    },
-    {
-      "titulo": "Curso gratuito online sobre Terapia de Florais recebe inscrições e oferece certificado",
-      "resumo": "<p>O Sistema Único de Saúde (SUS) está recebendo inscrições de interessados em participar do curso gratuito, 100% online e com</p>\n<p>The post <a href=\"https://infoeducacao.com.br/curso-gratuito-online-sobre-terapia-de-florais-recebe-inscricoes-e-oferece-certificado/\">Curso gratuito online sobre Ter",
-      "link": "https://infoeducacao.com.br/curso-gratuito-online-sobre-terapia-de-florais-recebe-inscricoes-e-oferece-certificado/",
-      "fonte": "InfoEducação",
-      "publicado": "Sun, 13 Dec 2026 14:56:11 +0000"
-    },
-    {
-      "titulo": "Como tirar visto de estudante para os EUA em 7 passos",
-      "resumo": "<p>Se você pretende estudar nos Estados Unidos, vai precisar de um visto de estudante para lá. E aí surge a questão: como tirar visto de estudante para os EUA? Trata-se de um procedimento um pouco demorado, que exige uma série de formulários, documentos e etapas online e presenciais. E as regras fic",
-      "link": "https://www.estudarfora.org.br/visto-de-estudante-eua-7-passos/",
-      "fonte": "Estudar Fora",
-      "publicado": "Thu, 10 Dec 2026 13:00:13 +0000"
-    },
-    {
-      "titulo": "Conheça a fundação alemã que aceita candidaturas para bolsas o ano inteiro",
-      "resumo": "<p>Quem sonha em estudar na Alemanha costuma esbarrar em uma dúvida: como se manter por lá? Uma das respostas pode estar na Friedrich-Ebert-Stiftung (FES), fundação ligada à social-democracia alemã que concede bolsas a estudantes do país e do exterior. E o melhor? A organização não trabalha com um e",
-      "link": "https://www.estudarfora.org.br/fundacao-alema-que-recebe-pedidos-de-bolsa-o-ano-inteiro/",
-      "fonte": "Estudar Fora",
-      "publicado": "Wed, 09 Dec 2026 14:20:40 +0000"
-    },
-    {
-      "titulo": "USP abre inscrições para curso gratuito online sobre Inteligência Artificial na Gestão de Projetos",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"cursos-gratuitos-a-distância\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"215\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2015/07/USP-abre-inscriC3A7C3B5es-para-concurso-pC3BAblico-em-engenharia.jpg\" width=\"400\" /",
-      "link": "https://www.horabrasil.com.br/2026/12/15/usp-abre-inscricoes-para-curso-gratuito-online-sobre-inteligencia-artificial-na-gestao-de-projetos/",
-      "fonte": "Hora Brasil",
-      "publicado": "Tue, 15 Dec 2026 12:48:16 +0000"
-    },
-    {
-      "titulo": "Universidade Federal oferece 120 vagas em especialização a distância para 2027",
-      "resumo": "<div style=\"margin-bottom: 20px;\"><img alt=\"universidade-cruzeiro-do-sul-abre-vagas-de-emprego-em-diferentes-areas\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"427\" src=\"https://www.horabrasil.com.br/wp-content/uploads/2023/05/pexels-vojtech-okenka-392018-1.jpg\" width",
-      "link": "https://www.horabrasil.com.br/2026/12/15/universidade-federal-oferece-120-vagas-em-especializacao-a-distancia-para-2027/",
-      "fonte": "Hora Brasil",
-      "publicado": "Tue, 15 Dec 2026 10:00:48 +0000"
     }
   ]
 }
